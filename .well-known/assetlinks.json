@@ -1,0 +1,30 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.alahele.go",
+      "sha256_cert_fingerprints": [
+        "F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.alahele",
+      "sha256_cert_fingerprints": [
+        "CB:B6:7C:D4:62:A6:6E:A1:99:77:C3:FF:29:4E:AD:C6:F3:B0:27:36:02:FB:DC:96:0E:D8:AF:67:4A:D4:4A:5A",
+        "18:D5:AC:83:43:B0:81:4D:75:37:F9:24:67:BA:33:0F:8C:F7:79:A0:D7:62:E6:AF:F1:0F:39:6C:4B:10:97:44",
+        "CA:0A:B8:D8:55:29:A4:8F:3F:2F:E8:C7:CA:8F:22:D3:82:6D:7D:1D:8B:EE:89:A6:FD:A5:0C:3B:5F:5E:84:03",
+        "37:BC:8F:05:59:BD:28:05:EA:94:F7:75:48:9E:14:9B:CB:01:C0:87:BB:F8:1E:4B:4C:A8:21:B4:DF:55:DD:5D",
+        "88:2C:C9:92:A7:99:CA:18:85:01:C1:95:26:69:D2:BD:20:E7:87:DB:6F:99:A8:C3:1C:D6:27:A5:CB:07:89:A2"
+      ]
+    }
+  }
+]
