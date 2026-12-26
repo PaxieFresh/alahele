@@ -1,0 +1,29 @@
+# Alahele live server. The key is not here: it is a secret named THEBUS_KEY, set in Cloudflare.
+name = "alahele-live"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "live.alahele.app", custom_domain = true }]
+
+[vars]
+DAILY_CAP = "225000"
+
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+[[durable_objects.bindings]]
+name = "TESTERS"
+class_name = "Testers"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Hub"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Testers"]
+
+[observability]
+enabled = false

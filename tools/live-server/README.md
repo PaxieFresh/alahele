@@ -1,0 +1,15 @@
+# Alahele live server
+
+Reads TheBus's Web API and gives Alahele's own pages live arrivals, bus positions and canceled trips. It runs on Cloudflare as the Worker **alahele-live**, at https://live.alahele.app.
+
+- `src/feed.js` – what to read, how often, and what the phones get.
+- `src/notices.js` – TheBus's notices of detours, closed stops and routes that aren't running. It has no feed for them, so the five lists on www.thebus.org are read every 10 minutes while someone has the app open. Only facts are passed on (stop, routes, dates) with a link, never TheBus's text. `/health` shows how many there are, how old they are and any error.
+- `src/worker.js` – the web address, the lock (only Alahele's pages may read it) and the reading loop.
+- `live-stops.json`, at the top of this repository – which stops to read at each time of day, made from the timetable. A running server also picks up the newest published copy by itself.
+- `wrangler.toml` – the settings. A push to `main` that changes this folder or `live-stops.json` publishes it. This folder is not part of the website.
+
+**The TheBus key is not in this repository.** It is a secret named `THEBUS_KEY` in Cloudflare: Workers › alahele-live › Settings › Variables and Secrets.
+
+**Is it working?** Open https://live.alahele.app/health.
+
+Route and arrival data provided by permission of Oahu Transit Services, Inc.
