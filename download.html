@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta content="width=device-width, initial-scale=1" name="viewport">
+ <meta content="#0f5257" name="theme-color">
+ <meta content="noindex" name="robots">
+ <title>Android app download · Alahele</title>
+ <link href="favicon.ico" rel="icon">
+ <style>
+  :root { --card: #0f5257; --ink: #ffffff; --soft: #cfe5e3; --field: #ffffff; --field-ink: #14302f; --sun: #f4b942; --sun-ink: #14302f; --bad: #ffd9d2; }
+  * { box-sizing: border-box; }
+  html { background: transparent; }
+  body { color: var(--ink); font: 1.0625rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; }
+  .box { background: var(--card); border-radius: 18px; overflow: hidden; overflow-wrap: anywhere; padding: 21px 18px 22px; position: relative; }
+  .top { align-items: center; display: flex; }
+  .top > div { min-width: 0; }
+  .top img { border-radius: 13px; flex: none; height: 56px; margin-right: 14px; width: 56px; }
+  h1 { font-size: 1.3rem; line-height: 1.25; margin: 0; }
+  .ver { color: var(--soft); font-size: 0.95rem; margin: 0.1rem 0 0; }
+  p { margin: 0.9rem 0 0; }
+  label { display: block; font-weight: 600; margin: 1.1rem 0 0.35rem; }
+  .row { display: flex; flex-wrap: wrap; margin: 0 -0.3rem; }
+  .row > * { margin: 0 0.3rem 0.6rem; }
+  input { background: var(--field); border: 2px solid var(--field); border-radius: 11px; color: var(--field-ink); flex: 1 1 11rem; font: inherit; min-height: 50px; min-width: 0; padding: 0.5rem 13px; width: 100%; }
+  button, .get { align-items: center; background: var(--sun); border: 0; border-radius: 11px; color: var(--sun-ink); cursor: pointer; display: inline-flex; flex: 0 0 auto; font: inherit; font-weight: 700; justify-content: center; min-height: 50px; padding: 0.5rem 20px; text-decoration: none; }
+  button[disabled] { cursor: default; opacity: 0.7; }
+  .get { width: 100%; }
+  .show { background: transparent; border: 2px solid var(--soft); color: var(--ink); padding: 0.5rem 1rem; }
+  :focus-visible { box-shadow: 0 0 0 3px #0f5257; outline: 3px solid var(--sun); outline-offset: 3px; }
+  .say { margin-top: 0.3rem; min-height: 1.5em; }
+  .say.bad { color: var(--bad); font-weight: 600; }
+  [hidden] { display: none !important; }
+ </style>
+</head>
+<body>
+<main class="box">
+ <div class="top"><img alt="" height="56" src="icon-192.png" width="56"><div><h1>Alahele for Android</h1><p class="ver" id="ver">Android 7 and up</p></div></div>
+ <form id="lock" novalidate>
+  <label for="pw">Tester password</label>
+  <div class="row"><input autocapitalize="none" autocomplete="off" autocorrect="off" enterkeyhint="go" id="pw" spellcheck="false" type="password"><button class="show" aria-pressed="false" id="show" type="button">Show</button><button id="go" type="submit">Unlock</button></div>
+ </form>
+ <div hidden id="open"><p><a class="get" href="#" id="get">Download the app</a></p></div>
+ <p aria-live="polite" class="say" id="say" role="status">The person who invited you has the password.</p>
+</main>
+<noscript><p>This download needs JavaScript. Turn it on for this site and reload.</p></noscript>
+<script>
+(function () {
+ 'use strict';
+ var $ = function (id) { return document.getElementById(id); }, meta = null, link = null, busy = false;
+ function say(t, bad) { $('say').textContent = t; $('say').className = bad ? 'say bad' : 'say'; tell(); }
+ function tell() { try { if (parent !== window) parent.postMessage({ alaheleBox: Math.ceil(document.documentElement.getBoundingClientRect().height) }, '*'); } catch (e) { /* on its own page */ } }
+ function get(url, kind) {   // a dead spot never leaves this hanging, and one hiccup is tried again
+  function once() {
+   var c = typeof AbortController === 'function' ? new AbortController() : null, t = setTimeout(function () { if (c) c.abort(); }, 60000);
+   return fetch(url, { cache: 'no-cache', signal: c ? c.signal : undefined }).then(function (r) { if (!r.ok) throw new Error('http'); return r[kind](); }).then(function (x) { clearTimeout(t); return x; }, function (e) { clearTimeout(t); throw e; });
+  }
+  return once().catch(function () { return new Promise(function (r) { setTimeout(r, 1200); }).then(once); });
+ }
+ function bytes(b64) { var s = atob(b64), a = new Uint8Array(s.length), i; for (i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return a; }
+ function tidy(s) { return s.trim().toLowerCase().replace(/[\s_\u2010-\u2015-]+/g, '-'); }   // spaces, capitals and dashes don't matter
+ function about() { return meta ? Promise.resolve(meta) : get('app/app.json', 'json').then(function (m) { meta = m; $('ver').textContent = 'Version ' + m.version + ' \u00b7 ' + m.size + ' \u00b7 Android 7 and up'; tell(); return m; }); }
+ function open(pw) {
+  var m;
+  return about().then(function (x) { m = x; return crypto.subtle.importKey('raw', new TextEncoder().encode(tidy(pw)), 'PBKDF2', false, ['deriveKey']); })
+   .then(function (k) { return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(m.salt), iterations: m.rounds }, k, { name: 'AES-GCM', length: 256 }, false, ['decrypt']); })
+   .then(function (key) {
+    return crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(m.checkIv) }, key, bytes(m.check)).then(function () { return key; }, function () { var e = new Error('password'); e.wrong = true; throw e; });
+   }).then(function (key) {
+    say('Password is right. Getting the app\u2026');
+    return get('app/' + m.file, 'arrayBuffer').then(function (b) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(m.iv) }, key, b).catch(function () { var e = new Error('broken'); e.broken = true; throw e; }); });
+   });
+ }
+ $('show').addEventListener('click', function () { var on = $('pw').type === 'password'; $('pw').type = on ? 'text' : 'password'; $('show').textContent = on ? 'Hide' : 'Show'; $('show').setAttribute('aria-pressed', on ? 'true' : 'false'); });
+ $('lock').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (busy) return;
+  if (!$('pw').value.trim()) { say('Type the tester password first.', true); $('pw').focus(); return; }
+  if (!window.crypto || !crypto.subtle || !window.TextEncoder) { say('This browser is too old to unlock the download. Open this page in Chrome.', true); return; }
+  busy = true; $('go').disabled = true; $('go').textContent = 'Checking\u2026'; say('Checking the password\u2026');
+  open($('pw').value).then(function (apk) {
+   if (link) URL.revokeObjectURL(link);
+   link = URL.createObjectURL(new Blob([apk], { type: 'application/vnd.android.package-archive' }));
+   $('get').href = link; $('get').setAttribute('download', meta.name);
+   $('lock').hidden = true; $('open').hidden = false; $('pw').value = '';
+   say(/Android/.test(navigator.userAgent) ? 'Unlocked. Tap Download, then open the file to install it.' : 'Unlocked. This is an Android app, so download it on an Android phone.');
+   $('get').focus();
+  }).catch(function (x) {
+   say(x.wrong ? 'That password isn\u2019t right. Check it and try again.' : x.broken ? 'The download came through damaged. Try again.' : navigator.onLine === false ? 'No signal right now. Try again when you have one.' : 'The download didn\u2019t load. Check your signal and try again.', true);
+   if (x.wrong) { $('pw').focus(); $('pw').select(); }
+  }).then(function () { busy = false; $('go').disabled = false; $('go').textContent = 'Unlock'; });
+ });
+ $('get').addEventListener('click', function () { say('Downloading. If nothing happens, open this page in Chrome and try again.'); });
+ window.addEventListener('resize', tell); window.addEventListener('load', tell);
+ about().catch(function () { /* asked again on Unlock */ });
+ tell();
+})();
+</script>
+</body>
+</html>

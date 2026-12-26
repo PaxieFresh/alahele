@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta content="width=device-width, initial-scale=1" name="viewport">
+ <meta content="#0f5257" name="theme-color">
+ <title>Privacy policy · Alahele</title>
+ <meta content="Alahele has no accounts, no ads, no analytics and no tracking. What stays on your phone, and the little that leaves it." name="description">
+ <link href="favicon.ico" rel="icon">
+ <style>
+  :root { --bg: #f4f8f8; --card: #ffffff; --ink: #14302f; --soft: #3d5a59; --teal: #0f5257; --line: #d3e2e1; --link: #0b6a70; }
+  @media (prefers-color-scheme: dark) {
+   :root { --bg: #071f21; --card: #0d2c2f; --ink: #e8f3f2; --soft: #b5cecc; --teal: #8fd6d0; --line: #1f4a4d; --link: #8fd6d0; }
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; }
+  main { margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 3rem; }
+  header { align-items: center; display: flex; gap: 0.9rem; margin-bottom: 1.5rem; }
+  header img { border-radius: 14px; height: 56px; width: 56px; }
+  h1 { color: var(--teal); font-size: 1.75rem; line-height: 1.2; margin: 0; }
+  .date { color: var(--soft); margin: 0.15rem 0 0; }
+  .lede { background: var(--card); border: 1px solid var(--line); border-radius: 12px; font-size: 1.05rem; margin: 0 0 1.75rem; padding: 1rem 1.15rem; }
+  h2 { color: var(--teal); font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+  p, li { margin: 0 0 0.75rem; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { border-radius: 3px; outline: 3px solid var(--teal); outline-offset: 2px; }
+  footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem; margin-top: 2.5rem; padding-top: 1rem; }
+ </style>
+</head>
+<body>
+<main>
+ <header>
+  <img alt="" height="56" src="icon-192.png" width="56">
+  <div>
+   <h1>Alahele privacy policy</h1>
+   <p class="date">Updated December 26, 2026</p>
+  </div>
+ </header>
+
+ <p class="lede">Alahele is a free map and trip planner for Oʻahu’s buses and Skyline trains. It has no accounts, no ads, no analytics and no tracking. We don’t sell information about you. When you plan a trip, its start and end, rounded to about 1&nbsp;km, go to the National Weather Service for the rain forecast.</p>
+
+ <h2>What stays on your phone</h2>
+ <p>So it remembers you next time, Alahele saves these on your phone: your home location, saved places (such as Work or School) and the names you give them, saved stops, the last few places you chose, the last few trips you started (their places, day and time, so it can offer the same trip again), when you tapped your HOLO card if you turn on the transfer timer, language, text size, your other settings (such as simple view and which map buttons show), a trip in progress and any rider reports waiting for signal. It also keeps a copy of the City’s street address list, which is the same for everyone, so address search works with no signal. None of your own information is sent to us.</p>
+ <p><b>To delete it all,</b> clear alahele.app’s saved data in your browser’s settings. The Android app shows Alahele through your phone’s browser, usually Chrome, so the browser is what holds it. Uninstalling the app deletes the trip it was following, but not what the browser saved, so clear that too.</p>
+
+ <h2>Your location</h2>
+ <p>Alahele uses your location only if you allow it. It shows where you are on the map, finds stops near you, plans trips from where you are, follows along during a trip, shows the last way home at night and answers “Where am I?” with your nearest street address and stop. All of this is worked out on your phone. Your location isn’t sent to us or stored by us, except for “I’m on this bus” below, which you turn on yourself. You can turn location access off at any time in your phone’s settings.</p>
+ <p><b>In the Android app, with your phone locked.</b> When you start a trip, the app can keep using your location while the phone is locked, so it can buzz one stop before yours. It starts only when you start a trip. A message stays on your screen the whole time, with a button to turn it off, and it ends by itself after your last ride. It needs no internet. Your location is used on your phone at that moment and isn’t saved or sent to anyone.</p>
+
+ <h2>What leaves your phone</h2>
+ <ul>
+  <li><b>Rain forecast.</b> When you plan a trip, Alahele asks the U.S. National Weather Service (api.weather.gov) for the rain forecast at the trip’s start and end, rounded to about 1&nbsp;km first. If you plan from where you are, that rounded point is near your location. The Weather Service’s own privacy policy applies.</li>
+  <li><b>Live bus times.</b> About every 30 seconds while Alahele is open, it asks its own live server (live.alahele.app, which runs on Cloudflare) where the buses are. It sends only two things: which set of notices it already has, which is the same code for everyone, and the numbers of the stops it needs exact times for, up to eight: the stop you have open, the next one on your Board, the stops of a trip you’re planning or following, and the first stop of the last way home. It never sends your location, your home or your saved places. It also gets TheBus’s notices of detours and closed stops this way. The server gets all of this from TheBus and tells TheBus nothing about you. To stop anyone from flooding it, the server counts requests from each IP address for up to a minute, in memory only, then forgets them.</li>
+  <li><b>Rider reports.</b> When rider reports are available and you tap one (for example “Bus is here” or “Passed full”), Alahele sends the kind of report, the route and the stop to its report server, which runs on Google Apps Script. With it goes a random code your phone made for Alahele. The server keeps only a scrambled, one-way version of that code, so it can count each phone once and stop one phone from flooding the list. It isn’t your name, your number or your email. Reports are kept for 30 minutes and are never written to a file, so there is no history.</li>
+  <li><b>“I’m on this bus.”</b> If you turn this on while riding, your phone sends its position to the report server about every 20 seconds, only while you’re near that bus’s route, so other riders can see where the bus is. Each position is kept for 3 minutes. It stops when you turn it off, end the trip or get off the bus.</li>
+  <li><b>Loading the app.</b> alahele.app is hosted by Cloudflare. Like any website, Cloudflare (for the app and the live server), Google (for rider reports) and the Weather Service receive your IP address and basic request details to answer each request. We may see overall numbers, such as how many visits the site had, but nothing that identifies you.</li>
+ </ul>
+
+ <h2>What you choose to send</h2>
+ <p>“Text this trip”, “Where am I?”, “Share this stop”, Share and Copy put your trip steps, your stop or your address and position into a message or link that you send yourself. It goes only to the people you send it to, through your own messaging app. Alahele doesn’t see it.</p>
+  <p>“Add to calendar” makes the calendar event on your phone. If you choose Google Calendar instead, the trip (its places, stops and times) goes to Google in the link that opens, and Google’s privacy policy applies.</p>
+
+ <h2>Links to other sites</h2>
+ <p>Some buttons open other sites or apps, such as TheBus, the HOLO card site, Google Maps and OpenStreetMap. Their own privacy policies apply there.</p>
+
+ <h2>Getting the Android app</h2>
+ <p>Alahele isn’t in Google Play or Apple’s App Store. The Android app downloads straight from alahele.app, so you don’t need a store account or have to give us anything to get it. We don’t keep a list of who downloads it. The tester password is checked on your phone and never sent. To show the right steps for Samsung phones, the page looks at your phone’s model without sending it anywhere.</p>
+ <p>Many Android phones have Google Play Protect, which checks every app you install, wherever it came from, and may ask to send a copy of the app to Google. That’s between your phone and Google. We don’t send Google anything about it and don’t see the result.</p>
+
+ <h2>The testers’ list</h2>
+ <p>Joining the list on <a href="testers">the Android page</a> is up to you. If you do, we keep what you type there: a name or nickname, your email, how often you ride and, if you add them, your phone model and the routes you take. We use it only to tell you about new versions and ask how testing went. It’s stored with Cloudflare, only the person who runs Alahele can open it, and it’s never sold or shared. To stop one connection from flooding the list, the server counts sign-ups from each IP address for about an hour, in memory only, then forgets them. Your browser remembers that you signed up. To be taken off, email <a href="mailto:hello@alahele.app">hello@alahele.app</a>. The whole list is deleted when testing ends.</p>
+
+ <h2>Children</h2>
+ <p>Alahele is for riders of every age. It works the same way for everyone: no accounts, no ads and no tracking. The testers’ list is optional, and children should ask a parent first.</p>
+
+ <h2>Changes</h2>
+ <p>If this policy changes, we’ll update this page and the date at the top.</p>
+
+ <h2>Contact</h2>
+ <p>Questions about privacy: <a href="mailto:hello@alahele.app">hello@alahele.app</a></p>
+
+ <footer>
+  <p>Alahele is independent. It isn’t made by TheBus, Skyline, Oahu Transit Services or the City and County of Honolulu.</p>
+  <p><a href="./">Open Alahele</a></p>
+ </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta content="width=device-width, initial-scale=1" name="viewport">
+ <meta content="#0f5257" name="theme-color">
+ <title>Alahele for Android</title>
+ <meta content="Alahele’s Android app for Oʻahu’s buses and Skyline, for testers. It buzzes one stop before yours, even with your phone locked." name="description">
+ <link href="favicon.ico" rel="icon">
+ <link href="apple-touch-icon.png" rel="apple-touch-icon">
+ <style>
+  :root { --bg: #f3eee4; --card: #ffffff; --ink: #14302f; --soft: #3d5a59; --teal: #0f5257; --line: #cfdcd9; --edge: #6d8b89; --link: #0b6a70; --bad: #a3271a; --good: #0b5f4a; --btn: #0f5257; --btn-ink: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+   :root { --bg: #071f21; --card: #0d2c2f; --ink: #e8f3f2; --soft: #b5cecc; --teal: #8fd6d0; --line: #1f4a4d; --edge: #6fa3a0; --link: #8fd6d0; --bad: #ffb4a6; --good: #9be3c4; --btn: #f4b942; --btn-ink: #14302f; }
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--ink); font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; overflow-wrap: break-word; }
+  main { margin: 0 auto; max-width: 40rem; padding: 18px 16px 3rem; }
+  .home { align-items: center; color: var(--teal); display: inline-flex; font-weight: 700; min-height: 44px; text-decoration: none; }
+  .home img { border-radius: 9px; height: 36px; margin-right: 0.6rem; width: 36px; }
+  h1 { font-size: 1.9rem; letter-spacing: -0.01em; line-height: 1.15; margin: 1.1rem 0 0.5rem; }
+  .lede { color: var(--soft); font-size: 1.1rem; margin: 0 0 1.4rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; margin: 0 0 1.25rem; padding: 20px 18px 22px; }
+  section.bare { background: none; border: 0; padding: 0; }
+  h2 { color: var(--teal); font-size: 1.3rem; line-height: 1.25; margin: 0 0 0.35rem; }
+  .bare h2 { margin-bottom: 0.7rem; }
+  p { margin: 0 0 0.8rem; }
+  .field { margin: 1rem 0 0; }
+  label { display: block; font-weight: 600; margin: 0 0 0.3rem; }
+  h2 .opt { font-size: 1rem; }
+  .opt { color: var(--soft); font-weight: 400; }
+  .hint { color: var(--soft); font-size: 0.95rem; margin: 0.3rem 0 0; }
+  input[type=text], input[type=email], select { appearance: none; background: var(--card); border: 1.5px solid var(--edge); border-radius: 11px; color: var(--ink); font: inherit; min-height: 50px; padding: 0.5rem 13px; width: 100%; }
+  select { background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: calc(100% - 20px) 21px, calc(100% - 14px) 21px; background-repeat: no-repeat; background-size: 6px 6px; padding-right: 34px; }
+  .bad input[type=text], .bad input[type=email], .bad select { border-color: var(--bad); border-width: 2.5px; }
+  .err { color: var(--bad); font-weight: 600; margin: 0.3rem 0 0; }
+  .check { align-items: flex-start; display: flex; font-weight: 400; min-height: 44px; padding: 0.4rem 0; }
+  .check input { accent-color: var(--teal); flex: none; height: 24px; margin: 0.05rem 0.75rem 0 0; width: 24px; }
+  .btn { background: var(--btn); border: 0; border-radius: 11px; color: var(--btn-ink); cursor: pointer; font: inherit; font-weight: 700; margin-top: 1.1rem; min-height: 52px; padding: 0.6rem 12px; width: 100%; }
+  .btn[disabled] { cursor: default; opacity: 0.7; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  :focus-visible { border-radius: 6px; outline: 3px solid var(--teal); outline-offset: 2px; }
+  input:focus-visible, select:focus-visible, .btn:focus-visible { border-radius: 11px; }
+  .say { font-weight: 600; margin: 0.8rem 0 0; }
+  .say.badly { color: var(--bad); }
+  .done { color: var(--good); }
+  iframe { border: 0; border-radius: 18px; display: block; height: 330px; width: 100%; }
+  ol { margin: 0; padding-left: 1.4rem; }
+  li { margin: 0 0 0.65rem; padding-left: 0.2rem; }
+  .note { border-top: 1px solid var(--line); color: var(--soft); margin: 0.9rem 0 0; padding-top: 0.9rem; }
+  .yours { color: var(--teal); font-weight: 700; }
+  .sw { align-items: center; border: 1.5px solid var(--line); border-radius: 12px; display: flex; font-weight: 600; justify-content: space-between; margin: 0.5rem 0 0; max-width: 20rem; padding: 0.6rem 0.8rem; }
+  .sw-row { margin: 0; }
+  .sw-t { background: var(--edge); border-radius: 15px; flex: none; height: 28px; margin-left: 12px; position: relative; width: 50px; }
+  .sw-t::after { background: #fff; border-radius: 50%; content: ""; height: 22px; left: 3px; position: absolute; top: 3px; width: 22px; }
+  .on .sw-t { background: #1d6fd1; }
+  .on .sw-t::after { left: 25px; }
+  .trap { height: 1px; left: -9999px; overflow: hidden; position: absolute; top: 0; width: 1px; }
+  footer { color: var(--soft); font-size: 0.95rem; }
+  [hidden] { display: none !important; }
+ </style>
+</head>
+<body>
+<main>
+ <a class="home" href="./"><img alt="" height="36" src="icon-192.png" width="36">Alahele</a>
+ <h1>Alahele for Android</h1>
+ <p class="lede">Your phone buzzes one stop before yours, even when it’s locked and there’s no signal. It’s free, with no ads and no account.</p>
+
+ <section aria-labelledby="s1" class="bare">
+  <h2 id="s1">1. Unlock the download</h2>
+  <p>You only need the tester password. There’s nothing to sign up for.</p>
+  <iframe id="box" src="download" title="Android app download, locked with a password"></iframe>
+ </section>
+
+ <section aria-labelledby="s2" id="samsung">
+  <h2 id="s2">2. On a Samsung phone, turn Auto Blocker off</h2>
+  <p class="yours" hidden id="yours">This looks like a Samsung phone, so do this first.</p>
+  <p>Auto Blocker stops every app that isn’t from a store. Other phones don’t have it: skip to step 3.</p>
+  <ol>
+   <li>Open <b>Settings</b>.</li>
+   <li>Tap <b>Security and privacy</b>, then <b>Auto Blocker</b>. It’s near the bottom.</li>
+   <li>Turn it off, and confirm if it asks. <span aria-hidden="true" class="sw"><span class="sw-n">Auto Blocker</span><span class="sw-t"></span></span></li>
+  </ol>
+  <p class="note">Can’t find it? Search for “Auto Blocker” at the top of Settings. Some older Samsung phones don’t have it.</p>
+ </section>
+
+ <section aria-labelledby="s3">
+  <h2 id="s3">3. Install it</h2>
+  <ol>
+   <li>Open the file you downloaded, <b>Alahele.apk</b>. It’s in your notifications or your Downloads.</li>
+   <li>If your phone says it can’t install unknown apps, tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</li>
+   <li>Tap <b>Install</b>. Android warns about any app that doesn’t come from a store. Only install Alahele from alahele.app.</li>
+   <li>Open Alahele, plan a trip and tap <b>Start trip</b>. Allow location when it asks, or it can’t count your stops.</li>
+  </ol>
+  <p class="note">Had an earlier test version? Uninstall it first. The bus times and the map update by themselves. New versions of the app itself have to be downloaded here.</p>
+ </section>
+
+ <section aria-labelledby="s4" id="backon">
+  <h2 id="s4">4. On a Samsung phone, turn Auto Blocker back on</h2>
+  <p>It protects your phone, so don’t leave it off. Go to <b>Settings</b> › <b>Security and privacy</b> › <b>Auto Blocker</b> and turn it on. Alahele stays installed.</p>
+  <p class="sw-row"><span aria-hidden="true" class="sw on"><span class="sw-n">Auto Blocker</span><span class="sw-t"></span></span></p>
+ </section>
+
+ <section aria-labelledby="s5">
+  <h2 id="s5">Want to hear about new versions? <span class="opt">(optional)</span></h2>
+  <div id="ask">
+   <p>You don’t need this to download or use the app. It’s only so we can tell you about new versions and ask how it went.</p>
+   <form id="form" novalidate>
+    <div class="field" id="f-name"><label for="name">Name or nickname</label><input autocomplete="nickname" id="name" maxlength="60" type="text"></div>
+    <div class="field" id="f-email"><label for="email">Email</label><input autocapitalize="none" autocomplete="email" autocorrect="off" id="email" inputmode="email" maxlength="120" spellcheck="false" type="email"></div>
+    <div class="field" id="f-phone"><label for="phone">Your phone <span class="opt">(optional)</span></label><input aria-describedby="h-phone" autocomplete="off" id="phone" maxlength="60" type="text"><p class="hint" id="h-phone">For example: Samsung Galaxy A15</p></div>
+    <div class="field" id="f-ride"><label for="ride">How often do you ride?</label><select id="ride"><option value="">Choose one</option><option value="daily">Most days</option><option value="weekly">About once a week</option><option value="monthly">A few times a month</option><option value="rarely">Rarely</option></select></div>
+    <div class="field" id="f-routes"><label for="routes">Routes you take <span class="opt">(optional)</span></label><input aria-describedby="h-routes" autocomplete="off" id="routes" maxlength="120" type="text"><p class="hint" id="h-routes">For example: 40, 42, Skyline</p></div>
+    <div class="field" id="f-ok"><label class="check"><input id="ok" type="checkbox"><span>Alahele may keep these answers and email me about testing. I can ask to be removed any time.</span></label></div>
+    <div aria-hidden="true" class="trap"><label for="website">Leave this empty</label><input autocomplete="off" id="website" tabindex="-1" type="text"></div>
+    <button class="btn" id="send" type="submit">Add me to the list</button>
+   </form>
+  </div>
+  <p aria-live="polite" class="say" id="say" role="status"></p>
+ </section>
+
+ <footer>
+  <p><b>On an iPhone?</b> This app is only for Android, but <a href="./">alahele.app</a> works in Safari: tap Share, then “Add to Home Screen”.</p>
+  <p>Questions, or want to be removed from the list? <a href="mailto:hello@alahele.app">hello@alahele.app</a> · <a href="privacy">Privacy policy</a></p>
+  <p>Alahele is independent. It isn’t made by TheBus, Skyline, Oahu Transit Services or the City and County of Honolulu.</p>
+ </footer>
+</main>
+<script>
+(function () {
+ 'use strict';
+ var $ = function (id) { return document.getElementById(id); }, KEY = 'alaheleTester', busy = false;
+ var SERVER = /(^|\.)alahele\.app$/.test(location.hostname) ? 'https://live.alahele.app/testers' : (window.TESTERS_URL || 'https://live.alahele.app/testers');
+ var was = null; try { was = localStorage.getItem(KEY); } catch (e) { /* private browsing */ }
+ function finish() {
+  $('ask').hidden = true; $('say').className = 'say done';
+  $('say').textContent = 'You\u2019re on the list. Thank you!';
+ }
+ function bad(id, text) {
+  var f = $('f-' + id), e = f.querySelector('.err'), i = $(id), base = i.getAttribute('data-hint') || i.getAttribute('aria-describedby') || '';
+  if (!i.hasAttribute('data-hint')) i.setAttribute('data-hint', base);
+  if (e) e.remove();
+  f.classList.toggle('bad', !!text);
+  if (!text) { i.removeAttribute('aria-invalid'); if (base) i.setAttribute('aria-describedby', base); else i.removeAttribute('aria-describedby'); return false; }
+  e = document.createElement('p'); e.className = 'err'; e.id = 'e-' + id; e.textContent = text; f.appendChild(e);
+  i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', (base ? base + ' ' : '') + e.id);
+  return true;
+ }
+ function check() {
+  var wrong = [], v = $('email').value.trim();
+  if (bad('name', $('name').value.trim() ? '' : 'Type a name or nickname.')) wrong.push('name');
+  if (bad('email', !v ? 'Type your email.' : /^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>".]{2,}$/.test(v) ? '' : 'That email doesn\u2019t look right. Check it.')) wrong.push('email');
+  if (bad('ride', $('ride').value ? '' : 'Choose one.')) wrong.push('ride');
+  if (bad('ok', $('ok').checked ? '' : 'Tick the box so we can keep your answers.')) wrong.push('ok');
+  if (wrong.length) $(wrong[0]).focus();
+  return !wrong.length;
+ }
+ ['name', 'email', 'ride', 'ok'].forEach(function (id) { $(id).addEventListener('change', function () { if ($('f-' + id).classList.contains('bad')) bad(id, ''); }); });
+ function tell(t) { $('say').className = 'say badly'; $('say').textContent = t; }
+ if (was) finish();
+ $('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (busy) return;
+  $('say').textContent = '';
+  if (!check()) { tell('Check the answers marked above.'); return; }
+  busy = true; $('send').disabled = true; $('send').textContent = 'Sending\u2026';
+  var c = typeof AbortController === 'function' ? new AbortController() : null, t = setTimeout(function () { if (c) c.abort(); }, 20000);
+  fetch(SERVER, { method: 'POST', headers: { 'content-type': 'application/json' }, signal: c ? c.signal : undefined, body: JSON.stringify({ name: $('name').value.trim(), email: $('email').value.trim(), phone: $('phone').value.trim(), ride: $('ride').value, routes: $('routes').value.trim(), ok: true, website: $('website').value }) })
+   .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
+   .then(function (r) {
+    if (r.j && r.j.ok) { try { localStorage.setItem(KEY, '1'); } catch (x) { /* fine */ } finish(); return; }
+    if (r.s === 429) tell('Too many people signed up from this connection just now. Try again in an hour.');
+    else if (r.s === 400) { if (r.j.field && $('f-' + r.j.field)) { bad(r.j.field, 'Check this answer.'); $(r.j.field).focus(); } tell('Check the answers marked above.'); }
+    else if (r.s === 507) tell('The tester list is full right now. Thank you for wanting to help!');
+    else tell('That didn\u2019t go through. Your answers are still here: try again in a minute, or email hello@alahele.app.');
+   }).catch(function () { tell(navigator.onLine === false ? 'No signal right now. Your answers are still here: try again when you have one.' : 'That didn\u2019t go through. Your answers are still here: try again in a minute, or email hello@alahele.app.'); })
+   .then(function () { clearTimeout(t); busy = false; $('send').disabled = false; $('send').textContent = 'Add me to the list'; });
+ });
+ (function () {   // a Samsung phone is told which steps are its own
+  function mine(m) { if (/^(SM-|SAMSUNG)|Galaxy/i.test(m || '')) $('yours').hidden = false; }
+  var u = navigator.userAgent, d = navigator.userAgentData;
+  if (/SamsungBrowser|; ?(SM-|SAMSUNG)/i.test(u)) { mine('SM-'); return; }
+  if (d && d.getHighEntropyValues) try { d.getHighEntropyValues(['model']).then(function (v) { mine(v.model); }, function () { /* not told: the steps are there anyway */ }); } catch (e) { /* same */ }
+ })();
+ window.addEventListener('message', function (e) {
+  if (e.source !== $('box').contentWindow || e.origin !== location.origin || !e.data || typeof e.data.alaheleBox !== 'number') return;
+  $('box').style.height = Math.max(200, Math.min(2000, e.data.alaheleBox)) + 'px';
+ });
+})();
+</script>
+</body>
+</html>
