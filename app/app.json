@@ -1,0 +1,12 @@
+{
+ "version": "1.2.0",
+ "code": 3,
+ "size": "1.6 MB",
+ "name": "Alahele.apk",
+ "file": "alahele-1.2.0-1afb13db92.bin",
+ "rounds": 600000,
+ "salt": "y8Kb4g/br93PtRb44Ieu/g==",
+ "iv": "O6M4nlSd5wgf38+Z",
+ "checkIv": "Hhi3Jm76D68M/QPN",
+ "check": "qtG1E5GL/COPD1Lz26Z/yKvPn0vw"
+}
