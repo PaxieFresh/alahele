@@ -1,0 +1,144 @@
+name: Android app
+
+on:
+  push:
+    branches: [android]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '17' }
+      - name: Unpack
+        run: mkdir app-src && tar xzf android/alahele-android.tar.gz -C app-src
+      - name: Test and build
+        run: |
+          cd app-src
+          chmod +x gradlew
+          ./gradlew --no-daemon testReleaseUnitTest assembleRelease bundleRelease 2>&1 | tee ../build.log
+          exit ${PIPESTATUS[0]}
+      - name: Collect
+        if: always()
+        run: |
+          mkdir -p out
+          cp build.log out/ || true
+          cp app-src/app/build/outputs/apk/release/*.apk out/app-unsigned.apk || true
+          cp app-src/app/build/outputs/bundle/release/*.aab out/app-unsigned.aab || true
+          cp app-src/app/build/intermediates/merged_manifests/release/*/AndroidManifest.xml out/ || true
+          python3 - <<'P'
+          import glob, re
+          t = f = 0
+          for x in glob.glob('app-src/app/build/test-results/**/*.xml', recursive=True):
+              s = open(x).read(); m = re.search(r'tests="(\d+)" skipped="\d+" failures="(\d+)" errors="(\d+)"', s)
+              t += int(m[1]); f += int(m[2]) + int(m[3])
+              if int(m[2]) + int(m[3]): print(s[:6000])
+          open('out/unit.txt', 'w').write(f'{t} tests, {f} failed\n'); print(t, 'tests', f, 'failed')
+          P
+      - name: TheBus's notice pages as they are today, for the reader's tests
+        continue-on-error: true
+        run: |
+          mkdir -p out/thebus && cd out/thebus
+          for p in RiderAlerts_Listing.asp Updates/BusStopMod.asp Updates/EventsShortTerm.asp Updates/LongTermDetours.asp Updates/ServiceChange.asp; do curl -sS -m 30 -o "$(basename $p)" -w "%{http_code} $p\n" "https://www.thebus.org/$p"; done
+          for id in $(grep -ohiE 'HTMLFILE/TheBus/Files/[0-9]+/[0-9]+\.htm' *.asp | sort -u | sed -E 's#.*/([0-9]+)\.htm#\1#'); do curl -sS -m 30 -o $id.htm -w "%{http_code} $id\n" "https://www.thebus.org/HTMLFILE/TheBus/Files/$id/$id.htm"; sleep 1; done
+          ls | wc -l
+      - name: Sign with a throwaway key, for the emulators only
+        run: |
+          keytool -genkeypair -keystore t.jks -storepass throwaway -keypass throwaway -alias t -keyalg RSA -keysize 2048 -validity 30 -dname CN=test
+          T=$(ls -d $ANDROID_HOME/build-tools/* | tail -1)
+          $T/zipalign -f 4 out/app-unsigned.apk t.apk
+          $T/apksigner sign --ks t.jks --ks-pass pass:throwaway --out out/app-test.apk t.apk
+          $T/apksigner verify --print-certs out/app-test.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: build, path: out }
+
+  phone:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 26, tag: google_apis, abi: x86 }
+          - { api: 30, tag: google_apis, abi: x86_64 }
+          - { api: 33, tag: google_apis, abi: x86_64 }
+          - { api: 34, tag: google_apis, abi: x86_64 }
+          - { api: 36, tag: google_apis, abi: x86_64 }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with: { name: build, path: out }
+      - name: Unpack
+        run: mkdir app-src && tar xzf android/alahele-android.tar.gz -C app-src
+      - name: Allow hardware speed
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Start the phone
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH
+          S=$ANDROID_HOME/cmdline-tools/latest/bin
+          export ANDROID_AVD_HOME=$HOME/avds; mkdir -p $ANDROID_AVD_HOME
+          IMG="system-images;android-${{ matrix.api }};${{ matrix.tag }};${{ matrix.abi }}"
+          (yes || true) | $S/sdkmanager --licenses > /dev/null 2>&1 || true
+          $S/sdkmanager --install emulator platform-tools "$IMG" > sdk.log 2>&1 || (tail -20 sdk.log; exit 1)
+          echo no | $S/avdmanager create avd -n p -k "$IMG" -d pixel_5 --force
+          ls $ANDROID_AVD_HOME; ls -la /dev/kvm; emulator -version | head -1; emulator -accel-check || true
+          nohup emulator -avd p -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect -memory 3072 > emu.log 2>&1 &
+          for i in $(seq 1 100); do
+            [ "$(timeout 10 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ] && echo "up after $((i*4)) s" && break
+            if ! pgrep -f "avd p" > /dev/null; then echo "the emulator stopped"; tail -40 emu.log; exit 1; fi
+            sleep 4
+          done
+          [ "$(timeout 10 adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] || (tail -40 emu.log; exit 1)
+          sleep 15
+      - name: Ride
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          python3 -u app-src/phone/phone.py out/app-test.apk app-src/app/src/test/resources/rides.tsv res/api${{ matrix.api }} 2>&1 | tee ride.log
+          exit ${PIPESTATUS[0]}
+      - name: The real page, inside the app
+        if: success() || failure()
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          pip install -q websocket-client
+          timeout 1500 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.api }} 2>&1 | tee web.log
+          exit ${PIPESTATUS[0]}
+      - name: Keep the notes
+        if: always()
+        run: mkdir -p res/api${{ matrix.api }}; for f in ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.api }}/ || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'phone-${{ matrix.api }}', path: res }
+
+  results:
+    needs: [build, phone]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - name: Put the results on their own branch
+        run: |
+          git config user.name alahele-android
+          git config user.email alahele-android@users.noreply.github.com
+          git checkout --orphan android-out
+          git rm -rfq --cached .
+          mkdir keep && mv got keep/
+          echo "${{ github.sha }} run ${{ github.run_number }}" > keep/run.txt
+          find . -mindepth 1 -maxdepth 1 ! -name keep ! -name .git -exec rm -rf {} +
+          git add keep
+          git commit -qm "[CI Skip] Test results for run ${{ github.run_number }}"
+          git push -f origin android-out
