@@ -1,0 +1,247 @@
+--------- beginning of main
+12-22 10:40:01.226 D/AndroidRuntime(14102): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.268 D/AndroidRuntime(14102): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.269 I/AndroidRuntime(14102): VM exiting with result code 0.
+12-22 10:40:01.564 D/AndroidRuntime(14135): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.639 D/AndroidRuntime(14135): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.640 I/AndroidRuntime(14135): VM exiting with result code 0.
+12-22 10:40:01.805 D/AndroidRuntime(14191): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.860 D/AndroidRuntime(14191): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.862 I/AndroidRuntime(14191): VM exiting with result code 0.
+12-22 10:40:02.000 D/AndroidRuntime(14209): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:02.036 D/AndroidRuntime(14209): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:02.037 I/AndroidRuntime(14209): VM exiting with result code 0.
+12-22 10:40:02.159 D/AndroidRuntime(14228): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:02.194 D/AndroidRuntime(14228): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:02.196 D/AndroidRuntime(14228): Shutting down VM
+12-22 10:40:03.856 D/AndroidRuntime(14247): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:03.898 D/AndroidRuntime(14247): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:03.925 I/AndroidRuntime(14247): VM exiting with result code 0.
+12-22 10:40:04.063 D/AndroidRuntime(14276): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:04.100 D/AndroidRuntime(14276): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:04.102 I/AndroidRuntime(14276): VM exiting with result code 0.
+12-22 10:40:04.217 D/AndroidRuntime(14317): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:04.256 D/AndroidRuntime(14317): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:04.258 I/AndroidRuntime(14317): VM exiting with result code 0.
+12-22 10:40:04.525 I/chromium(14359): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:05.247 I/chromium(14425): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:05.261 I/chromium(14397): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:21.272 D/AndroidRuntime(14534): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:21.310 D/AndroidRuntime(14534): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:23.071 D/AndroidRuntime(14534): Shutting down VM
+12-22 10:40:23.277 D/AndroidRuntime(14552): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:23.314 D/AndroidRuntime(14552): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:24.333 D/AndroidRuntime(14552): Shutting down VM
+12-22 10:40:24.463 D/AndroidRuntime(14568): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:24.499 D/AndroidRuntime(14568): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:25.520 D/AndroidRuntime(14568): Shutting down VM
+12-22 10:40:25.969 D/AndroidRuntime(14599): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:26.006 D/AndroidRuntime(14599): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:26.060 I/AndroidRuntime(14599): VM exiting with result code 0.
+12-22 10:40:26.415 D/AndroidRuntime(14622): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:26.492 D/AndroidRuntime(14622): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:26.494 I/AndroidRuntime(14622): VM exiting with result code 0.
+12-22 10:40:26.639 D/AndroidRuntime(14646): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:26.677 D/AndroidRuntime(14646): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:26.678 I/AndroidRuntime(14646): VM exiting with result code 0.
+12-22 10:40:26.907 I/chromium(14707): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:27.915 I/chromium(14774): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:27.959 I/chromium(14741): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:43.920 D/AndroidRuntime(14852): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:43.957 D/AndroidRuntime(14852): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:45.016 D/AndroidRuntime(14852): Shutting down VM
+12-22 10:40:45.240 D/AndroidRuntime(14869): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:45.283 D/AndroidRuntime(14869): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:46.305 D/AndroidRuntime(14869): Shutting down VM
+12-22 10:40:46.441 D/AndroidRuntime(14884): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:46.479 D/AndroidRuntime(14884): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:47.500 D/AndroidRuntime(14884): Shutting down VM
+12-22 10:40:51.996 D/AndroidRuntime(14918): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:52.039 D/AndroidRuntime(14918): Calling main entry com.android.commands.input.Input
+12-22 10:40:52.040 D/AndroidRuntime(14918): Shutting down VM
+12-22 10:40:52.041 I/AndroidRuntime(14918): NOTE: attach of thread 'Binder:14918_1' failed
+12-22 10:40:53.198 D/AndroidRuntime(14927): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:53.236 D/AndroidRuntime(14927): Calling main entry com.android.commands.wm.Wm
+12-22 10:40:53.236 D/AndroidRuntime(14927): Shutting down VM
+12-22 10:40:53.238 I/AndroidRuntime(14927): NOTE: attach of thread 'Binder:14927_1' failed
+12-22 10:40:53.352 D/AndroidRuntime(14936): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:53.387 D/AndroidRuntime(14936): Calling main entry com.android.commands.input.Input
+12-22 10:40:53.395 D/AndroidRuntime(14936): Shutting down VM
+12-22 10:40:54.548 D/AndroidRuntime(14958): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:54.584 D/AndroidRuntime(14958): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-22 10:40:54.598 D/AndroidRuntime(14958): Shutting down VM
+12-22 10:40:01.290 D/AndroidRuntime(15154): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.326 D/AndroidRuntime(15154): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.328 I/AndroidRuntime(15154): VM exiting with result code 0.
+12-22 10:40:01.449 D/AndroidRuntime(15171): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.485 D/AndroidRuntime(15171): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.486 I/AndroidRuntime(15171): VM exiting with result code 0.
+12-22 10:40:01.602 D/AndroidRuntime(15181): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.639 D/AndroidRuntime(15181): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.641 I/AndroidRuntime(15181): VM exiting with result code 0.
+12-22 10:40:01.765 D/AndroidRuntime(15192): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.811 D/AndroidRuntime(15192): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:01.812 I/AndroidRuntime(15192): VM exiting with result code 0.
+12-22 10:40:01.942 D/AndroidRuntime(15206): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.979 D/AndroidRuntime(15206): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:01.980 D/AndroidRuntime(15206): Shutting down VM
+12-22 10:40:03.625 D/AndroidRuntime(15223): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:03.662 D/AndroidRuntime(15223): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:03.690 I/AndroidRuntime(15223): VM exiting with result code 0.
+12-22 10:40:03.869 D/AndroidRuntime(15235): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:03.907 D/AndroidRuntime(15235): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:03.908 I/AndroidRuntime(15235): VM exiting with result code 0.
+12-22 10:40:04.027 D/AndroidRuntime(15264): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:04.063 D/AndroidRuntime(15264): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:04.064 I/AndroidRuntime(15264): VM exiting with result code 0.
+12-22 10:40:09.128 I/AlaheleTrip(15296): mark 1.
+12-22 10:40:09.382 I/chromium(15322): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:10.180 I/chromium(15389): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:10.227 I/chromium(15358): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:22.229 D/AndroidRuntime(15489): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:22.269 D/AndroidRuntime(15489): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:24.092 D/AndroidRuntime(15489): Shutting down VM
+12-22 10:40:24.297 D/AndroidRuntime(15507): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:24.334 D/AndroidRuntime(15507): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:25.355 D/AndroidRuntime(15507): Shutting down VM
+12-22 10:40:25.722 D/AndroidRuntime(15528): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:25.759 D/AndroidRuntime(15528): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:26.782 D/AndroidRuntime(15528): Shutting down VM
+12-22 10:40:48.911 D/AndroidRuntime(15565): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:48.948 D/AndroidRuntime(15565): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:49.977 D/AndroidRuntime(15565): Shutting down VM
+12-22 10:40:50.178 D/AndroidRuntime(15580): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:50.214 D/AndroidRuntime(15580): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:51.245 D/AndroidRuntime(15580): Shutting down VM
+12-22 10:40:51.380 D/AndroidRuntime(15593): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:51.417 D/AndroidRuntime(15593): Calling main entry com.android.commands.wm.Wm
+12-22 10:40:51.418 D/AndroidRuntime(15593): Shutting down VM
+12-22 10:40:51.420 I/AndroidRuntime(15593): NOTE: attach of thread 'Binder:15593_1' failed
+12-22 10:40:51.539 D/AndroidRuntime(15602): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:51.576 D/AndroidRuntime(15602): Calling main entry com.android.commands.input.Input
+12-22 10:40:51.580 D/AndroidRuntime(15602): Shutting down VM
+12-22 10:40:57.617 I/AlaheleTrip(15637): mark 2.
+12-22 10:40:57.761 D/AndroidRuntime(15651): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:57.799 D/AndroidRuntime(15651): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:58.826 D/AndroidRuntime(15651): Shutting down VM
+12-22 10:40:58.970 D/AndroidRuntime(15668): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:59.006 D/AndroidRuntime(15668): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:00.095 D/AndroidRuntime(15668): Shutting down VM
+12-22 10:41:00.858 D/AndroidRuntime(15686): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:00.895 D/AndroidRuntime(15686): Calling main entry com.android.commands.wm.Wm
+12-22 10:41:00.896 D/AndroidRuntime(15686): Shutting down VM
+12-22 10:41:01.016 D/AndroidRuntime(15696): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:01.059 D/AndroidRuntime(15696): Calling main entry com.android.commands.input.Input
+12-22 10:41:01.068 D/AndroidRuntime(15696): Shutting down VM
+12-22 10:41:01.318 I/AlaheleTrip(15301): following 1 rides
+12-22 10:41:20.865 D/AndroidRuntime(15788): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:20.904 D/AndroidRuntime(15788): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:21.922 D/AndroidRuntime(15788): Shutting down VM
+12-22 10:41:22.125 D/AndroidRuntime(15801): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:22.192 D/AndroidRuntime(15801): Calling main entry com.android.commands.input.Input
+12-22 10:41:22.197 D/AndroidRuntime(15801): Shutting down VM
+12-22 10:41:23.850 D/AndroidRuntime(15824): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:23.891 D/AndroidRuntime(15824): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:24.910 D/AndroidRuntime(15824): Shutting down VM
+12-22 10:41:38.191 D/AndroidRuntime(15957): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:38.250 D/AndroidRuntime(15957): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:39.274 D/AndroidRuntime(15957): Shutting down VM
+12-22 10:41:39.420 D/AndroidRuntime(15975): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:39.457 D/AndroidRuntime(15975): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:40.478 D/AndroidRuntime(15975): Shutting down VM
+12-22 10:41:41.352 D/AndroidRuntime(15990): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:41.411 D/AndroidRuntime(15990): Calling main entry com.android.commands.wm.Wm
+12-22 10:41:41.412 D/AndroidRuntime(15990): Shutting down VM
+12-22 10:41:41.415 I/AndroidRuntime(15990): NOTE: attach of thread 'Binder:15990_2' failed
+12-22 10:41:41.558 D/AndroidRuntime(16000): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:41.595 D/AndroidRuntime(16000): Calling main entry com.android.commands.input.Input
+12-22 10:41:41.598 D/AndroidRuntime(16000): Shutting down VM
+12-22 10:41:41.675 I/AlaheleTrip(15301): turned off
+12-22 10:41:42.978 D/AndroidRuntime(16030): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:43.015 D/AndroidRuntime(16030): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:44.035 D/AndroidRuntime(16030): Shutting down VM
+12-22 10:41:44.258 D/AndroidRuntime(16047): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:44.295 D/AndroidRuntime(16047): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:45.317 D/AndroidRuntime(16047): Shutting down VM
+12-22 10:41:46.167 D/AndroidRuntime(16060): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:46.227 D/AndroidRuntime(16060): Calling main entry com.android.commands.wm.Wm
+12-22 10:41:46.228 D/AndroidRuntime(16060): Shutting down VM
+12-22 10:41:46.367 D/AndroidRuntime(16070): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:46.405 D/AndroidRuntime(16070): Calling main entry com.android.commands.input.Input
+12-22 10:41:46.410 D/AndroidRuntime(16070): Shutting down VM
+12-22 10:41:46.491 I/AlaheleTrip(15301): following 1 rides
+12-22 10:51:15.208 D/AndroidRuntime(16115): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:51:15.245 D/AndroidRuntime(16115): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-22 10:51:15.378 D/AndroidRuntime(16115): Shutting down VM
+12-22 10:51:15.594 D/AndroidRuntime(16152): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:51:15.660 D/AndroidRuntime(16152): Calling main entry com.android.commands.svc.Svc
+12-22 10:51:15.661 D/AndroidRuntime(16152): Shutting down VM
+12-22 10:51:15.856 D/AndroidRuntime(16163): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:51:15.900 D/AndroidRuntime(16163): Calling main entry com.android.commands.input.Input
+12-22 10:51:15.913 D/AndroidRuntime(16163): Shutting down VM
+12-22 10:51:15.918 I/AndroidRuntime(16163): NOTE: attach of thread 'Binder:16163_1' failed
+12-22 10:51:33.005 I/AlaheleTrip(16200): mark 3.
+--------- beginning of system
+12-22 10:55:37.837 I/chromium(17437): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:55:37.883 I/chromium(17437): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:55:37.885 W/ActivityManager( 1625): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService1 in 1000ms
+12-22 10:55:37.886 W/chromium(15322): [WARNING:compositor_view.cc(257)] Child process died (type=6) pid=17437)
+12-22 10:55:37.919 I/chromium(17458): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:55:37.953 I/chromium(17458): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:55:37.955 W/ActivityManager( 1625): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService2 in 1000ms
+12-22 10:55:37.956 W/chromium(15322): [WARNING:compositor_view.cc(257)] Child process died (type=6) pid=17458)
+12-22 10:56:59.379 I/AlaheleTrip(15301): event NEXT ride 1
+12-22 10:56:59.426 I/AlaheleTrip(15301): no vibration motor: a sound instead
+12-22 10:57:22.400 W/ActivityManager( 1625): Background start not allowed: service Intent { cmp=com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService } to com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService from pid=14262 uid=10065 pkg=com.google.android.apps.photos
+12-22 10:57:22.467 W/ActivityManager( 1625): Background start not allowed: service Intent { cmp=com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService } to com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService from pid=14262 uid=10065 pkg=com.google.android.apps.photos
+12-22 10:57:32.479 W/ActivityManager( 1625): Background start not allowed: service Intent { cmp=com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService } to com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskService from pid=14262 uid=10065 pkg=com.google.android.apps.photos
+12-22 10:57:41.387 I/AlaheleTrip(15301): event HERE ride 1
+12-22 10:57:41.407 I/AlaheleTrip(15301): no vibration motor: a sound instead
+12-22 10:58:05.269 D/AndroidRuntime(18295): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:05.306 D/AndroidRuntime(18295): Calling main entry com.android.commands.input.Input
+12-22 10:58:05.312 D/AndroidRuntime(18295): Shutting down VM
+12-22 10:58:06.458 D/AndroidRuntime(18305): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:06.496 D/AndroidRuntime(18305): Calling main entry com.android.commands.wm.Wm
+12-22 10:58:06.497 D/AndroidRuntime(18305): Shutting down VM
+12-22 10:58:06.721 D/AndroidRuntime(18315): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:06.810 D/AndroidRuntime(18315): Calling main entry com.android.commands.input.Input
+12-22 10:58:07.001 D/AndroidRuntime(18315): Shutting down VM
+12-22 10:58:08.162 D/AndroidRuntime(18330): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:08.197 D/AndroidRuntime(18330): Calling main entry com.android.commands.input.Input
+12-22 10:58:08.206 D/AndroidRuntime(18330): Shutting down VM
+12-22 10:58:08.511 D/AndroidRuntime(18340): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:08.582 D/AndroidRuntime(18340): Calling main entry com.android.commands.input.Input
+12-22 10:58:08.605 W/ActivityManager( 1625): Expected user 0 in state RUNNING_LOCKED but was in state RUNNING_UNLOCKED
+12-22 10:58:08.638 D/AndroidRuntime(18340): Shutting down VM
+12-22 10:58:10.335 D/AndroidRuntime(18372): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:10.410 D/AndroidRuntime(18372): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-22 10:58:10.413 W/ActivityManager( 1625): Expected user 0 in state RUNNING_LOCKED but was in state RUNNING_UNLOCKED
+12-22 10:58:10.426 D/AndroidRuntime(18372): Shutting down VM
+12-22 10:58:10.617 D/AndroidRuntime(18383): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:10.673 D/AndroidRuntime(18383): Calling main entry com.android.commands.svc.Svc
+12-22 10:58:10.675 D/AndroidRuntime(18383): Shutting down VM
+12-22 10:58:10.678 I/AndroidRuntime(18383): NOTE: attach of thread 'Binder:18383_1' failed
+12-22 10:58:12.826 D/AndroidRuntime(18405): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:12.862 D/AndroidRuntime(18405): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:13.907 D/AndroidRuntime(18405): Shutting down VM
+12-22 10:58:14.127 D/AndroidRuntime(18421): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:14.180 D/AndroidRuntime(18421): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:15.207 D/AndroidRuntime(18421): Shutting down VM
+12-22 10:58:15.647 D/AndroidRuntime(18452): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:15.683 D/AndroidRuntime(18452): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:16.704 D/AndroidRuntime(18452): Shutting down VM
+12-22 10:58:16.838 D/AndroidRuntime(18468): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:16.874 D/AndroidRuntime(18468): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:17.896 D/AndroidRuntime(18468): Shutting down VM
+12-22 10:58:18.743 D/AndroidRuntime(18481): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:18.793 D/AndroidRuntime(18481): Calling main entry com.android.commands.wm.Wm
+12-22 10:58:18.794 D/AndroidRuntime(18481): Shutting down VM
+12-22 10:58:18.915 D/AndroidRuntime(18491): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:18.950 D/AndroidRuntime(18491): Calling main entry com.android.commands.input.Input
+12-22 10:58:18.956 D/AndroidRuntime(18491): Shutting down VM
+12-22 10:58:20.111 D/AndroidRuntime(18501): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:20.159 D/AndroidRuntime(18501): Calling main entry com.android.commands.input.Input
+12-22 10:58:20.164 D/AndroidRuntime(18501): Shutting down VM
+12-22 10:58:20.412 I/chromium(15322): [INFO:CONSOLE(0)] "ResizeObserver loop limit exceeded", source: https://alahele.app/?source=app (0)
+12-22 10:58:20.583 I/AlaheleTrip(15301): turned off
+12-22 10:58:21.081 W/ActivityManager( 1625): setHasOverlayUi called on unknown pid: 3974

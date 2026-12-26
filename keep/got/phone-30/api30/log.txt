@@ -1,0 +1,54 @@
+--------- beginning of main
+--------- beginning of system
+12-26 13:29:34.939 D/AndroidRuntime(14159): Shutting down VM
+12-26 13:29:35.692 D/AndroidRuntime(14181): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 13:29:35.695 I/AndroidRuntime(14181): Using default boot image
+12-26 13:29:35.695 I/AndroidRuntime(14181): Leaving lock profiling enabled
+12-26 13:29:35.764 D/AndroidRuntime(14181): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 13:29:36.781 D/AndroidRuntime(14181): Shutting down VM
+12-26 13:29:37.228 D/AndroidRuntime(14198): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 13:29:37.229 I/AndroidRuntime(14198): Using default boot image
+12-26 13:29:37.229 I/AndroidRuntime(14198): Leaving lock profiling enabled
+12-26 13:29:37.265 D/AndroidRuntime(14198): Calling main entry com.android.commands.input.Input
+12-26 13:29:37.267 D/AndroidRuntime(14198): Shutting down VM
+12-26 13:29:38.693 I/AlaheleTrip(14217): mark 22.
+12-26 13:29:38.719 W/AlaheleTrip(13487): unreadable trip
+12-26 13:29:38.719 W/AlaheleTrip(13487): org.json.JSONException: Value xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+12-26 13:29:38.719 W/AlaheleTrip(13487): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx of type java.lang.String cannot be converted to JSONObject
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at org.json.JSON.typeMismatch(JSON.java:112)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at org.json.JSONObject.<init>(JSONObject.java:169)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at org.json.JSONObject.<init>(JSONObject.java:182)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at app.alahele.d.<init>(SourceFile:35)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at app.alahele.TripActivity.n(SourceFile:131)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at app.alahele.TripActivity.onCreate(SourceFile:65)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.Activity.performCreate(Activity.java:7994)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.Activity.performCreate(Activity.java:7978)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1309)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3422)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:85)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2066)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.os.Looper.loop(Looper.java:223)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-26 13:29:38.719 W/AlaheleTrip(13487): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-26 13:29:38.979 D/AndroidRuntime(14228): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 13:29:38.983 I/AndroidRuntime(14228): Using default boot image
+12-26 13:29:38.983 I/AndroidRuntime(14228): Leaving lock profiling enabled
+12-26 13:29:39.057 D/AndroidRuntime(14228): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 13:29:40.074 D/AndroidRuntime(14228): Shutting down VM
+12-26 13:29:40.816 D/AndroidRuntime(14251): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 13:29:40.818 I/AndroidRuntime(14251): Using default boot image
+12-26 13:29:40.818 I/AndroidRuntime(14251): Leaving lock profiling enabled
+12-26 13:29:40.880 D/AndroidRuntime(14251): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 13:29:41.894 D/AndroidRuntime(14251): Shutting down VM
+12-26 13:29:42.344 D/AndroidRuntime(14267): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 13:29:42.345 I/AndroidRuntime(14267): Using default boot image
+12-26 13:29:42.345 I/AndroidRuntime(14267): Leaving lock profiling enabled
+12-26 13:29:42.383 D/AndroidRuntime(14267): Calling main entry com.android.commands.input.Input
+12-26 13:29:42.386 D/AndroidRuntime(14267): Shutting down VM
+--------- beginning of kernel

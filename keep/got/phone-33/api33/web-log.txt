@@ -1,0 +1,58 @@
+--------- beginning of main
+12-22 10:51:31.644 I/AlaheleTrip(19283): mark 3.
+12-22 10:56:58.050 I/AlaheleTrip(17593): event NEXT ride 1
+--------- beginning of system
+12-22 10:56:58.051 E/ActivityManager(  494): Cancel pending or running compactions as system is awake
+12-22 10:56:58.103 I/AlaheleTrip(17593): buzz
+12-22 10:57:40.055 I/AlaheleTrip(17593): event HERE ride 1
+12-22 10:57:40.057 E/ActivityManager(  494): Cancel pending or running compactions as system is awake
+12-22 10:57:40.060 I/AlaheleTrip(17593): buzz
+12-22 10:58:04.180 E/ActivityManager(  494): Cancel pending or running compactions as system is awake
+12-22 10:58:07.876 D/AndroidRuntime(21513): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:07.878 I/AndroidRuntime(21513): Using default boot image
+12-22 10:58:07.878 I/AndroidRuntime(21513): Leaving lock profiling enabled
+12-22 10:58:07.935 D/AndroidRuntime(21513): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-22 10:58:07.956 W/ActivityManager(  494): UserLifecycleEvent 5 received without an active userJourneySession.
+12-22 10:58:08.127 D/AndroidRuntime(21513): Shutting down VM
+12-22 10:58:08.987 D/AndroidRuntime(21543): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:08.989 I/AndroidRuntime(21543): Using default boot image
+12-22 10:58:08.989 I/AndroidRuntime(21543): Leaving lock profiling enabled
+12-22 10:58:09.048 D/AndroidRuntime(21543): Calling main entry com.android.commands.svc.Svc
+12-22 10:58:09.049 D/AndroidRuntime(21543): Shutting down VM
+12-22 10:58:15.088 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:15.318 D/AndroidRuntime(21641): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:15.320 I/AndroidRuntime(21641): Using default boot image
+12-22 10:58:15.321 I/AndroidRuntime(21641): Leaving lock profiling enabled
+12-22 10:58:15.375 D/AndroidRuntime(21641): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:16.052 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:16.391 D/AndroidRuntime(21641): Shutting down VM
+12-22 10:58:16.451 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:17.050 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:17.283 D/AndroidRuntime(21663): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:17.285 I/AndroidRuntime(21663): Using default boot image
+12-22 10:58:17.285 I/AndroidRuntime(21663): Leaving lock profiling enabled
+12-22 10:58:17.337 D/AndroidRuntime(21663): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:18.049 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:18.374 D/AndroidRuntime(21663): Shutting down VM
+12-22 10:58:18.416 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:19.049 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:19.475 D/AndroidRuntime(21699): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:19.477 I/AndroidRuntime(21699): Using default boot image
+12-22 10:58:19.477 I/AndroidRuntime(21699): Leaving lock profiling enabled
+12-22 10:58:19.530 D/AndroidRuntime(21699): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:20.051 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:20.553 D/AndroidRuntime(21699): Shutting down VM
+12-22 10:58:20.586 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:21.049 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:21.437 D/AndroidRuntime(21720): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:21.439 I/AndroidRuntime(21720): Using default boot image
+12-22 10:58:21.439 I/AndroidRuntime(21720): Leaving lock profiling enabled
+12-22 10:58:21.494 D/AndroidRuntime(21720): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:22.049 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:22.526 D/AndroidRuntime(21720): Shutting down VM
+12-22 10:58:22.541 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:23.049 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:24.071 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:25.242 I/AndroidRuntime(21753): VM exiting with result code 0, cleanup skipped.
+12-22 10:58:25.255 I/AlaheleTrip(17593): turned off
+12-22 10:58:26.137 E/chromium(17506): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3c0602287f00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command

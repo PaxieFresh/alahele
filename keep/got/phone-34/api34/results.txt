@@ -1,0 +1,39 @@
+api 34 : 38/38 passed
+PASS installs | 
+PASS no background location asked for | 
+PASS version 1.2.0 (3) | 
+PASS has a key of its own | 
+PASS no crash on opening | 
+PASS a stranger can’t start a trip | ['         1798289337.128  4330  4330 W AlaheleTrip: wrong key']
+PASS asks for location the first time | topResumedActivity=ActivityRecord{1f129f5 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t11
+PASS a no is explained, not ignored | Don.t allow
+PASS and nothing is left running | 
+PASS says when location is off on the phone | []
+PASS starts from the page | ['         1798289375.523  4330  4330 I AlaheleTrip: following 1 rides']
+PASS a message says what it is doing | [('41', '8 from Kapiʻolani Bl + Keʻeaumoku St', 'Get off at Ala Moana Center. Buzzes one stop before, even when locked.')]
+PASS the phone is locked and dark | 
+PASS quiet while waiting at the stop | ['         1798289375.523  4330  4330 I AlaheleTrip: following 1 rides']
+PASS LOCKED: buzzes once, one stop before | ([('NEXT', 1686, 1), ('HERE', 1910, 1), ('DONE', 1943, 1)], 'zone from', 1671, 'stop', 1943)
+PASS LOCKED: the phone really vibrated, or made a sound if it has no motor | (0, {'NEXT': 1, 'HERE': 2, 'DONE': 2}, ['    createTime: 12-26 12:53:04.111, startTime: 12-26 12:53:04.112, endTime: 12-26 12:53:05.213, durationMs: 1101, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=0.0, frequencyHz=0.0, duration=0}, Step{amplitude=1.0, frequencyHz=0.0, 
+PASS LOCKED: the message names the stop | [('42', 'Your stop is next', 'Get off at Ala Moana Center. Pull the cord or press the stop button.'), ('41', '1 stop to go', 'Get off at Ala Moana Center. Buzzes one stop before, even when locked.')]
+PASS LOCKED: buzzes again at the stop | [('NEXT', 1686, 1), ('HERE', 1910, 1), ('DONE', 1943, 1)]
+PASS it ends by itself | [('NEXT', 1686, 1), ('HERE', 1910, 1), ('DONE', 1943, 1)]
+PASS and clears its message | [('42', 'Get off here', 'This is Ala Moana Center.')]
+PASS GPS LOST: still buzzes, by the timetable | ([24, ['         1798289851.810  4330  4330 I AlaheleTrip: event NEXT by the timetable ride 1']], [('42', 'Your stop may be next', 'No GPS right now. By the timetable, Ala Moana Center is next. Check where you are.'), ('41', '4 stops to go', 'No GPS right now. Counting by the timetable.')])
+PASS GPS LOST: the card says it is going by the timetable | [('42', 'Your stop may be next', 'No GPS right now. By the timetable, Ala Moana Center is next. Check where you are.'), ('41', '4 stops to go', 'No GPS right now. Counting by the timetable.')]
+PASS ending the trip turns it off | 
+PASS and leaves no messages | []
+PASS ASLEEP: told that the stop is behind | ['         1798290028.567  4330  4330 I AlaheleTrip: buzz', '         1798290058.887  4330  4330 I AlaheleTrip: event MISSED ride 1', '         1798290058.895  4330  4330 I AlaheleTrip: buzz', '         1798290058.896  4330  4330 I AlaheleTrip: event DONE ride 1']
+PASS KILLED: comes back by itself within half a minute, or says so | (2, ['         1798290137.194  9555  9555 I AlaheleTrip: following 1 rides again'])
+PASS KILLED: then still buzzes one stop before, once | ([('NEXT', 1694, 1), ('HERE', 1906, 1)], 'stop before at', 1705.8)
+PASS KILLED: and GPS works again | ([('NEXT', 1694, 1), ('HERE', 1906, 1)], [('42', 'Get off here', 'This is Ala Moana Center.'), ('41', 'Get off here', 'This is Ala Moana Center.')], ['         1798290255.171  9555  9555 I AlaheleTrip: event NEXT ride 1', '         1798290255.268  9555  9555 I AlaheleTrip: buzz', '         179829027
+PASS KILLED, then stopped again by Android: back, or says so, within 240 s | (0, 'running', 'not told', ['     1798290303.642 10460 10460 I AlaheleTrip: following 1 rides again'], 'Uid mode: FINE_LOCATION: foreground\nFINE_LOCATION: allow; time=+2s444ms ago')
+PASS KILLED, then stopped again by Android: and still buzzes before the stop | ([('NEXT', 1694, 1), ('HERE', 1905, 1)], [('42', 'Get off here', 'This is Ala Moana Center.'), ('41', 'Get off here', 'This is Ala Moana Center.')])
+PASS STOPPED by Android: back, or says so, within 15 s | (1, 'not running', 'told', ['eleTrip: \tat android.app.ActivityThread.main(ActivityThread.java:8177)', '0460 W AlaheleTrip: \tat java.lang.reflect.Method.invoke(Native Method)', '.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)', 'Trip: \tat com.android.internal.os.ZygoteInit.m
+PASS STOPPED by Android: one tap brings it back | ['         1798290484.905 10460 10460 I AlaheleTrip: following 1 rides']
+PASS WATCHDOG: a dead service is noticed: started again, or told | (True, [('42', 'Your stop buzz was turned off', 'Your phone closed it. Tap here to turn it back on.')], ['         1798290493.448 11626 11626 W AlaheleTrip: \tat java.lang.reflect.Method.invoke(Native Method)', '         1798290493.448 11626 11626 W AlaheleTrip: \tat com.android.internal.os.RuntimeI
+PASS WATCHDOG: one tap turns it back on | ['         1798290493.454 11626 11626 W AlaheleTrip: said that it was closed', '         1798290495.722 11626 11626 I AlaheleTrip: following 1 rides']
+PASS BATTERY SAVER: still runs | ([('41', '8 from Kapiʻolani Bl + Keʻeaumoku St', 'Get off at Ala Moana Center. Buzzes one stop before, even when locked.')], 'location_mode: \n    location_mode=3\n    location_mode=3\n    location_mode=0\n    location_mode=0\n    location_mode=3')
+PASS speaks the rider’s language | [('41', 'Kapiʻolani Bl + Keʻeaumoku St で 8 を待っています', 'Ala Moana Center で降ります。')]
+PASS a trip that can’t be read is refused, and says so | 
+PASS no crashes at all | []

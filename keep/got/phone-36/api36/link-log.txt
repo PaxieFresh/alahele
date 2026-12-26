@@ -1,0 +1,192 @@
+--------- beginning of main
+12-26 03:08:55.033 I/AlaheleTrip(11664): mark 21.
+12-26 03:08:55.074 W/AlaheleTrip(11108): unreadable trip
+12-26 03:08:55.074 W/AlaheleTrip(11108): org.json.JSONException: Value xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+12-26 03:08:55.074 W/AlaheleTrip(11108): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx of type java.lang.String cannot be converted to JSONObject
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at org.json.JSON.typeMismatch(JSON.java:112)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at org.json.JSONObject.<init>(JSONObject.java:172)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at org.json.JSONObject.<init>(JSONObject.java:185)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at app.alahele.d.<init>(SourceFile:35)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at app.alahele.TripActivity.n(SourceFile:131)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at app.alahele.TripActivity.onCreate(SourceFile:65)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.Activity.performCreate(Activity.java:9155)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.Activity.performCreate(Activity.java:9133)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1521)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4262)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4467)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:222)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2823)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.os.Looper.loopOnce(Looper.java:248)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.os.Looper.loop(Looper.java:338)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-26 03:08:55.074 W/AlaheleTrip(11108): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-26 03:08:55.852 D/AndroidRuntime(11677): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:08:55.856 I/AndroidRuntime(11677): Using default boot image
+12-26 03:08:55.862 I/AndroidRuntime(11677): Leaving lock profiling enabled
+12-26 03:08:56.087 D/AndroidRuntime(11677): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:08:57.116 D/AndroidRuntime(11677): Shutting down VM
+12-26 03:08:58.007 D/AndroidRuntime(11697): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:08:58.009 I/AndroidRuntime(11697): Using default boot image
+12-26 03:08:58.009 I/AndroidRuntime(11697): Leaving lock profiling enabled
+12-26 03:08:58.066 D/AndroidRuntime(11697): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:08:59.089 D/AndroidRuntime(11697): Shutting down VM
+--------- beginning of system
+12-26 03:09:07.577 W/ActivityManager(  644): Receiver with filter android.content.IntentFilter@e40bf12 already registered for pid 1321, callerPackage is com.android.settings
+12-26 03:09:07.577 W/ActivityManager(  644): Receiver with filter android.content.IntentFilter@cbf48e0 already registered for pid 1004, callerPackage is com.android.systemui
+12-26 03:09:08.485 W/chromium( 3256): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-26 03:09:09.158 I/chromium(11913): [1226/130909.158459:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-26 03:09:09.160 I/chromium(11913): [1226/130909.160399:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-26 03:09:09.246 W/ActivityManager(  644): Slow operation: 66ms so far, now at startProcess: returned from zygote!
+12-26 03:09:09.607 W/chromium(11994): [WARNING:runtime_features.cc(560)] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-26 03:09:09.607 W/chromium(11994): [WARNING:runtime_features.cc(585)] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-26 03:09:09.607 W/chromium(11994): [WARNING:runtime_features.cc(606)] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-26 03:09:09.654 W/chromium(11913): [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+12-26 03:09:09.920 W/chromium(11913): [1226/130909.920040:WARNING:components/cronet/url_request_context_config.cc:769] Unrecognized Cronet experimental option "enable_telemetry" with params "true
+12-26 03:09:09.920 W/chromium(11913): 
+12-26 03:09:10.112 E/chromium(12084): [1226/130910.111929:ERROR:aw_component_update_service.cc(285)] No directory found for component llkgjffcdpffmhiakmfcdcblohccpfmo
+12-26 03:09:10.484 W/chromium( 5241): [1226/130910.484691:WARNING:components/cronet/url_request_context_config.cc:769] Unrecognized Cronet experimental option "enable_telemetry" with params "true
+12-26 03:09:10.484 W/chromium( 5241): 
+12-22 20:40:00.195 W/ActivityManager(  644): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE xflg=0x4 pkg=com.android.vending } U=0: not found
+12-22 10:40:00.302 I/AndroidRuntime( 3624): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:00.536 E/ActivityManager(  644): Unable to freeze binder for 11108: -11
+12-22 10:40:01.104 W/ActivityManager(  644): setHasOverlayUi called on unknown pid: 3256
+12-22 10:40:01.104 W/ActivityManager(  644): setHasOverlayUi called on unknown pid: 11108
+12-22 10:40:01.110 W/ActivityManager(  644): pid 644 system sent binder code 7 with flags 1 to frozen apps and got error -32
+12-22 10:40:01.472 W/ActivityManager(  644): pid 2685 com.google.android.documentsui sent binder code 1 with flags 2 to frozen apps and got error -2147483646
+12-22 10:40:01.610 W/ActivityManager(  644): Slow operation: 91ms so far, now at startProcess: done updating battery stats
+12-22 10:40:01.610 W/ActivityManager(  644): Slow operation: 91ms so far, now at startProcess: building log message
+12-22 10:40:01.610 W/ActivityManager(  644): Slow operation: 91ms so far, now at startProcess: starting to update pids map
+12-22 10:40:01.610 W/ActivityManager(  644): Slow operation: 91ms so far, now at startProcess: done updating pids map
+12-22 10:40:01.662 W/ActivityManager(  644): Unable to start service Intent { xflg=0x4 cmp=com.google.android.gms/nqy } U=0: not found
+12-22 10:40:03.128 D/AndroidRuntime(12418): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:03.149 I/AndroidRuntime(12418): Using default boot image
+12-22 10:40:03.149 I/AndroidRuntime(12418): Leaving lock profiling enabled
+12-22 10:40:03.311 D/AndroidRuntime(12418): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:03.329 D/AndroidRuntime(12418): Shutting down VM
+12-22 10:40:06.617 W/ActivityManager(  644): Slow operation: 71ms so far, now at startProcess: asking zygote to start proc
+12-22 10:40:06.650 W/ActivityManager(  644): Slow operation: 104ms so far, now at startProcess: returned from zygote!
+12-22 10:40:06.650 W/ActivityManager(  644): Slow operation: 104ms so far, now at startProcess: done updating battery stats
+12-22 10:40:06.651 W/ActivityManager(  644): Slow operation: 104ms so far, now at startProcess: building log message
+12-22 10:40:06.651 W/ActivityManager(  644): Slow operation: 104ms so far, now at startProcess: starting to update pids map
+12-22 10:40:06.653 W/ActivityManager(  644): Slow operation: 106ms so far, now at startProcess: done updating pids map
+12-22 10:40:09.148 W/ActivityManager(  644): Slow operation: 252ms so far, now at startProcess: returned from zygote!
+12-22 10:40:09.148 W/ActivityManager(  644): Slow operation: 252ms so far, now at startProcess: done updating battery stats
+12-22 10:40:09.148 W/ActivityManager(  644): Slow operation: 252ms so far, now at startProcess: building log message
+12-22 10:40:09.149 W/ActivityManager(  644): Slow operation: 252ms so far, now at startProcess: starting to update pids map
+12-22 10:40:09.149 W/ActivityManager(  644): Slow operation: 252ms so far, now at startProcess: done updating pids map
+12-22 10:40:09.853 I/chromium(12514): [INFO:chrome_browser_cloud_management_controller.cc(273)] Deferring CBCM Controller Initialization until it is unblocked.
+12-22 10:40:09.875 W/ActivityManager(  644): Unable to start service Intent { act=com.google.android.play.core.install.BIND_UPDATE_SERVICE xflg=0x4 pkg=com.android.vending } U=0: not found
+12-22 10:40:09.883 W/ActivityManager(  644): Unable to start service Intent { act=com.android.vending.setup.IDseService.BIND xflg=0x4 pkg=com.android.vending } U=0: not found
+12-22 10:40:09.883 W/ActivityManager(  644): Unbind failed: could not find connection for android.os.BinderProxy@90ccee9
+12-22 10:40:10.251 W/chromium(12602): [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+12-22 10:40:10.816 W/chromium(12514): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:11.679 E/chromium( 1511): [1222/104011.679141:ERROR:net/socket/ssl_client_socket_impl.cc:896] handshake failed; returned -1, SSL error code 1, net_error -201
+12-22 10:40:11.838 W/chromium(12514): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:14.502 W/chromium(12514): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:20.610 W/chromium(12514): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:20.984 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:21.046 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:21.093 I/chromium(12700): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.131 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12700)
+12-22 10:40:21.178 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:883094
+12-22 10:40:21.206 I/chromium(12717): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.221 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12717)
+12-22 10:40:21.266 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:21.332 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12733)
+12-22 10:40:21.354 I/chromium(12743): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.361 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12743)
+12-22 10:40:21.382 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2200227
+12-22 10:40:21.514 I/chromium(12765): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.525 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12765)
+12-22 10:40:21.534 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:609005
+12-22 10:40:21.571 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2992963
+12-22 10:40:21.607 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:214315
+12-22 10:40:21.619 I/chromium(12781): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.625 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12781)
+12-22 10:40:21.630 W/chromium(12514): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:24028
+12-22 10:40:21.703 I/chromium(12808): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.708 I/chromium(12816): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.715 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12808)
+12-22 10:40:21.717 I/chromium(12798): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:21.723 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12798)
+12-22 10:40:21.723 W/chromium(12514): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=12816)
+12-22 10:40:23.684 D/AndroidRuntime(12860): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:23.690 I/AndroidRuntime(12860): Using default boot image
+12-22 10:40:23.690 I/AndroidRuntime(12860): Leaving lock profiling enabled
+12-22 10:40:23.795 D/AndroidRuntime(12860): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:24.828 D/AndroidRuntime(12860): Shutting down VM
+12-22 10:40:25.707 D/AndroidRuntime(12880): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:25.709 I/AndroidRuntime(12880): Using default boot image
+12-22 10:40:25.709 I/AndroidRuntime(12880): Leaving lock profiling enabled
+12-22 10:40:25.765 D/AndroidRuntime(12880): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:26.784 D/AndroidRuntime(12880): Shutting down VM
+12-22 10:40:27.650 D/AndroidRuntime(12897): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:27.652 I/AndroidRuntime(12897): Using default boot image
+12-22 10:40:27.652 I/AndroidRuntime(12897): Leaving lock profiling enabled
+12-22 10:40:27.709 D/AndroidRuntime(12897): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:28.727 D/AndroidRuntime(12897): Shutting down VM
+12-22 10:40:29.915 W/ActivityManager(  644): setHasOverlayUi called on unknown pid: 12498
+12-22 10:40:29.935 I/AndroidRuntime(12577): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:29.953 W/ActivityManager(  644): setHasOverlayUi called on unknown pid: 12514
+12-22 10:40:31.177 W/ActivityManager(  644): pid 644 system sent binder code 7 with flags 1 to frozen apps and got error -32
+12-22 10:40:32.704 W/ActivityManager(  644): Slow operation: 76ms so far, now at startProcess: returned from zygote!
+12-22 10:40:33.205 W/ActivityManager(  644): Slow operation: 54ms so far, now at startProcess: done updating pids map
+12-22 10:40:33.329 I/chromium(12992): [INFO:chrome_browser_cloud_management_controller.cc(273)] Deferring CBCM Controller Initialization until it is unblocked.
+12-22 10:40:33.332 W/ActivityManager(  644): Unable to start service Intent { act=com.google.android.play.core.install.BIND_UPDATE_SERVICE xflg=0x4 pkg=com.android.vending } U=0: not found
+12-22 10:40:33.393 W/ActivityManager(  644): Unable to start service Intent { act=com.android.vending.setup.IDseService.BIND xflg=0x4 pkg=com.android.vending } U=0: not found
+12-22 10:40:33.422 W/ActivityManager(  644): Unbind failed: could not find connection for android.os.BinderProxy@2d153a7
+12-22 10:40:33.587 W/chromium(13063): [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+12-22 10:40:33.655 W/chromium(12992): [WARNING:digital_asset_links_handler.cc(168)] Statement failure matching fingerprint.
+12-22 10:40:33.655 W/chromium(12992): [WARNING:digital_asset_links_handler.cc(168)] Statement failure matching fingerprint.
+12-22 10:40:33.728 W/chromium(12992): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:33.972 E/chromium( 1511): [1222/104033.972788:ERROR:net/socket/ssl_client_socket_impl.cc:896] handshake failed; returned -1, SSL error code 1, net_error -201
+12-22 10:40:34.657 W/chromium(12992): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:35.499 W/chromium(12992): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:44.016 W/chromium(12992): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-22 10:40:44.179 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:44.224 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:44.243 I/chromium(13120): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.251 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13120)
+12-22 10:40:44.316 I/chromium(13136): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.325 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:883094
+12-22 10:40:44.328 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13136)
+12-22 10:40:44.414 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:44.420 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2200227
+12-22 10:40:44.484 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13153)
+12-22 10:40:44.509 I/chromium(13169): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.521 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13169)
+12-22 10:40:44.563 I/chromium(13179): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.574 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13179)
+12-22 10:40:44.582 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:609005
+12-22 10:40:44.668 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:214315
+12-22 10:40:44.672 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2992963
+12-22 10:40:44.717 I/chromium(13201): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.722 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13201)
+12-22 10:40:44.726 I/chromium(13213): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.734 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13213)
+12-22 10:40:44.737 W/chromium(12992): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:24028
+12-22 10:40:44.773 I/chromium(13245): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.778 I/chromium(13227): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-22 10:40:44.781 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13245)
+12-22 10:40:44.784 W/chromium(12992): [WARNING:compositor_view.cc(366)] Child process died (type=6) pid=13227)
+12-22 10:40:48.038 D/AndroidRuntime(13282): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:48.041 I/AndroidRuntime(13282): Using default boot image
+12-22 10:40:48.041 I/AndroidRuntime(13282): Leaving lock profiling enabled
+12-22 10:40:48.135 D/AndroidRuntime(13282): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:49.177 D/AndroidRuntime(13282): Shutting down VM
+12-22 10:40:50.078 D/AndroidRuntime(13302): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:50.081 I/AndroidRuntime(13302): Using default boot image
+12-22 10:40:50.082 I/AndroidRuntime(13302): Leaving lock profiling enabled
+12-22 10:40:50.178 D/AndroidRuntime(13302): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:51.203 D/AndroidRuntime(13302): Shutting down VM
+12-22 10:40:52.096 D/AndroidRuntime(13319): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:52.099 I/AndroidRuntime(13319): Using default boot image
+12-22 10:40:52.099 I/AndroidRuntime(13319): Leaving lock profiling enabled
+12-22 10:40:52.177 D/AndroidRuntime(13319): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:53.201 D/AndroidRuntime(13319): Shutting down VM

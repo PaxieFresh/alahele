@@ -1,0 +1,312 @@
+--------- beginning of main
+12-26 03:09:12.405 I/AlaheleTrip(12586): mark 21.
+12-26 03:09:12.447 W/AlaheleTrip(11626): unreadable trip
+12-26 03:09:12.447 W/AlaheleTrip(11626): org.json.JSONException: Value xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+12-26 03:09:12.447 W/AlaheleTrip(11626): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx of type java.lang.String cannot be converted to JSONObject
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at org.json.JSON.typeMismatch(JSON.java:112)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at org.json.JSONObject.<init>(JSONObject.java:172)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at org.json.JSONObject.<init>(JSONObject.java:185)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at app.alahele.d.<init>(SourceFile:35)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at app.alahele.TripActivity.n(SourceFile:131)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at app.alahele.TripActivity.onCreate(SourceFile:65)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.Activity.performCreate(Activity.java:8595)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.Activity.performCreate(Activity.java:8573)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1456)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3764)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3922)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:139)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:96)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2443)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.os.Looper.loopOnce(Looper.java:205)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.os.Looper.loop(Looper.java:294)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-26 03:09:12.447 W/AlaheleTrip(11626): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-26 03:09:13.548 D/AndroidRuntime(12598): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:09:13.562 I/AndroidRuntime(12598): Using default boot image
+12-26 03:09:13.562 I/AndroidRuntime(12598): Leaving lock profiling enabled
+12-26 03:09:13.824 D/AndroidRuntime(12598): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:09:15.044 D/AndroidRuntime(12598): Shutting down VM
+--------- beginning of system
+12-26 03:09:15.109 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 03:09:15.956 D/AndroidRuntime(12621): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:09:15.959 I/AndroidRuntime(12621): Using default boot image
+12-26 03:09:15.959 I/AndroidRuntime(12621): Leaving lock profiling enabled
+12-26 03:09:16.032 D/AndroidRuntime(12621): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:09:17.056 D/AndroidRuntime(12621): Shutting down VM
+12-26 03:09:17.072 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 03:09:25.893 D/AndroidRuntime(12683): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:09:25.896 I/AndroidRuntime(12683): Using default boot image
+12-26 03:09:25.896 I/AndroidRuntime(12683): Leaving lock profiling enabled
+12-26 03:09:25.967 D/AndroidRuntime(12683): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-26 03:09:25.969 D/AndroidRuntime(12683): Shutting down VM
+12-26 03:09:28.019 W/ActivityManager(  516): Receiver with filter android.content.IntentFilter@2208aa3 already registered for pid 826, callerPackage is com.android.systemui
+12-26 03:09:29.030 W/ActivityManager(  516): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-22 20:40:00.074 W/ActivityManager(  516): Slow operation: 58ms so far, now at startProcess: returned from zygote!
+12-22 20:40:00.083 W/ActivityManager(  516): Slow operation: 67ms so far, now at startProcess: done updating battery stats
+12-22 20:40:00.084 W/ActivityManager(  516): Slow operation: 68ms so far, now at startProcess: building log message
+12-22 20:40:00.084 W/ActivityManager(  516): Slow operation: 68ms so far, now at startProcess: starting to update pids map
+12-22 20:40:00.084 W/ActivityManager(  516): Slow operation: 68ms so far, now at startProcess: done updating pids map
+12-22 20:40:00.300 W/ActivityManager(  516): Slow operation: 62ms so far, now at startProcess: returned from zygote!
+12-22 20:40:00.308 W/ActivityManager(  516): Slow operation: 70ms so far, now at startProcess: done updating battery stats
+12-22 20:40:00.308 W/ActivityManager(  516): Slow operation: 70ms so far, now at startProcess: building log message
+12-22 20:40:00.308 W/ActivityManager(  516): Slow operation: 70ms so far, now at startProcess: starting to update pids map
+12-22 20:40:00.308 W/ActivityManager(  516): Slow operation: 70ms so far, now at startProcess: done updating pids map
+12-22 10:40:00.914 W/ActivityManager(  516): setHasOverlayUi called on unknown pid: 11626
+12-22 10:40:02.987 D/AndroidRuntime(13729): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:02.998 I/AndroidRuntime(13729): Using default boot image
+12-22 10:40:02.998 I/AndroidRuntime(13729): Leaving lock profiling enabled
+12-22 10:40:03.158 D/AndroidRuntime(13729): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:03.166 D/AndroidRuntime(13729): Shutting down VM
+12-22 10:40:03.174 I/AndroidRuntime(13729): NOTE: attach of thread 'binder:13729_2' failed
+12-22 10:40:10.162 W/ActivityManager(  516): Slow operation: 373ms so far, now at startProcess: returned from zygote!
+12-22 10:40:10.162 W/ActivityManager(  516): Slow operation: 373ms so far, now at startProcess: done updating battery stats
+12-22 10:40:10.162 W/ActivityManager(  516): Slow operation: 373ms so far, now at startProcess: building log message
+12-22 10:40:10.162 W/ActivityManager(  516): Slow operation: 373ms so far, now at startProcess: starting to update pids map
+12-22 10:40:10.163 W/ActivityManager(  516): Slow operation: 374ms so far, now at startProcess: done updating pids map
+12-22 10:40:11.564 I/chromium(13928): [INFO:policy_logger.cc(142)] :components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc(272) Deferring CBCM Controller Initialization until it is unblocked.
+12-22 10:40:13.018 W/ActivityManager(  516): Slow operation: 153ms so far, now at startProcess: returned from zygote!
+12-22 10:40:13.033 W/ActivityManager(  516): Slow operation: 168ms so far, now at startProcess: done updating battery stats
+12-22 10:40:13.033 W/ActivityManager(  516): Slow operation: 168ms so far, now at startProcess: building log message
+12-22 10:40:13.035 W/ActivityManager(  516): Slow operation: 170ms so far, now at startProcess: starting to update pids map
+12-22 10:40:13.035 W/ActivityManager(  516): Slow operation: 170ms so far, now at startProcess: done updating pids map
+12-22 10:40:23.798 W/ActivityManager(  516): Slow operation: 86ms so far, now at startProcess: returned from zygote!
+12-22 10:40:23.800 W/ActivityManager(  516): Slow operation: 88ms so far, now at startProcess: done updating battery stats
+12-22 10:40:23.801 W/ActivityManager(  516): Slow operation: 88ms so far, now at startProcess: building log message
+12-22 10:40:23.801 W/ActivityManager(  516): Slow operation: 88ms so far, now at startProcess: starting to update pids map
+12-22 10:40:23.801 W/ActivityManager(  516): Slow operation: 88ms so far, now at startProcess: done updating pids map
+12-22 10:40:24.527 D/AndroidRuntime(14265): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:24.540 I/AndroidRuntime(14265): Using default boot image
+12-22 10:40:24.540 I/AndroidRuntime(14265): Leaving lock profiling enabled
+12-22 10:40:24.803 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5398
+12-22 10:40:24.899 W/ActivityManager(  516): Slow operation: 88ms so far, now at startProcess: returned from zygote!
+12-22 10:40:24.902 W/ActivityManager(  516): Slow operation: 91ms so far, now at startProcess: done updating battery stats
+12-22 10:40:24.902 W/ActivityManager(  516): Slow operation: 91ms so far, now at startProcess: building log message
+12-22 10:40:24.902 W/ActivityManager(  516): Slow operation: 91ms so far, now at startProcess: starting to update pids map
+12-22 10:40:24.903 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:24.916 W/ActivityManager(  516): Slow operation: 104ms so far, now at startProcess: done updating pids map
+12-22 10:40:25.063 D/AndroidRuntime(14265): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:25.151 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5225
+12-22 10:40:25.169 W/ActivityManager(  516): Slow operation: 125ms so far, now at startProcess: returned from zygote!
+12-22 10:40:25.170 W/ActivityManager(  516): Slow operation: 126ms so far, now at startProcess: done updating battery stats
+12-22 10:40:25.170 W/ActivityManager(  516): Slow operation: 126ms so far, now at startProcess: building log message
+12-22 10:40:25.170 W/ActivityManager(  516): Slow operation: 126ms so far, now at startProcess: starting to update pids map
+12-22 10:40:25.170 W/ActivityManager(  516): Slow operation: 126ms so far, now at startProcess: done updating pids map
+12-22 10:40:25.603 W/ActivityManager(  516): Slow operation: 235ms so far, now at startProcess: returned from zygote!
+12-22 10:40:25.845 W/ActivityManager(  516): Slow operation: 477ms so far, now at startProcess: done updating battery stats
+12-22 10:40:25.845 W/ActivityManager(  516): Slow operation: 477ms so far, now at startProcess: building log message
+12-22 10:40:25.845 W/ActivityManager(  516): Slow operation: 477ms so far, now at startProcess: starting to update pids map
+12-22 10:40:25.845 W/ActivityManager(  516): Slow operation: 477ms so far, now at startProcess: done updating pids map
+12-22 10:40:26.132 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5112
+12-22 10:40:26.159 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:26.339 W/ActivityManager(  516): Slow operation: 155ms so far, now at startProcess: returned from zygote!
+12-22 10:40:26.341 W/ActivityManager(  516): Slow operation: 158ms so far, now at startProcess: done updating battery stats
+12-22 10:40:26.341 W/ActivityManager(  516): Slow operation: 158ms so far, now at startProcess: building log message
+12-22 10:40:26.341 W/ActivityManager(  516): Slow operation: 158ms so far, now at startProcess: starting to update pids map
+12-22 10:40:26.341 W/ActivityManager(  516): Slow operation: 158ms so far, now at startProcess: done updating pids map
+12-22 10:40:26.344 I/chromium(14271): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:26.345 W/chromium(13928): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:26.357 W/ActivityManager(  516): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1 in 1000ms for connection
+12-22 10:40:26.434 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14271)
+12-22 10:40:26.442 I/chromium(14294): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:26.458 W/ActivityManager(  516): Slow operation: 108ms so far, now at startProcess: returned from zygote!
+12-22 10:40:26.506 D/AndroidRuntime(14265): Shutting down VM
+12-22 10:40:26.638 W/ActivityManager(  516): Slow operation: 289ms so far, now at startProcess: done updating battery stats
+12-22 10:40:26.638 W/ActivityManager(  516): Slow operation: 289ms so far, now at startProcess: building log message
+12-22 10:40:26.638 W/ActivityManager(  516): Slow operation: 289ms so far, now at startProcess: starting to update pids map
+12-22 10:40:26.650 W/ActivityManager(  516): Slow operation: 301ms so far, now at startProcess: done updating pids map
+12-22 10:40:26.650 W/ActivityManager(  516): Slow operation: 128ms so far, now at startProcess: asking zygote to start proc
+12-22 10:40:26.724 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14294)
+12-22 10:40:26.741 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:26.746 W/ActivityManager(  516): Slow operation: 224ms so far, now at startProcess: returned from zygote!
+12-22 10:40:26.749 W/ActivityManager(  516): Slow operation: 90ms so far, now at attachApplicationLocked: before bindApplication
+12-22 10:40:26.754 W/ActivityManager(  516): Slow operation: 96ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-22 10:40:26.754 W/ActivityManager(  516): Slow operation: 96ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-22 10:40:26.754 W/ActivityManager(  516): Slow operation: 96ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-22 10:40:26.760 W/ActivityManager(  516): Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2
+12-22 10:40:26.760 W/ActivityManager(  516): android.os.DeadObjectException
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:3970)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:13426)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2907)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:40:26.760 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:40:26.838 W/ActivityManager(  516): Slow operation: 316ms so far, now at startProcess: done updating battery stats
+12-22 10:40:26.838 W/ActivityManager(  516): Slow operation: 316ms so far, now at startProcess: building log message
+12-22 10:40:26.838 W/ActivityManager(  516): Slow operation: 316ms so far, now at startProcess: starting to update pids map
+12-22 10:40:26.838 W/ActivityManager(  516): Slow operation: 316ms so far, now at startProcess: done updating pids map
+12-22 10:40:27.418 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:27.624 I/chromium(14308): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:27.664 W/ActivityManager(  516): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3 in 1000ms for connection
+12-22 10:40:27.666 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14308)
+12-22 10:40:27.692 I/chromium(14372): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:27.709 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:27.727 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14372)
+12-22 10:40:27.728 W/ActivityManager(  516): Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:6
+12-22 10:40:27.728 W/ActivityManager(  516): android.os.DeadObjectException
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:3970)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:13426)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2907)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:40:27.728 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:40:27.846 I/chromium(14349): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:27.859 I/chromium(14355): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:27.863 D/AndroidRuntime(14410): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:27.870 I/AndroidRuntime(14410): Using default boot image
+12-22 10:40:27.870 I/AndroidRuntime(14410): Leaving lock profiling enabled
+12-22 10:40:27.892 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14355)
+12-22 10:40:27.898 W/ActivityManager(  516): Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5
+12-22 10:40:27.898 W/ActivityManager(  516): android.os.DeadObjectException
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:3970)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:13426)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2907)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:40:27.898 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:40:28.015 W/chromium(13928): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14349)
+12-22 10:40:28.170 D/AndroidRuntime(14410): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:28.287 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:28.996 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:29.317 D/AndroidRuntime(14410): Shutting down VM
+12-22 10:40:29.373 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:29.493 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:30.087 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:30.561 D/AndroidRuntime(14448): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:30.570 I/AndroidRuntime(14448): Using default boot image
+12-22 10:40:30.570 I/AndroidRuntime(14448): Leaving lock profiling enabled
+12-22 10:40:30.693 D/AndroidRuntime(14448): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:31.063 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:31.787 D/AndroidRuntime(14448): Shutting down VM
+12-22 10:40:31.790 I/AndroidRuntime(14448): NOTE: attach of thread 'binder:14448_3' failed
+12-22 10:40:32.001 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:32.056 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:33.054 E/chromium(14048): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x3a0252aa00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:33.630 W/ActivityManager(  516): setHasOverlayUi called on unknown pid: 13902
+12-22 10:40:33.732 I/AndroidRuntime(14014): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:34.329 W/ActivityManager(  516): setHasOverlayUi called on unknown pid: 13928
+12-22 10:40:35.655 W/ActivityManager(  516): Slow operation: 69ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-22 10:40:35.656 W/ActivityManager(  516): Slow operation: 70ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-22 10:40:35.656 W/ActivityManager(  516): Slow operation: 70ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-22 10:40:38.904 W/ActivityManager(  516): Slow operation: 1214ms so far, now at startProcess: returned from zygote!
+12-22 10:40:38.904 W/ActivityManager(  516): Slow operation: 1214ms so far, now at startProcess: done updating battery stats
+12-22 10:40:38.904 W/ActivityManager(  516): Slow operation: 1214ms so far, now at startProcess: building log message
+12-22 10:40:38.904 W/ActivityManager(  516): Slow operation: 1214ms so far, now at startProcess: starting to update pids map
+12-22 10:40:38.904 W/ActivityManager(  516): Slow operation: 1214ms so far, now at startProcess: done updating pids map
+12-22 10:40:39.572 I/chromium(14675): [INFO:policy_logger.cc(142)] :components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc(272) Deferring CBCM Controller Initialization until it is unblocked.
+12-22 10:40:39.698 W/ActivityManager(  516): Slow operation: 92ms so far, now at startProcess: returned from zygote!
+12-22 10:40:39.698 W/ActivityManager(  516): Slow operation: 92ms so far, now at startProcess: done updating battery stats
+12-22 10:40:39.698 W/ActivityManager(  516): Slow operation: 92ms so far, now at startProcess: building log message
+12-22 10:40:39.698 W/ActivityManager(  516): Slow operation: 92ms so far, now at startProcess: starting to update pids map
+12-22 10:40:39.699 W/ActivityManager(  516): Slow operation: 92ms so far, now at startProcess: done updating pids map
+12-22 10:40:41.270 W/chromium(14675): [WARNING:digital_asset_links_handler.cc(135)] Statement failure matching fingerprint.
+12-22 10:40:41.271 W/chromium(14675): [WARNING:digital_asset_links_handler.cc(135)] Statement failure matching fingerprint.
+12-22 10:40:51.802 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5398
+12-22 10:40:51.888 W/ActivityManager(  516): Slow operation: 52ms so far, now at startProcess: done updating battery stats
+12-22 10:40:51.888 W/ActivityManager(  516): Slow operation: 52ms so far, now at startProcess: building log message
+12-22 10:40:51.888 W/ActivityManager(  516): Slow operation: 52ms so far, now at startProcess: starting to update pids map
+12-22 10:40:51.895 W/ActivityManager(  516): Slow operation: 60ms so far, now at startProcess: done updating pids map
+12-22 10:40:52.267 I/chromium(14869): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:52.343 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:52.418 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14869)
+12-22 10:40:52.589 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5225
+12-22 10:40:52.877 W/ActivityManager(  516): Slow operation: 94ms so far, now at startProcess: returned from zygote!
+12-22 10:40:52.877 W/ActivityManager(  516): Slow operation: 94ms so far, now at startProcess: done updating battery stats
+12-22 10:40:52.878 W/ActivityManager(  516): Slow operation: 94ms so far, now at startProcess: building log message
+12-22 10:40:52.878 W/ActivityManager(  516): Slow operation: 94ms so far, now at startProcess: starting to update pids map
+12-22 10:40:52.878 W/ActivityManager(  516): Slow operation: 94ms so far, now at startProcess: done updating pids map
+12-22 10:40:52.971 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5112
+12-22 10:40:52.986 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:53.113 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:53.149 W/chromium(14675): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:53.227 I/chromium(14888): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:53.230 W/ActivityManager(  516): Slow operation: 215ms so far, now at startProcess: returned from zygote!
+12-22 10:40:53.272 W/ActivityManager(  516): Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2
+12-22 10:40:53.272 W/ActivityManager(  516): android.os.DeadObjectException
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:3970)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:13426)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2907)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:40:53.272 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:40:53.275 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14888)
+12-22 10:40:53.290 W/ActivityManager(  516): Slow operation: 275ms so far, now at startProcess: done updating battery stats
+12-22 10:40:53.290 W/ActivityManager(  516): Slow operation: 275ms so far, now at startProcess: building log message
+12-22 10:40:53.290 W/ActivityManager(  516): Slow operation: 275ms so far, now at startProcess: starting to update pids map
+12-22 10:40:53.290 W/ActivityManager(  516): Slow operation: 275ms so far, now at startProcess: done updating pids map
+12-22 10:40:53.290 W/ActivityManager(  516): Slow operation: 93ms so far, now at startProcess: asking zygote to start proc
+12-22 10:40:53.479 I/chromium(14901): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:53.493 W/ActivityManager(  516): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3 in 1000ms for connection
+12-22 10:40:53.514 W/ActivityManager(  516): Slow operation: 317ms so far, now at startProcess: returned from zygote!
+12-22 10:40:53.514 W/ActivityManager(  516): Slow operation: 317ms so far, now at startProcess: done updating battery stats
+12-22 10:40:53.514 W/ActivityManager(  516): Slow operation: 317ms so far, now at startProcess: building log message
+12-22 10:40:53.514 W/ActivityManager(  516): Slow operation: 317ms so far, now at startProcess: starting to update pids map
+12-22 10:40:53.516 W/ActivityManager(  516): Slow operation: 319ms so far, now at startProcess: done updating pids map
+12-22 10:40:53.525 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14901)
+12-22 10:40:53.563 D/AndroidRuntime(14962): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:53.596 I/AndroidRuntime(14962): Using default boot image
+12-22 10:40:53.596 I/AndroidRuntime(14962): Leaving lock profiling enabled
+12-22 10:40:53.606 I/chromium(14928): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:53.665 W/ActivityManager(  516): Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:4
+12-22 10:40:53.665 W/ActivityManager(  516): android.os.DeadObjectException
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:3970)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:13426)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2907)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:40:53.665 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:40:53.679 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14928)
+12-22 10:40:53.767 I/chromium(14943): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:53.857 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14943)
+12-22 10:40:53.976 I/chromium(14970): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:54.045 D/AndroidRuntime(14962): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:54.045 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:54.204 W/chromium(14675): [WARNING:compositor_view.cc(341)] Child process died (type=6) pid=14970)
+12-22 10:40:54.524 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:55.262 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:55.340 D/AndroidRuntime(14962): Shutting down VM
+12-22 10:40:55.541 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:55.863 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:56.324 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:56.770 D/AndroidRuntime(15021): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:56.784 I/AndroidRuntime(15021): Using default boot image
+12-22 10:40:56.784 I/AndroidRuntime(15021): Leaving lock profiling enabled
+12-22 10:40:57.010 D/AndroidRuntime(15021): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:57.163 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:58.087 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:58.215 D/AndroidRuntime(15021): Shutting down VM
+12-22 10:40:58.402 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:59.077 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:59.475 D/AndroidRuntime(15070): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:59.488 I/AndroidRuntime(15070): Using default boot image
+12-22 10:40:59.490 I/AndroidRuntime(15070): Leaving lock profiling enabled
+12-22 10:40:59.696 D/AndroidRuntime(15070): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:00.051 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:41:01.095 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:41:01.282 D/AndroidRuntime(15070): Shutting down VM
+12-22 10:41:01.363 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:41:02.052 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:41:03.056 E/chromium(14785): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x12e202451c00]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command

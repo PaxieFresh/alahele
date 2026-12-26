@@ -1,0 +1,190 @@
+--------- beginning of main
+12-26 03:10:09.047 I/AlaheleTrip(13837): mark 21.
+12-26 03:10:09.063 W/AlaheleTrip(12882): unreadable trip
+12-26 03:10:09.063 W/AlaheleTrip(12882): org.json.JSONException: Value xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+12-26 03:10:09.063 W/AlaheleTrip(12882): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx of type java.lang.String cannot be converted to JSONObject
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at org.json.JSON.typeMismatch(JSON.java:112)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at org.json.JSONObject.<init>(JSONObject.java:172)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at org.json.JSONObject.<init>(JSONObject.java:185)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at app.alahele.d.<init>(SourceFile:35)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at app.alahele.TripActivity.n(SourceFile:131)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at app.alahele.TripActivity.onCreate(SourceFile:65)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.Activity.performCreate(Activity.java:8342)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.Activity.performCreate(Activity.java:8321)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1417)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3626)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3782)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:101)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:138)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2307)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.os.Looper.loop(Looper.java:288)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at android.app.ActivityThread.main(ActivityThread.java:7924)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 03:10:09.063 W/AlaheleTrip(12882): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-26 03:10:09.622 D/AndroidRuntime(13851): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:10:09.626 I/AndroidRuntime(13851): Using default boot image
+12-26 03:10:09.626 I/AndroidRuntime(13851): Leaving lock profiling enabled
+12-26 03:10:09.780 D/AndroidRuntime(13851): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:10:11.140 D/AndroidRuntime(13851): Shutting down VM
+--------- beginning of system
+12-26 03:10:11.240 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 03:10:12.053 D/AndroidRuntime(13878): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:10:12.054 I/AndroidRuntime(13878): Using default boot image
+12-26 03:10:12.054 I/AndroidRuntime(13878): Leaving lock profiling enabled
+12-26 03:10:12.103 D/AndroidRuntime(13878): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 03:10:13.114 D/AndroidRuntime(13878): Shutting down VM
+12-26 03:10:13.159 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 03:10:21.285 D/AndroidRuntime(13944): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 03:10:21.287 I/AndroidRuntime(13944): Using default boot image
+12-26 03:10:21.287 I/AndroidRuntime(13944): Leaving lock profiling enabled
+12-26 03:10:21.337 D/AndroidRuntime(13944): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-26 03:10:21.338 D/AndroidRuntime(13944): Shutting down VM
+12-26 03:10:22.807 W/ActivityManager(  494): Receiver with filter android.content.IntentFilter@9524ac1 already registered for pid 771, callerPackage is com.android.systemui
+12-26 03:10:23.059 W/chromium(14067): [1226/131023.059786:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-22 20:40:00.319 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.service.impl.GearheadCarStartupService } U=0: not found
+12-22 20:40:00.327 W/ActivityManager(  494): Unbind failed: could not find connection for android.os.BinderProxy@dd54f0b
+12-22 10:40:00.393 W/ActivityManager(  494): setHasOverlayUi called on unknown pid: 12882
+12-22 10:40:01.305 D/AndroidRuntime(15023): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:01.308 I/AndroidRuntime(15023): Using default boot image
+12-22 10:40:01.308 I/AndroidRuntime(15023): Leaving lock profiling enabled
+12-22 10:40:01.380 D/AndroidRuntime(15023): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:01.382 D/AndroidRuntime(15023): Shutting down VM
+12-22 10:40:01.792 I/AndroidRuntime(15052): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:02.230 I/AndroidRuntime(15076): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:02.474 I/AndroidRuntime(15100): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:02.628 I/AndroidRuntime(15119): VM exiting with result code 0, cleanup skipped.
+12-22 10:40:03.921 W/ActivityManager(  494): Receiver with filter android.content.IntentFilter@847cd10 already registered for pid 15148, callerPackage is com.google.android.googlequicksearchbox
+12-22 10:40:06.560 W/ActivityManager(  494): Slow operation: 634ms so far, now at startProcess: returned from zygote!
+12-22 10:40:06.563 W/ActivityManager(  494): Slow operation: 638ms so far, now at startProcess: done updating battery stats
+12-22 10:40:06.563 W/ActivityManager(  494): Slow operation: 638ms so far, now at startProcess: building log message
+12-22 10:40:06.563 W/ActivityManager(  494): Slow operation: 638ms so far, now at startProcess: starting to update pids map
+12-22 10:40:06.563 W/ActivityManager(  494): Slow operation: 638ms so far, now at startProcess: done updating pids map
+12-22 10:40:06.797 W/ActivityManager(  494): Slow operation: 76ms so far, now at startProcess: done starting proc!
+12-22 10:40:06.797 W/ActivityManager(  494): Slow operation: 71ms so far, now at startProcess: asking zygote to start proc
+12-22 10:40:06.808 W/ActivityManager(  494): Slow operation: 83ms so far, now at startProcess: returned from zygote!
+12-22 10:40:06.812 W/ActivityManager(  494): Slow operation: 87ms so far, now at startProcess: done updating battery stats
+12-22 10:40:06.812 W/ActivityManager(  494): Slow operation: 87ms so far, now at startProcess: building log message
+12-22 10:40:06.812 W/ActivityManager(  494): Slow operation: 87ms so far, now at startProcess: starting to update pids map
+12-22 10:40:06.813 W/ActivityManager(  494): Slow operation: 87ms so far, now at startProcess: done updating pids map
+12-22 10:40:16.293 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:16.593 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:17.009 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:17.290 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:18.032 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:18.604 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5398
+12-22 10:40:18.626 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:18.658 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5225
+12-22 10:40:18.672 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5112
+12-22 10:40:18.704 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:18.713 W/chromium(15236): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:18.741 I/chromium(15703): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.760 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15703)
+12-22 10:40:18.787 I/chromium(15726): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.799 W/ActivityManager(  494): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3 in 1000ms for connection
+12-22 10:40:18.800 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15726)
+12-22 10:40:18.822 I/chromium(15737): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.824 I/chromium(15768): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.827 I/chromium(15714): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.834 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15737)
+12-22 10:40:18.842 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15768)
+12-22 10:40:18.844 I/chromium(15759): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:18.855 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15759)
+12-22 10:40:18.861 W/chromium(15236): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=15714)
+12-22 10:40:19.032 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:20.035 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:21.033 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:21.091 D/AndroidRuntime(15845): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:21.129 I/AndroidRuntime(15845): Using default boot image
+12-22 10:40:21.129 I/AndroidRuntime(15845): Leaving lock profiling enabled
+12-22 10:40:21.275 D/AndroidRuntime(15845): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:22.033 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:22.292 D/AndroidRuntime(15845): Shutting down VM
+12-22 10:40:22.340 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:23.033 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:23.259 D/AndroidRuntime(15889): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:23.261 I/AndroidRuntime(15889): Using default boot image
+12-22 10:40:23.261 I/AndroidRuntime(15889): Leaving lock profiling enabled
+12-22 10:40:23.315 D/AndroidRuntime(15889): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:24.034 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:24.339 D/AndroidRuntime(15889): Shutting down VM
+12-22 10:40:24.371 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:25.032 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:25.237 D/AndroidRuntime(15921): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:25.239 I/AndroidRuntime(15921): Using default boot image
+12-22 10:40:25.239 I/AndroidRuntime(15921): Leaving lock profiling enabled
+12-22 10:40:25.290 D/AndroidRuntime(15921): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:26.033 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:26.313 D/AndroidRuntime(15921): Shutting down VM
+12-22 10:40:26.344 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:27.032 E/chromium(15371): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x3f1600a8e300]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:27.489 W/ActivityManager(  494): setHasOverlayUi called on unknown pid: 15208
+12-22 10:40:27.537 W/ActivityManager(  494): Unbind failed: could not find connection for android.os.BinderProxy@b059d86
+12-22 10:40:27.742 W/ActivityManager(  494): setHasOverlayUi called on unknown pid: 15236
+12-22 10:40:29.718 W/ActivityManager(  494): Slow operation: 280ms so far, now at startProcess: returned from zygote!
+12-22 10:40:29.718 W/ActivityManager(  494): Slow operation: 280ms so far, now at startProcess: done updating battery stats
+12-22 10:40:29.718 W/ActivityManager(  494): Slow operation: 280ms so far, now at startProcess: building log message
+12-22 10:40:29.718 W/ActivityManager(  494): Slow operation: 280ms so far, now at startProcess: starting to update pids map
+12-22 10:40:29.719 W/ActivityManager(  494): Slow operation: 280ms so far, now at startProcess: done updating pids map
+12-22 10:40:29.719 W/ActivityManager(  494): Slow operation: 203ms so far, now at startProcess: asking zygote to start proc
+12-22 10:40:29.731 W/ActivityManager(  494): Slow operation: 216ms so far, now at startProcess: returned from zygote!
+12-22 10:40:29.731 W/ActivityManager(  494): Slow operation: 216ms so far, now at startProcess: done updating battery stats
+12-22 10:40:29.732 W/ActivityManager(  494): Slow operation: 216ms so far, now at startProcess: building log message
+12-22 10:40:29.732 W/ActivityManager(  494): Slow operation: 216ms so far, now at startProcess: starting to update pids map
+12-22 10:40:29.732 W/ActivityManager(  494): Slow operation: 216ms so far, now at startProcess: done updating pids map
+12-22 10:40:30.191 W/chromium(16031): [WARNING:digital_asset_links_handler.cc(131)] Statement failure matching fingerprint.
+12-22 10:40:30.191 W/chromium(16031): [WARNING:digital_asset_links_handler.cc(131)] Statement failure matching fingerprint.
+12-22 10:40:34.797 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:35.429 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:36.033 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:37.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:38.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:39.033 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:40.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:40.270 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5398
+12-22 10:40:40.289 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:265059
+12-22 10:40:40.324 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5225
+12-22 10:40:40.333 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5112
+12-22 10:40:40.366 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:45147
+12-22 10:40:40.369 W/chromium(16031): [WARNING:controller_impl.cc(1190)] Background download complete, client: 6, completion type: 0, file size:5154
+12-22 10:40:40.463 I/chromium(16229): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:40.469 I/chromium(16282): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:40.473 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16229)
+12-22 10:40:40.473 I/chromium(16278): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:40.479 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16282)
+12-22 10:40:40.494 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16246)
+12-22 10:40:40.503 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16278)
+12-22 10:40:40.529 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16286)
+12-22 10:40:40.541 I/chromium(16264): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 10:40:40.553 W/chromium(16031): [WARNING:compositor_view.cc(342)] Child process died (type=6) pid=16264)
+12-22 10:40:41.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:42.033 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:43.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:44.035 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:44.749 D/AndroidRuntime(16381): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:44.751 I/AndroidRuntime(16381): Using default boot image
+12-22 10:40:44.751 I/AndroidRuntime(16381): Leaving lock profiling enabled
+12-22 10:40:44.802 D/AndroidRuntime(16381): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:45.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:45.815 D/AndroidRuntime(16381): Shutting down VM
+12-22 10:40:45.866 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:46.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:46.675 D/AndroidRuntime(16401): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:46.677 I/AndroidRuntime(16401): Using default boot image
+12-22 10:40:46.677 I/AndroidRuntime(16401): Leaving lock profiling enabled
+12-22 10:40:46.726 D/AndroidRuntime(16401): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:47.032 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:47.759 D/AndroidRuntime(16401): Shutting down VM
+12-22 10:40:47.795 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:48.039 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:48.630 D/AndroidRuntime(16422): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:48.632 I/AndroidRuntime(16422): Using default boot image
+12-22 10:40:48.632 I/AndroidRuntime(16422): Leaving lock profiling enabled
+12-22 10:40:48.684 D/AndroidRuntime(16422): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:40:49.033 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:40:49.699 D/AndroidRuntime(16422): Shutting down VM
+12-22 10:40:49.719 W/ActivityManager(  494): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:40:50.033 E/chromium(16119): [ERROR:gles2_cmd_decoder.cc(8554)] [.RendererMainThread-0x2b3400333100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command

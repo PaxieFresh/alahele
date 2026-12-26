@@ -1,0 +1,38 @@
+Android 13 api 33
+PASS the site lists this app, with one key  | [{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': 'app.alahele.go', 'sha256_cert_fingerprints': ['F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B']}}]
+phone clock: Tue Dec 22 10:40:00 HST 2026
+Chrome 109.0.5414.123
+Serving...
+Performing Incremental Install
+Success
+Install command complete in 371 ms
+All files should be loaded. Notifying the device.
+PASS the page opens inside the app  | https://alahele.app/?source=app
+PASS and loads  | Mozilla/5.0 (Linux; Android 13; sdk_gphone64_x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Mobile Safari/537.36
+PASS it knows the app can do this  | android-app://app.alahele.go/
+PASS the key is not in the address  | https://alahele.app/?source=app
+PASS and never reached the server
+address bar hidden
+PASS still knows after a reload
+PASS finds trips  | 3 trips found leaving from now.
+page starts 136 px down
+PASS Start trip on the page starts the app’s service  | ['         1797972059.229 17593 17593 I AlaheleTrip: following 1 rides']
+PASS the page’s switch is on, and says the truth  | Your phone counts your stops and will buzz. Its message stays up while the buzz is on. This page can’t see your location, so the steps here use the schedule.
+PASS the message is on screen  | [('41', 'Route 1 from S King St & Piʻikoi St', 'Get off at Waiʻalae Ave & Hunakai St. Buzzes one stop before, even when locked.')]
+video-1-start /sdcard/video-1-start.mp4: 1 file pulled, 0 skipped. 152.1 MB/s (2548271 bytes in 0.016s)
+PASS the switch turns it off
+PASS and on again
+PASS one ride, as the page showed  | [('Route 1', 'S King St & Piʻikoi St', 'Waiʻalae Ave & Hunakai St', 23)]
+PASS one direct ride, so the whole way can be driven  | 1
+phone clock moved to just before the bus: Tue Dec 22 10:51:15 HST 2026
+PASS locked
+    ('NEXT', 5667, 1) of 6410, stop before at 5680
+    ('HERE', 6398, 1) of 6410, stop before at 5680
+video-2-buzz /sdcard/video-2-buzz.mp4: 1 file pulled, 0 skipped. 185.6 MB/s (792140 bytes in 0.004s)
+PASS LOCKED, from the page: buzzes once, one stop before  | ([('NEXT', 5667, 1), ('HERE', 6398, 1)], 'stop before at', 5680, 'stop at', 6410)
+PASS the page is still there afterwards
+page starts 136 px down
+PASS End trip
+PASS no crashes  | []
+
+api 33 web-: 20/20 passed

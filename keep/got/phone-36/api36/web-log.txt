@@ -1,0 +1,39 @@
+--------- beginning of main
+12-22 10:51:30.532 I/AlaheleTrip(15004): mark 3.
+12-22 10:56:57.158 I/AlaheleTrip(13696): event NEXT ride 1
+12-22 10:56:57.189 I/AlaheleTrip(13696): buzz
+12-22 10:57:38.227 I/AlaheleTrip(13696): event HERE ride 1
+12-22 10:57:38.234 I/AlaheleTrip(13696): buzz
+12-22 10:58:07.831 D/AndroidRuntime(17261): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:07.833 I/AndroidRuntime(17261): Using default boot image
+12-22 10:58:07.833 I/AndroidRuntime(17261): Leaving lock profiling enabled
+12-22 10:58:07.908 D/AndroidRuntime(17261): Calling main entry com.android.commands.svc.Svc
+12-22 10:58:07.921 D/AndroidRuntime(17261): Shutting down VM
+12-22 10:58:10.810 D/AndroidRuntime(17289): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:10.811 I/AndroidRuntime(17289): Using default boot image
+12-22 10:58:10.811 I/AndroidRuntime(17289): Leaving lock profiling enabled
+12-22 10:58:10.865 D/AndroidRuntime(17289): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:11.888 D/AndroidRuntime(17289): Shutting down VM
+12-22 10:58:12.764 D/AndroidRuntime(17312): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:12.766 I/AndroidRuntime(17312): Using default boot image
+12-22 10:58:12.766 I/AndroidRuntime(17312): Leaving lock profiling enabled
+12-22 10:58:12.821 D/AndroidRuntime(17312): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:13.840 D/AndroidRuntime(17312): Shutting down VM
+12-22 10:58:14.933 D/AndroidRuntime(17346): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:14.935 I/AndroidRuntime(17346): Using default boot image
+12-22 10:58:14.935 I/AndroidRuntime(17346): Leaving lock profiling enabled
+12-22 10:58:14.989 D/AndroidRuntime(17346): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:16.013 D/AndroidRuntime(17346): Shutting down VM
+12-22 10:58:16.885 D/AndroidRuntime(17365): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:16.887 I/AndroidRuntime(17365): Using default boot image
+12-22 10:58:16.887 I/AndroidRuntime(17365): Leaving lock profiling enabled
+12-22 10:58:16.943 D/AndroidRuntime(17365): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:17.982 D/AndroidRuntime(17365): Shutting down VM
+--------- beginning of system
+12-22 10:58:20.513 W/ActivityManager(  644): Slow operation: 52ms so far, now at startProcess: returned from zygote!
+12-22 10:58:20.582 W/ActivityManager(  644): Slow operation: 121ms so far, now at startProcess: done updating battery stats
+12-22 10:58:20.582 W/ActivityManager(  644): Slow operation: 122ms so far, now at startProcess: building log message
+12-22 10:58:20.582 W/ActivityManager(  644): Slow operation: 122ms so far, now at startProcess: starting to update pids map
+12-22 10:58:20.582 W/ActivityManager(  644): Slow operation: 122ms so far, now at startProcess: done updating pids map
+12-22 10:58:20.641 I/AlaheleTrip(13696): turned off
+12-22 10:58:20.696 I/AndroidRuntime(17395): VM exiting with result code 0, cleanup skipped.

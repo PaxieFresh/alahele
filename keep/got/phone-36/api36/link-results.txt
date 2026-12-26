@@ -1,0 +1,4 @@
+api 36 link-: 3/3 passed
+PASS the site lists this app, with one key | [{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': 'app.alahele.go', 'sha256_cert_fingerprints': ['F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B']}}]
+PASS LINK CHECK ON, good key: address bar hidden | ('hidden', 1, 28)
+PASS LINK CHECK ON, bad key: address bar showing | ('showing', 1, 28)

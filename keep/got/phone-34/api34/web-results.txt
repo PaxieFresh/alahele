@@ -1,0 +1,21 @@
+api 34 web-: 20/20 passed
+PASS the site lists this app, with one key | [{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': 'app.alahele.go', 'sha256_cert_fingerprints': ['F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B']}}]
+PASS the page opens inside the app | https://alahele.app/?source=app
+PASS and loads | Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Mobile Safari/537.36
+PASS it knows the app can do this | android-app://app.alahele.go/
+PASS the key is not in the address | https://alahele.app/?source=app
+PASS and never reached the server | 
+PASS still knows after a reload | 
+PASS finds trips | 3 trips found leaving from now.
+PASS Start trip on the page starts the app’s service | ['         1797972064.048 15636 15636 I AlaheleTrip: following 1 rides']
+PASS the page’s switch is on, and says the truth | Your phone counts your stops and will buzz. Its message stays up while the buzz is on. This page can’t see your location, so the steps here use the schedule.
+PASS the message is on screen | [('41', 'Route 1 from S King St & Piʻikoi St', 'Get off at Waiʻalae Ave & Hunakai St. Buzzes one stop before, even when locked.')]
+PASS the switch turns it off | 
+PASS and on again | 
+PASS one ride, as the page showed | [('Route 1', 'S King St & Piʻikoi St', 'Waiʻalae Ave & Hunakai St', 23)]
+PASS one direct ride, so the whole way can be driven | 1
+PASS locked | 
+PASS LOCKED, from the page: buzzes once, one stop before | ([('NEXT', 5672, 1), ('HERE', 6402, 1)], 'stop before at', 5680, 'stop at', 6410)
+PASS the page is still there afterwards | 
+PASS End trip | 
+PASS no crashes | []

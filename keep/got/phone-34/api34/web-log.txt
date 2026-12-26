@@ -1,0 +1,74 @@
+--------- beginning of main
+12-22 10:51:32.607 I/AlaheleTrip(17417): mark 3.
+12-22 10:56:59.106 I/AlaheleTrip(15636): event NEXT ride 1
+--------- beginning of system
+12-22 10:56:59.109 E/ActivityManager(  516): Cancel pending or running compactions as system is awake
+12-22 10:56:59.132 I/AlaheleTrip(15636): buzz
+12-22 10:57:02.377 W/ActivityManager(  516): Application dead when creating service ServiceRecord{748ea1 u0 com.google.android.gms/.droidguard.DroidGuardService}
+12-22 10:57:02.378 W/ActivityManager(  516): Scheduling restart of crashed service com.google.android.gms/.droidguard.DroidGuardService in 1000ms for connection
+12-22 10:57:02.379 W/ActivityManager(  516): Scheduling restart of crashed service com.google.android.gms/.droidguard.DroidGuardService in 4000ms for always
+12-22 10:57:02.379 W/ActivityManager(  516): Exception when starting service com.google.android.gms/.droidguard.DroidGuardService
+12-22 10:57:02.379 W/ActivityManager(  516): android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died, but this could also be caused by running out of binder buffer space
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.app.IApplicationThread$Stub$Proxy.scheduleCreateService(IApplicationThread.java:1282)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.realStartServiceLocked(ActiveServices.java:5339)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.bringUpServiceInnerLocked(ActiveServices.java:5151)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.bringUpServiceLocked(ActiveServices.java:5060)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActiveServices.bindServiceLocked(ActiveServices.java:3738)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2884)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-22 10:57:02.379 W/ActivityManager(  516): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-22 10:57:41.282 I/AlaheleTrip(15636): event HERE ride 1
+12-22 10:57:41.287 E/ActivityManager(  516): Cancel pending or running compactions as system is awake
+12-22 10:57:41.293 I/AlaheleTrip(15636): buzz
+12-22 10:58:05.493 E/ActivityManager(  516): Cancel pending or running compactions as system is awake
+12-22 10:58:09.251 D/AndroidRuntime(19542): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:09.254 I/AndroidRuntime(19542): Using default boot image
+12-22 10:58:09.254 I/AndroidRuntime(19542): Leaving lock profiling enabled
+12-22 10:58:09.333 D/AndroidRuntime(19542): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-22 10:58:09.407 D/AndroidRuntime(19542): Shutting down VM
+12-22 10:58:10.282 D/AndroidRuntime(19580): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:10.287 I/AndroidRuntime(19580): Using default boot image
+12-22 10:58:10.287 I/AndroidRuntime(19580): Leaving lock profiling enabled
+12-22 10:58:10.359 D/AndroidRuntime(19580): Calling main entry com.android.commands.svc.Svc
+12-22 10:58:10.361 D/AndroidRuntime(19580): Shutting down VM
+12-22 10:58:17.049 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:17.145 D/AndroidRuntime(19673): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:17.153 I/AndroidRuntime(19673): Using default boot image
+12-22 10:58:17.163 I/AndroidRuntime(19673): Leaving lock profiling enabled
+12-22 10:58:17.274 D/AndroidRuntime(19673): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:18.048 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:18.306 D/AndroidRuntime(19673): Shutting down VM
+12-22 10:58:18.349 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:19.048 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:19.270 D/AndroidRuntime(19697): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:19.273 I/AndroidRuntime(19697): Using default boot image
+12-22 10:58:19.273 I/AndroidRuntime(19697): Leaving lock profiling enabled
+12-22 10:58:19.351 D/AndroidRuntime(19697): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:20.047 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:20.390 D/AndroidRuntime(19697): Shutting down VM
+12-22 10:58:20.433 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:21.047 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:21.720 D/AndroidRuntime(19734): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:21.723 I/AndroidRuntime(19734): Using default boot image
+12-22 10:58:21.723 I/AndroidRuntime(19734): Leaving lock profiling enabled
+12-22 10:58:21.798 D/AndroidRuntime(19734): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:22.047 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:22.837 D/AndroidRuntime(19734): Shutting down VM
+12-22 10:58:22.872 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:23.047 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:23.787 D/AndroidRuntime(19754): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:58:23.790 I/AndroidRuntime(19754): Using default boot image
+12-22 10:58:23.790 I/AndroidRuntime(19754): Leaving lock profiling enabled
+12-22 10:58:23.863 D/AndroidRuntime(19754): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:58:24.048 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:24.897 D/AndroidRuntime(19754): Shutting down VM
+12-22 10:58:24.904 W/ActivityManager(  516): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-22 10:58:25.048 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:26.048 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:27.049 E/chromium(15759): [ERROR:gles2_cmd_decoder.cc(8675)] [.RendererMainThread-0x14f20032b100]GL ERROR :GL_INVALID_VALUE : glFramebufferTexture2D: <- error from previous GL command
+12-22 10:58:27.635 I/AlaheleTrip(15636): turned off
