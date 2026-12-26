@@ -1,0 +1,56 @@
+# Alahele: publishes the site, and refreshes the City's address list every week.
+# - On a push to main: publishes the site as it is.
+# - Every Monday (and from the Actions tab): reads the City's Address Points, checks them
+#   (tools/make_addresses.py stops if anything looks wrong, so the app keeps the last good list),
+#   saves the new list if it changed, then publishes.
+# Needs Settings › Pages › Source: "GitHub Actions".
+name: Publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 13 * * 1'   # Mondays 3:23 AM in Hawaiʻi
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  addresses:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - name: Read and check the City address list
+        run: python3 tools/make_addresses.py . --fetch
+      - name: Save it
+        run: |
+          git config user.name 'alahele-addresses'
+          git config user.email 'alahele-addresses@users.noreply.github.com'
+          git add -A addresses.json 'addr-*.json'
+          git diff --cached --quiet || git commit -m "Addresses: City list checked $(date -u +%F)"
+          git push
+  deploy:
+    needs: addresses
+    if: always() && (needs.addresses.result == 'success' || needs.addresses.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Gather the site files
+        run: rsync -a --exclude '.git*' --exclude 'tools' ./ _site/ && rm -rf _site/_site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
