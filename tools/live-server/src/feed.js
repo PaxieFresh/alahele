@@ -303,7 +303,7 @@ export class Feed {
       if (!a || now - a.at > KEEP) continue;
       for (const r of a.rows) if (r.gps && !r.canceled && r.time >= now - 90) n[r.trip] = { ...(n[r.trip] || {}), [s]: r.time };
     }
-    return { ok: true, t: Math.floor(this.lastOk), src: 'thebus', every, full: p.full, v: p.v, n, d: {}, c: p.c, a: [] };
+    return { ok: true, now: Math.floor(now), t: Math.floor(this.lastOk), src: 'thebus', every, full: p.full, v: p.v, n, d: {}, c: p.c, a: [] };
   }
   health() {
     const now = this.clock(), pace = this.pace(now), p = this.fresh(now) ? this.picture(now) : null, ages = [...this.ages].sort((a, b) => a - b);

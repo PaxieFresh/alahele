@@ -5,10 +5,15 @@
 // it claims: a stop is called closed only when the notice says so about that very stop number. Anything less certain
 // is passed on as a link to TheBus's notice. Only the facts are kept, never TheBus's own text.
 //
+// Since December 2026 most closed stops are on one page, Service Disruptions, with the whole text of each on the page
+// itself (disruptions() below). The older pages are still read, because TheBus may use them again.
+//
 // No Cloudflare in here: the clock and the network are handed in, so every case can be tested.
 
 export const SITE = 'https://www.thebus.org';
-export const PAGES = ['/RiderAlerts_Listing.asp', '/Updates/BusStopMod.asp', '/Updates/EventsShortTerm.asp', '/Updates/LongTermDetours.asp', '/Updates/ServiceChange.asp'];
+export const LIST = '/Updates/ServiceDisruption.asp';
+export const PAGES = [LIST, '/RiderAlerts_Listing.asp', '/Updates/BusStopMod.asp', '/Updates/EventsShortTerm.asp', '/Updates/LongTermDetours.asp', '/Updates/ServiceChange.asp'];
+const NEEDED = [LIST, '/RiderAlerts_Listing.asp'];      // without these two the news isn't complete; the others are mostly empty now and may go away
 const HST = -10 * 3600;
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 const NAMED = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', bull: '•', middot: '·', okina: 'ʻ', hellip: '…', frac12: '½', deg: '°' };
@@ -201,8 +206,70 @@ export function read(item, html, timetableFrom = 0) {
   return { id: item.id, kind, title: name(item.title), url: item.url, routes: off.length ? off : titled.length ? titled : routes(body), stops: kind === 'info' || kind === 'off' ? [] : st.filter(s => s[1] !== 'named'), from: d.from, to: d.to };
 }
 
+// ---- the Service Disruptions page: every closure in full, one paragraph each ----
+//   <p><b>October 6, 2026 07:30pm - BUS STOP CLOSURE-QUEEN STREET/MILILANI STREET</b><br>Route(s) 4, 6, 7.<br>No
+//   Westbound Service at Queen St/Mililani St (Bus Stop #326) from 7:30 p.m. to 4:30 a.m., Monday through Thursday, ...</p>
+const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+const WEEKDAYS = 0b0111110, EVERY_DAY = 0b1111111;
+const HOURS = /\bfrom\s+(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s?m\.?\s*(?:to|until|through|thru|[-–—])\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s?m\.?/i;
+export function hours(text) {   // closed only for part of the day: [from minute, to minute, days as bits, Sunday first], or null
+  const m = HOURS.exec(text);
+  if (!m) return null;
+  const min = (h, mm, p) => (+h % 12 + (/p/i.test(p) ? 12 : 0)) * 60 + +(mm || 0), a = min(m[1], m[2], m[3]), b = min(m[4], m[5], m[6]);
+  if (+m[1] < 1 || +m[1] > 12 || +m[4] < 1 || +m[4] > 12 || a === b) return null;
+  const near = text.slice(m.index, m.index + m[0].length + 60), DN = '(sun|mon|tue|wed|thu|fri|sat)[a-z]*';
+  const r = new RegExp('\\b' + DN + '\\s*(?:to|through|thru|[-–—])\\s*' + DN + '(?!,?\\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))', 'i').exec(near);
+  let days = EVERY_DAY;
+  if (/\bweek\s?days?\b/i.test(near)) days = WEEKDAYS;
+  else if (/\bweekends?\b/i.test(near)) days = 0b1000001;
+  else if (r) { days = 0; for (let i = DAYS.indexOf(r[1].toLowerCase()), z = DAYS.indexOf(r[2].toLowerCase()); ; i = (i + 1) % 7) { days |= 1 << i; if (i === z) break; } }
+  return [a, b, days];
+}
+const GO = /\b(?:please\s+(?:board|use|walk|go)|passengers?\s+(?:may|can|should)|(?:you\s+)?may\s+board|board\s+and\s+alight|board\s+(?:buses\s+)?at)\b/i;
+const ON_DAY = new RegExp('\\bon\\s+' + DATE, 'i');
+const ROAD = /\broad(?:way)?\s+clos|\bstreet\s+clos|\blanes?\s+clos|\bdetour|\bre-?rout/i;
+const PORTABLE = /\bportables?\b|\btemporary\s+(?:bus\s+)?(?:stop|terminus)\b/i;
+function spot(s) {   // where the portable stop is, in our own words
+  const far = /(\d{1,4})\s*(?:ft|feet|foot)\.?\s*(prior|before|after|past)\b\s*(?:to\s+)?(.{0,80})/i.exec(s);
+  if (far) return 'a temporary stop ' + far[1] + ' ft ' + (/prior|before/i.test(far[2]) ? 'before ' : 'after ') + (/\bintersection\b/i.test(far[3]) ? 'the corner' : 'it');
+  const at = /\blocated\s+(?:at|on)\s+(.+)$/i.exec(s);
+  const p = at ? squash(at[1].replace(/\([^)]*\)/g, ' ').replace(/,\s*across\b.*$/i, '').replace(/[.\s]+$/, '')).replace(/\s*\/\s*/g, ' & ') : '';
+  return isPlace(p) ? p : '';
+}
+const code36 = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.charCodeAt(0)) >>> 0; return h.toString(36); };
+export function disruptions(html) {   // null when the page isn't what it should be
+  const page = String(html || '').replace(/[\u0091\u0092]/g, '’').replace(/[\u0093\u0094]/g, '"').replace(/[\u0096\u0097]/g, '–'), start = page.search(/<h[1-3]\b[^>]*>(?:\s|<[^>]*>)*[^<]{0,40}Service Disruptions/i);
+  if (start < 0) return null;
+  const rest = page.slice(start), stopAt = rest.search(/<aside\b|<footer\b/i), s = stopAt > 0 ? rest.slice(0, stopAt) : rest, out = [], ids = new Set();
+  for (const part of s.split(/<p\b[^>]*>(?=\s*<(?:b|strong)\b)/i).slice(1)) {
+    const m = /^\s*<(b|strong)\b[^>]*>([\s\S]*?)<\/\1>([\s\S]*)$/i.exec(part);
+    if (!m) continue;
+    const head = squash(letters(m[2].replace(/<[^>]*>/g, ' '))), lines = plain(m[3]);
+    const h = new RegExp('^' + DATE + CLOCK + '\\s*[-–—:]\\s*(.+)$', 'i').exec(head), first = lines.findIndex(l => /^routes?\b|^route\(s\)/i.test(l));
+    const title = squash(h ? h[10] : head), which = first < 0 ? [] : routes('Routes ' + lines[first].replace(/^routes?(?:\(s\))?\s*:?\s*/i, '').replace(/\bline\b/ig, '')), body = lines.filter((l, i) => i !== first).join(' ');
+    if (!title || !body) continue;
+    const windowed = hours(body), clean = body.replace(HOURS, ' '), y = (/\b(20\d\d)\b/.exec(head + ' ' + body) || [])[1], one = ONE.exec(clean), until = UNTIL.exec(clean);
+    const from = h ? when(h.slice(1, 10), y) : one ? when(one.slice(1, 10), y) : 0, to = until && !/until\s+further/i.test(clean) ? when(until.slice(1, 7).concat([undefined, undefined, undefined]), y, true)
+      : !until && !/\bfurther\s+notice|\bstart|\bbegin|\beffective\b/i.test(clean) && ON_DAY.test(clean) ? when(ON_DAY.exec(clean).slice(1, 7).concat([undefined, undefined, undefined]), y, true) : 0;      // "on Tuesday, December 29, 2026": that day only
+    const cut = GO.exec(body), told = cut ? body.slice(0, cut.index) : body, then = cut ? body.slice(cut.index) : '';
+    const hit = [...new Map(numbers(told).map(f => [f.id, f])).values()], instead = numbers(then).map(f => f.id).find(i => !hit.some(f => f.id === i)) || '', shut = /\bclos|\bno\b.{0,60}\bservice\b|\bnot\b.{0,20}\bserv/i.test(title + ' ' + told), road = ROAD.test(title);
+    const portable = PORTABLE.test(then), ways = portable ? then.split(/\band\s+(?=(?:north|south|east|west)bound\b)/i) : [];
+    const st = shut ? hit.map(f => {
+      const way = (/.*\b((?:north|south|east|west)bound)\b/i.exec(told.slice(0, f.at + 1)) || [])[1], mine = ways.length > 1 ? ways.find(w => way && new RegExp('\\b' + way + '\\b', 'i').test(w)) || '' : then;
+      return portable ? [f.id, 'moved', [], spot(mine).slice(0, 90), ''] : [f.id, 'closed', road ? which : [], '', instead];
+    }) : [];
+    let id = 'd' + code36(head + '|' + which.join());
+    while (ids.has(id)) id += 'a';
+    ids.add(id);
+    const kind = st.some(x => x[1] === 'closed') ? 'closed' : st.length ? 'moved' : which.length && ROAD.test(title + ' ' + told) ? 'detour' : 'info';
+    out.push({ id, kind, title: name(title.replace(/\s+[-–—]\s+|\s*[–—]\s*|(?<=\bCLOSURE)-/g, ' – ')), url: SITE + LIST, routes: which, stops: st, from, to, listed: true, ...(windowed && st.length ? { hours: windowed } : {}) });
+  }
+  if (!out.length && /\bstop\s*#\s*\d/i.test(plain(s).join(' '))) return null;      // stops on the page, and none could be read: the page changed
+  return out;
+}
+
 const OLD = 400 * 86400;         // a notice with no end, more than a year on, is how things are now
-export function inForce(n, now, ahead = 0) { return n.from <= now + ahead && (n.to ? n.to > now : n.from > now - OLD); }
+export function inForce(n, now, ahead = 0) { return n.from <= now + ahead && (n.to ? n.to > now : n.listed || n.from > now - OLD); }
 
 // ---- keeping them up to date ----
 const EVERY = 600, RETRY = 120, REREAD = 6 * 3600, GIVE_UP = 36 * 3600;
@@ -210,10 +277,10 @@ export class Notices {
   // get(url, seconds) -> { status, bytes }; clock() -> seconds
   constructor({ get, clock, timetableFrom }) { this.get = get; this.clock = clock; this.timetableFrom = timetableFrom || 0; this.list = new Map(); this.pages = {}; this.okAt = 0; this.nextAt = 0; this.error = ''; this.busy = null; this.stamp = ''; }
   load(s) {
-    if (!s || s.v !== 4 || !Array.isArray(s.list)) return;
+    if (!s || s.v !== 5 || !Array.isArray(s.list)) return;
     this.list = new Map(s.list.map(n => [n.id, n])); this.pages = s.pages || {}; this.okAt = s.okAt || 0; this.mark();
   }
-  save() { return { v: 4, list: [...this.list.values()], pages: this.pages, okAt: this.okAt }; }
+  save() { return { v: 5, list: [...this.list.values()], pages: this.pages, okAt: this.okAt }; }
   mark() { let h = 5381; for (const n of this.out()) for (const c of JSON.stringify(n)) h = (h * 33 ^ c.charCodeAt(0)) >>> 0; this.stamp = h.toString(36); }
   due() { return !this.busy && this.clock() >= this.nextAt; }
   // most: how many outside calls this run may still make
@@ -222,11 +289,20 @@ export class Notices {
     const now = this.clock();
     let calls = 0, good = 0, bad = '';
     const fetchText = async url => { calls++; const r = await this.get(url, 10); if (r.status !== 200) throw new Error('HTTP ' + r.status); return decode(r.bytes); };
-    const found = new Map(), pages = {};
+    const found = new Map(), pages = {}, whole = new Map(), ready = new Set();
     for (const p of PAGES) {
       try {
-        const items = listing(await fetchText(SITE + p));
+        const text = await fetchText(SITE + p);
+        if (p === LIST) {
+          const all = disruptions(text);
+          if (!all) throw new Error('page changed');
+          pages[p] = all.map(n => n.id); good++; ready.add(p);
+          for (const n of all) whole.set(n.id, { ...n, name: n.title, readAt: now });
+          continue;
+        }
+        const items = listing(text);
         if (!items) throw new Error('page changed');
+        ready.add(p);
         pages[p] = items.map(i => i.id); good++;
         for (const i of items) if (!found.has(i.id)) found.set(i.id, { ...i, lasting: /ServiceChange/.test(p) });
       } catch (e) {
@@ -251,20 +327,21 @@ export class Notices {
         if (was) next.set(id, was); else left++;
       }
     }
+    for (const [id, n] of whole) next.set(id, n);
     if (good) { this.list = next; this.pages = pages; }
-    if (good === PAGES.length) this.okAt = now;
+    if (NEEDED.every(p => ready.has(p))) this.okAt = now;
     this.error = bad;
     this.nextAt = now + (left ? 15 : bad ? RETRY : EVERY);
     this.mark();
     return good;
   }
-  // [id, kind, title, url, [route codes], [[stop, how, [routes], where it moved, stop to use instead]], from, to]
+  // [id, kind, title, url, [route codes], [[stop, how, [routes], where it moved, stop to use instead]], from, to, [from minute, to minute, days] when it's only part of the day]
   out() {
     const now = this.clock();
     if (this.okAt && now - this.okAt > GIVE_UP) return [];       // too old to trust: say nothing rather than something wrong
     return [...this.list.values()].filter(n => n && inForce(n, now, 14 * 86400))
       .sort((a, b) => (a.kind === 'info') - (b.kind === 'info') || b.from - a.from)
-      .map(n => [n.id, n.kind, n.title, n.url, n.routes, n.stops, n.from, n.to]);
+      .map(n => [n.id, n.kind, n.title, n.url, n.routes, n.stops, n.from, n.to, ...(n.hours ? [n.hours] : [])]);
   }
   health() { const o = this.out(), now = this.clock(); return { notices: o.length, closedStops: o.reduce((a, n) => a + n[5].filter(s => s[1] === 'closed').length, 0), readSecondsAgo: this.okAt ? Math.round(now - this.okAt) : null, error: this.error || null }; }
 }
