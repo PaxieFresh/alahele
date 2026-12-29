@@ -4198,7 +4198,7 @@ body.night .boot-help { color: #e6efee; }
    }
    if (hit) patNear.set(p.k, hit);
   }
-  $('homeTitle').textContent = homeTitleText();
+  if (panelMode === 'home') $('homeTitle').textContent = homeTitleText();   // news about stops can come in while another screen is open
   syncHomeFoot();
   homeKey = '';
   liveAskAgain();
@@ -11479,7 +11479,7 @@ body.night .boot-help { color: #e6efee; }
  // Updates: the page knows its own build; version.json on the site names the newest one.
  // When they differ, the page reloads itself at a quiet moment (opening the app, or coming back to it),
  // or shows a Refresh button if someone is in the middle of planning or a trip.
- var BUILD = '04682ddbee7e';
+ var BUILD = 'ccbc0ca45459';
  var upBtn = document.getElementById('updateBtn');
  function busy() {
   if (document.querySelector('dialog[open]')) return true;
