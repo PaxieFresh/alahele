@@ -25,5 +25,5 @@ jobs:
       - name: The browser for the tryout
         if: success() || failure()
         run: |
-          mkdir /tmp/t && cd /tmp/t && npm init -y > /dev/null && npm install --no-fund --no-audit playwright@1.56.1 && npx playwright install --with-deps chromium > /dev/null
-          PLAYWRIGHT=/tmp/t/x.js node $GITHUB_WORKSPACE/site/tools/timetable/try_page.mjs $GITHUB_WORKSPACE/site
+          mkdir /tmp/t && cd /tmp/t && npm init -y > /dev/null && npm install --no-fund --no-audit playwright-core@1
+          PLAYWRIGHT=/tmp/t/x.js CHROME="$(command -v google-chrome)" node $GITHUB_WORKSPACE/site/tools/timetable/try_page.mjs $GITHUB_WORKSPACE/site
