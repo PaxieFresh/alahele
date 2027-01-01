@@ -36,6 +36,12 @@
   Cache-Control: no-cache
   Content-Type: application/json
 
+# What the pages may do: run only their own code, and talk only to this site, the live server and the National Weather
+# Service. Nobody can show them inside another site (the testers page shows the download page inside itself). A new address the app reads has to be added to connect-src.
 /*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://live.alahele.app https://api.weather.gov; worker-src 'self'; object-src 'none'; frame-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
+  Permissions-Policy: camera=(), microphone=(), payment=(), usb=(), geolocation=(self)
   Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN

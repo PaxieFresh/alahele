@@ -48,6 +48,8 @@
   ol { margin: 0; padding-left: 1.4rem; }
   li { margin: 0 0 0.65rem; padding-left: 0.2rem; }
   .note { border-top: 1px solid var(--line); color: var(--soft); margin: 0.9rem 0 0; padding-top: 0.9rem; }
+  h3 { color: var(--ink); font-size: 1.0625rem; margin: 0 0 0.35rem; }
+  .note b { color: var(--ink); }
   .yours { color: var(--teal); font-weight: 700; }
   .sw { align-items: center; border: 1.5px solid var(--line); border-radius: 12px; display: flex; font-weight: 600; justify-content: space-between; margin: 0.5rem 0 0; max-width: 20rem; padding: 0.6rem 0.8rem; }
   .sw-row { margin: 0; }
@@ -66,10 +68,11 @@
  <h1>Alahele for Android</h1>
  <p class="lede">Your phone buzzes one stop before yours, even when it’s locked and there’s no signal. It’s free, with no ads and no account.</p>
 
- <section aria-labelledby="s1" class="bare">
+ <section aria-labelledby="s1" class="bare" id="get">
   <h2 id="s1">1. Unlock the download</h2>
   <p>You only need the tester password. There’s nothing to sign up for.</p>
   <iframe id="box" src="download" title="Android app download, locked with a password"></iframe>
+  <p class="note">Chrome may ask if you want the file, and say it might be harmful. It says that about any app that isn’t from a store. Tap <b>Download anyway</b>, or <b>Keep</b>.</p>
  </section>
 
  <section aria-labelledby="s2" id="samsung">
@@ -88,11 +91,19 @@
   <h2 id="s3">3. Install it</h2>
   <ol>
    <li>Open the file you downloaded, <b>Alahele.apk</b>. It’s in your notifications or your Downloads.</li>
-   <li>If your phone says it can’t install unknown apps, tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</li>
-   <li>Tap <b>Install</b>. Android warns about any app that doesn’t come from a store. Only install Alahele from alahele.app.</li>
+   <li>If your phone says it can’t install unknown apps, tap <b>Settings</b> and turn on <b>Allow from this source</b>. The install screen should come up. If it doesn’t, go back, or open <b>Alahele.apk</b> again from your notifications or your Downloads.</li>
+   <li>Android asks before it installs anything. Tap <b>Install</b>, or <b>Update</b> if Alahele is already on your phone. It also warns about any app that doesn’t come from a store. Only install Alahele from alahele.app.</li>
    <li>Open Alahele, plan a trip and tap <b>Start trip</b>. Allow location when it asks, or it can’t count your stops.</li>
   </ol>
-  <p class="note">Had an earlier test version? Uninstall it first. The bus times and the map update by themselves. New versions of the app itself have to be downloaded here.</p>
+  <div class="note" id="have">
+   <h3>Already have Alahele on your phone?</h3>
+   <p class="yours" hidden id="verSays"></p>
+   <p id="caseNew"><b>Version 1.2.0 or newer:</b> don’t uninstall it. The new one installs over it, and your saved places and settings stay.</p>
+   <p id="caseOld"><b>Version 1.0.0 or 1.1.0:</b> that was a separate app. Uninstall it first, then install this one. If Chrome asks to clear Alahele’s data, say no, and your saved places stay.</p>
+   <p id="caseWhich">Not sure which? Open <b>Settings</b>, then <b>Apps</b>, then <b>Alahele</b>. The version is at the bottom.</p>
+   <p>If a trip is on, wait until it ends. Installing can stop the buzz before your stop.</p>
+  </div>
+  <p class="note">The bus times and the map update by themselves. New versions of the app itself have to be downloaded here.</p>
  </section>
 
  <section aria-labelledby="s4" id="backon">
@@ -180,6 +191,13 @@
   var u = navigator.userAgent, d = navigator.userAgentData;
   if (/SamsungBrowser|; ?(SM-|SAMSUNG)/i.test(u)) { mine('SM-'); return; }
   if (d && d.getHighEntropyValues) try { d.getHighEntropyValues(['model']).then(function (v) { mine(v.model); }, function () { /* not told: the steps are there anyway */ }); } catch (e) { /* same */ }
+ })();
+ (function () {   // opened from inside the app: say which of the two cases is theirs. Only the version number is read
+  var v = null; try { v = /^(\d{1,6})\.[0-9a-f]{32}$/.exec(sessionStorage.getItem('alaheleApp') || ''); } catch (e) { /* both cases are there anyway */ }
+  if (!v) return;
+  var old = +v[1] < 3; $('verSays').hidden = false;
+  $('verSays').textContent = old ? 'You have the older, separate app, so uninstall it first.' : 'You have the current kind, so don\u2019t uninstall it.';
+  $(old ? 'caseNew' : 'caseOld').hidden = $('caseWhich').hidden = true;
  })();
  window.addEventListener('message', function (e) {
   if (e.source !== $('box').contentWindow || e.origin !== location.origin || !e.data || typeof e.data.alaheleBox !== 'number') return;
