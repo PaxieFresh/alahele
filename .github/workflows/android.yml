@@ -78,7 +78,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
+        part: [ride, page]      # side by side: each has a phone of its own
+        phone:
           - { api: 26, tag: google_apis, abi: x86 }
           - { api: 30, tag: google_apis, abi: x86_64 }
           - { api: 33, tag: google_apis, abi: x86_64 }
@@ -100,7 +101,7 @@ jobs:
           export PATH=$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH
           S=$ANDROID_HOME/cmdline-tools/latest/bin
           export ANDROID_AVD_HOME=$HOME/avds; mkdir -p $ANDROID_AVD_HOME
-          IMG="system-images;android-${{ matrix.api }};${{ matrix.tag }};${{ matrix.abi }}"
+          IMG="system-images;android-${{ matrix.phone.api }};${{ matrix.phone.tag }};${{ matrix.phone.abi }}"
           (yes || true) | $S/sdkmanager --licenses > /dev/null 2>&1 || true
           $S/sdkmanager --install emulator platform-tools "$IMG" > sdk.log 2>&1 || (tail -20 sdk.log; exit 1)
           echo no | $S/avdmanager create avd -n p -k "$IMG" -d pixel_5 --force
@@ -114,43 +115,44 @@ jobs:
           [ "$(timeout 10 adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] || (tail -40 emu.log; exit 1)
           sleep 15
       - name: Ride
+        if: matrix.part == 'ride'
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH
-          python3 -u app-src/phone/phone.py out/app-test.apk app-src/app/src/test/resources/rides.tsv res/api${{ matrix.api }} 2>&1 | tee ride.log
+          python3 -u app-src/phone/phone.py out/app-test.apk app-src/app/src/test/resources/rides.tsv res/api${{ matrix.phone.api }} 2>&1 | tee ride.log
           exit ${PIPESTATUS[0]}
       - name: The link between the app and the site
-        if: success() || failure()
+        if: matrix.part == 'page' && (success() || failure())
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           pip install -q websocket-client
-          timeout 900 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.api }} link 2>&1 | tee link.log
+          timeout 900 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.phone.api }} link 2>&1 | tee link.log
           exit ${PIPESTATUS[0]}
       - name: The real page, inside the app
-        if: success() || failure()
+        if: matrix.part == 'page' && (success() || failure())
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           pip install -q websocket-client
-          timeout 1500 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.api }} page 2>&1 | tee web.log
+          timeout 1500 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.phone.api }} page 2>&1 | tee web.log
           exit ${PIPESTATUS[0]}
       - name: A newer app, over the old one
-        if: success() || failure()
+        if: matrix.part == 'page' && (success() || failure())
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           pip install -q websocket-client cryptography
-          timeout 1500 python3 -u app-src/phone/update.py out/app-test.apk out/app4-test.apk app-src/site res/api${{ matrix.api }} 2>&1 | tee update.log
+          timeout 1500 python3 -u app-src/phone/update.py out/app-test.apk out/app4-test.apk app-src/site res/api${{ matrix.phone.api }} 2>&1 | tee update.log
           exit ${PIPESTATUS[0]}
       - name: The updated app still follows a trip
-        if: success() || failure()
+        if: matrix.part == 'page' && (success() || failure())
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH
-          KEEP=1 timeout 1500 python3 -u app-src/phone/web.py out/app4-test.apk app-src/site res/api${{ matrix.api }}/after page 2>&1 | tee after.log
+          KEEP=1 timeout 1500 python3 -u app-src/phone/web.py out/app4-test.apk app-src/site res/api${{ matrix.phone.api }}/after page 2>&1 | tee after.log
           exit ${PIPESTATUS[0]}
       - name: Keep the notes
         if: always()
-        run: mkdir -p res/api${{ matrix.api }}; for f in update.log after.log link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.api }}/ || true; done
+        run: mkdir -p res/api${{ matrix.phone.api }}; for f in update.log after.log link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.phone.api }}/ || true; done
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: 'phone-${{ matrix.api }}', path: res }
+        with: { name: 'phone-${{ matrix.phone.api }}-${{ matrix.part }}', path: res }
 
   results:
     needs: [build, phone]
