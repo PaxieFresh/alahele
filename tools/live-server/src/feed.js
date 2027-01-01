@@ -190,6 +190,7 @@ export class Feed {
   keep(answer) {
     const { stop, at, rows } = answer;
     this.reads.set(stop, answer);
+    if (this.onAnswer && this.mapStops(at).includes(stop)) { try { this.onAnswer(answer); } catch (e) { this.scoreError = this.clean(e && e.message || e); } }      // keeping score never gets in the way of live times
     this.lastOk = at;
     this.badKey = false;
     this.version++;

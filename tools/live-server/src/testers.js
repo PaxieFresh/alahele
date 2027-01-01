@@ -15,6 +15,7 @@ const RIDES = ['daily', 'weekly', 'monthly', 'rarely'];
 const MOST = 1000;          // people on the list
 const PER_HOUR = 10;        // sign-ups an hour from one network address (a family or a bus's Wi-Fi can share one)
 const GUESSES = 10;         // wrong list passwords an hour from one address
+const HOUR_ALL = { add: 60, wrong: 60 };   // the same from everywhere together. Kept in storage, so waiting for the server to sleep doesn't start it over
 const BIGGEST = 4000;       // characters in one sign-up
 
 const head = origin => ({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin', ...(origin ? { 'access-control-allow-origin': origin } : {}) });
@@ -46,6 +47,7 @@ export async function testers(req, env, url, origin) {
     if (url.pathname === '/testers' && req.method === 'OPTIONS') return new Response(null, { status: ours ? 204 : 403, headers: ours ? { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } : {} });
     if (url.pathname === '/testers' && req.method === 'POST') {
       if (!ours) return json({ ok: false, error: 'only for alahele.app' }, 403);
+      if (Number(req.headers.get('Content-Length')) > BIGGEST * 4) return json({ ok: false, error: 'too long' }, 413, cors);
       const text = await req.text();
       if (text.length > BIGGEST) return json({ ok: false, error: 'too long' }, 413, cors);
       let b = null;
@@ -77,15 +79,21 @@ export class Testers extends DurableObject {
     super(ctx, env);
     this.sql = ctx.storage.sql;
     this.sql.exec('CREATE TABLE IF NOT EXISTS people (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL, phone TEXT NOT NULL, ride TEXT NOT NULL, routes TEXT NOT NULL)');
+    this.sql.exec('CREATE TABLE IF NOT EXISTS tries (what TEXT PRIMARY KEY, hour INTEGER NOT NULL, n INTEGER NOT NULL)');   // how many, never who
     this.seen = { at: Date.now(), adds: new Map(), wrong: new Map() };   // addresses stay in memory, for an hour at most
   }
 
   hour() { if (Date.now() - this.seen.at > 3600000) this.seen = { at: Date.now(), adds: new Map(), wrong: new Map() }; return this.seen; }
 
+  all(what) { const r = this.sql.exec('SELECT hour, n FROM tries WHERE what = ?', what).toArray()[0]; return r && r.hour === Math.floor(Date.now() / 3600000) ? r.n : 0; }
+
+  count(what) { this.sql.exec('INSERT INTO tries (what, hour, n) VALUES (?, ?, ?) ON CONFLICT(what) DO UPDATE SET hour = excluded.hour, n = excluded.n', what, Math.floor(Date.now() / 3600000), this.all(what) + 1); }
+
   add(p, ip) {
     const s = this.hour(), n = (s.adds.get(ip) || 0) + 1;
-    if (n > PER_HOUR) return { ok: false, status: 429, error: 'too many' };
+    if (n > PER_HOUR || this.all('add') >= HOUR_ALL.add) return { ok: false, status: 429, error: 'too many' };
     s.adds.set(ip, n);
+    this.count('add');
     const email = p.email.toLowerCase(), had = this.sql.exec('SELECT id FROM people WHERE email = ?', email).toArray().length;
     if (!had && this.sql.exec('SELECT COUNT(*) AS n FROM people').one().n >= MOST) return { ok: false, status: 507, error: 'full' };
     // signing up twice keeps one row, with the newest answers
@@ -93,9 +101,9 @@ export class Testers extends DurableObject {
     return { ok: true, status: 200 };
   }
 
-  tooMany(ip) { return (this.hour().wrong.get(ip) || 0) >= GUESSES; }
+  tooMany(ip) { return (this.hour().wrong.get(ip) || 0) >= GUESSES || this.all('wrong') >= HOUR_ALL.wrong; }
 
-  guessed(ip) { const w = this.hour().wrong; w.set(ip, (w.get(ip) || 0) + 1); }
+  guessed(ip) { const w = this.hour().wrong; w.set(ip, (w.get(ip) || 0) + 1); this.count('wrong'); }
 
   list() { return this.sql.exec('SELECT id, at, name, email, phone, ride, routes FROM people ORDER BY id DESC').toArray(); }
 

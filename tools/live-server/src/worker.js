@@ -3,15 +3,18 @@
 //   GET /live?s=131,600&x=1ab   live buses, live times, canceled trips, and TheBus's notices of detours and closed
 //                         stops, for Alahele's own pages only (x: the notices the phone already has)
 //   GET /health           is it working, and how much of the day's allowance is used (no secrets)
+//   GET /accuracy         how far TheBus's live times were from when the buses really came (accuracy.js), counts only
 //   /testers              sign-ups to test the Android app (testers.js), kept apart from everything above
 //
 // Settings: THEBUS_KEY, a secret, set once in Cloudflare. It is never in this code or in a reply.
-// It reads TheBus only while someone has the app open, and never more than DAILY_CAP times in 24 hours.
+// It reads TheBus while someone has the app open, and for two hours a day to keep score (study.js); never more than DAILY_CAP times in 24 hours.
 // If TheBus or this server stops, the app says so and shows the timetable.
 
 import { DurableObject } from 'cloudflare:workers';
 import { Feed, goodPlan } from './feed.js';
 import { Notices } from './notices.js';
+import { Accuracy, dayOf } from './accuracy.js';
+import { studying, nextStudy } from './study.js';
 import { testers } from './testers.js';
 export { Testers } from './testers.js';
 import PLAN from '../../../live-stops.json';   // published with the site
@@ -27,6 +30,8 @@ const NOTICES_PER_RUN = 24;    // of those, when it's time to read TheBus's noti
 const MAX_STOPS = 8;           // stops one phone may ask for
 const PER_MINUTE = 300;        // requests a minute from one network address (many phones can share one)
 const REQUESTS_A_DAY = 90000;  // of the free plan's 100,000
+const STUDY_SHARE = 0.4;       // keeping score stops for the day when riders have used this much of the allowance
+const KEEP_DAYS = 120;         // days of counts kept
 
 const checked = new Map();     // addresses looked up before, so each is worked out once
 async function allowed(o) {
@@ -59,6 +64,7 @@ export default {
       if (req.method !== 'GET') return json({ ok: false, error: 'not found' }, 404);
       const hub = () => env.HUB.get(env.HUB.idFromName('oahu'), { locationHint: 'wnam' });
       if (url.pathname === '/health') return json(await hub().health(), 200);
+      if (url.pathname === '/accuracy') return json(await hub().accuracy(), 200);
       if (url.pathname !== '/live') return json({ ok: false, error: 'not found' }, 404);
       if (!ours) return json({ ok: false, error: 'only for alahele.app' }, 403);
       const stops = (url.searchParams.get('s') || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, MAX_STOPS);
@@ -92,7 +98,13 @@ export class Hub extends DurableObject {
         return { status: res.status, bytes: await res.arrayBuffer() };
       },
     });
+    this.studyNow = ms => (env.SCORE === 'off' ? false : env.SCORE === 'always' || studying(ms));      // SCORE: off or always, for tests and for turning it off in Cloudflare
+    this.studyNext = ms => (env.SCORE === 'always' ? ms + TICK : nextStudy(ms));
+    this.score = new Accuracy();
+    this.score.setPlan(this.feed.plan);
+    this.feed.onAnswer = a => this.score.take(a);
     this.wanted = 0;      // when a phone last asked
+    this.settled = 0;
     this.alarmAt = 0;
     this.saved = 0;
     this.planAt = 0;
@@ -105,7 +117,9 @@ export class Hub extends DurableObject {
         if (s.get('day')) this.day = s.get('day');
         this.notices.load(s.get('notices'));
         const p = s.get('plan');
-        if (goodPlan(p) && p.to > PLAN.to) this.feed.setPlan(p);
+        if (goodPlan(p) && p.to > PLAN.to) { this.feed.setPlan(p); this.score.setPlan(p); }
+        for (const [k, d] of await ctx.storage.list({ prefix: 'score:' })) this.score.load(k.slice(6), d);
+        if (!(await ctx.storage.getAlarm())) await ctx.storage.setAlarm(this.studyNext(Date.now()));      // so keeping score starts even if nobody opens the app
       } catch (e) { this.feed.error = 'could not read saved settings'; }
     });
   }
@@ -152,7 +166,12 @@ export class Hub extends DurableObject {
   async alarm() {
     const now = Date.now();
     this.alarmAt = 0;
-    if (now - this.wanted > IDLE) { await this.save(); return; }   // nobody is looking: rest
+    const study = this.studyNow(now) && this.feed.used(now / 1000) < this.feed.cap * STUDY_SHARE;
+    if (now - this.wanted > IDLE && !study) {                        // nobody is looking: rest until it's time to keep score again
+      await this.ctx.storage.setAlarm(this.studyNext(now));
+      await this.save();
+      return;
+    }
     this.alarmAt = now + TICK;
     await this.ctx.storage.setAlarm(this.alarmAt);                  // first, so a problem below can't stop the loop
     try {
@@ -162,6 +181,7 @@ export class Hub extends DurableObject {
         await this.feed.round(PER_RUN - NOTICES_PER_RUN);
       } else await this.work();
       await this.feed.measure();
+      if (now - this.settled > 60000) { this.settled = now; this.score.settle(now / 1000); }
       if (now - this.saved > 60000) await this.save();
       if (now - this.planAt > 6 * 3600000) await this.newPlan(now);
     } catch (e) { this.feed.error = this.feed.clean(e && e.message || e); }
@@ -170,6 +190,10 @@ export class Hub extends DurableObject {
   async save() {
     this.saved = Date.now();
     await this.ctx.storage.put({ hours: [...this.feed.hours], day: this.day });
+    for (const k of this.score.dirty) { const d = this.score.days.get(k); if (d) await this.ctx.storage.put('score:' + k, d); }
+    this.score.dirty.clear();
+    const old = dayOf(Date.now() / 1000 - KEEP_DAYS * 86400);
+    for (const k of [...this.score.days.keys()]) if (k < old) { this.score.days.delete(k); await this.ctx.storage.delete('score:' + k); }
   }
 
   // The stop plan comes with the app's timetable, so publishing a new timetable updates this server too.
@@ -184,11 +208,13 @@ export class Hub extends DurableObject {
         this.planAt = now;
         if (this.feed.plan && p.feed === this.feed.plan.feed && p.to === this.feed.plan.to) return;
         this.feed.setPlan(p);
+        this.score.setPlan(p);
         try { await this.ctx.storage.put('plan', p); } catch (e) { /* too big to keep: it is read again next time */ }
         return;
       } catch (e) { /* try the next address */ }
     }
   }
 
-  async health() { return { ...this.feed.health(), notices: this.notices.health(), requestsToday: this.day.n, phonesAskEvery: this.every(), lastPhoneSecondsAgo: this.wanted ? Math.round((Date.now() - this.wanted) / 1000) : null }; }
+  async accuracy() { return this.score.report(30, Date.now() / 1000); }
+  async health() { return { ...this.feed.health(), studying: this.studyNow(Date.now()), scoreError: this.feed.scoreError || null, notices: this.notices.health(), requestsToday: this.day.n, phonesAskEvery: this.every(), lastPhoneSecondsAgo: this.wanted ? Math.round((Date.now() - this.wanted) / 1000) : null }; }
 }
