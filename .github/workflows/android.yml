@@ -26,6 +26,14 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon testReleaseUnitTest assembleRelease bundleRelease 2>&1 | tee ../build.log
           exit ${PIPESTATUS[0]}
+      - name: The next version, for the update test only
+        run: |
+          cp app-src/app/build/outputs/apk/release/*.apk keep3.apk
+          cp -r app-src next && cd next && rm -rf app/build
+          sed -i "s/versionCode 3$/versionCode 4/; s/versionName '1.2.0'/versionName '1.3.0'/" app/build.gradle
+          grep -q 'versionCode 4' app/build.gradle && grep -q "versionName '1.3.0'" app/build.gradle
+          ./gradlew --no-daemon assembleRelease > ../build4.log 2>&1 || (tail -40 ../build4.log; exit 1)
+          mkdir -p ../out && cp app/build/outputs/apk/release/*.apk ../out/app4-unsigned.apk
       - name: Collect
         if: always()
         run: |
@@ -57,6 +65,8 @@ jobs:
           $T/zipalign -f 4 out/app-unsigned.apk t.apk
           $T/apksigner sign --ks t.jks --ks-pass pass:throwaway --out out/app-test.apk t.apk
           $T/apksigner verify --print-certs out/app-test.apk
+          $T/zipalign -f 4 out/app4-unsigned.apk t4.apk
+          $T/apksigner sign --ks t.jks --ks-pass pass:throwaway --out out/app4-test.apk t4.apk
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: build, path: out }
@@ -122,9 +132,22 @@ jobs:
           pip install -q websocket-client
           timeout 1500 python3 -u app-src/phone/web.py out/app-test.apk app-src/site res/api${{ matrix.api }} page 2>&1 | tee web.log
           exit ${PIPESTATUS[0]}
+      - name: A newer app, over the old one
+        if: success() || failure()
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          pip install -q websocket-client cryptography
+          timeout 1500 python3 -u app-src/phone/update.py out/app-test.apk out/app4-test.apk app-src/site res/api${{ matrix.api }} 2>&1 | tee update.log
+          exit ${PIPESTATUS[0]}
+      - name: The updated app still follows a trip
+        if: success() || failure()
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          KEEP=1 timeout 1500 python3 -u app-src/phone/web.py out/app4-test.apk app-src/site res/api${{ matrix.api }}/after page 2>&1 | tee after.log
+          exit ${PIPESTATUS[0]}
       - name: Keep the notes
         if: always()
-        run: mkdir -p res/api${{ matrix.api }}; for f in link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.api }}/ || true; done
+        run: mkdir -p res/api${{ matrix.api }}; for f in update.log after.log link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.api }}/ || true; done
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'phone-${{ matrix.api }}', path: res }
