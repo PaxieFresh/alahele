@@ -1,0 +1,59 @@
+# Alahele: looks every morning for TheBus's next timetable, from February 13, 2027 (this one ends March 6).
+# When there is one, it's built into the page, checked against TheBus's file, tried on a phone-sized screen, and put on the branch
+# timetable-next. Nothing is published: the run then fails on purpose, so GitHub emails the owner that it's ready.
+# By hand (Actions tab): looks right away, whatever the date.
+name: Timetable watch
+on:
+  schedule:
+    - cron: '47 14 * * *'   # 4:47 AM in Hawaiʻi
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: timetable
+  cancel-in-progress: false
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Is it time
+        id: time
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(TZ=Pacific/Honolulu date +%F)" \> 2027-02-12 ]; then echo go=yes >> "$GITHUB_OUTPUT"; else echo "Starts February 13." >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/checkout@v6
+        if: steps.time.outputs.go == 'yes'
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Get it and build it
+        id: build
+        if: steps.time.outputs.go == 'yes'
+        run: |
+          code=0; python3 tools/timetable/refresh.py --fetch "$RUNNER_TEMP/next" 2>&1 | tee "$RUNNER_TEMP/said" || code=${PIPESTATUS[0]}
+          tail -n 8 "$RUNNER_TEMP/said" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" = 3 ]; then exit 0; fi
+          if [ "$code" != 0 ]; then echo "::error title=Alahele timetable::$(tail -n 1 "$RUNNER_TEMP/said")"; exit "$code"; fi
+          if git fetch -q origin timetable-next && git show FETCH_HEAD:version.json | cmp -s - "$RUNNER_TEMP/next/version.json"; then echo "Already on the branch timetable-next and emailed." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          echo ready=yes >> "$GITHUB_OUTPUT"
+      - name: Try it
+        if: steps.build.outputs.ready == 'yes'
+        run: |
+          mkdir "$RUNNER_TEMP/tools" && cd "$RUNNER_TEMP/tools" && npm init -y > /dev/null && npm install --no-fund --no-audit playwright-core@1
+          PLAYWRIGHT="$RUNNER_TEMP/tools/x.js" CHROME="$(command -v google-chrome)" node "$GITHUB_WORKSPACE/tools/timetable/try_page.mjs" "$RUNNER_TEMP/next" | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
+      - name: Put it on the branch timetable-next
+        if: steps.build.outputs.ready == 'yes'
+        run: |
+          git config user.name 'alahele-timetable'
+          git config user.email 'alahele-timetable@users.noreply.github.com'
+          git checkout -q -B timetable-next
+          cp "$RUNNER_TEMP/next/index.html" "$RUNNER_TEMP/next/version.json" "$RUNNER_TEMP/next/live-stops.json" .
+          git add index.html version.json live-stops.json
+          { echo '[CF-Pages-Skip] The next timetable, not published'; echo; cat "$RUNNER_TEMP/next/about.txt"; } > "$RUNNER_TEMP/message"
+          git commit -q -F "$RUNNER_TEMP/message"
+          git push -q --force origin timetable-next
+      - name: Tell the owner
+        if: steps.build.outputs.ready == 'yes'
+        run: |
+          echo "::error title=Alahele timetable::$(head -n 3 "$RUNNER_TEMP/next/about.txt" | tr '\n' ' ')It is on the branch timetable-next. This run fails on purpose, to send this email."
+          exit 1

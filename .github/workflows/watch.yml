@@ -1,0 +1,35 @@
+# Alahele: looks at the site, the live server and TheBus's closures from outside, twice an hour (tools/outside/watch.py).
+# When something is wrong the run fails, and GitHub emails the owner: once for each problem, then every 12 hours until it's gone.
+# It only reads. Nothing is published or changed.
+name: Outside check
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: What was already emailed
+        uses: actions/cache/restore@v4
+        with:
+          path: .watch
+          key: watch-none
+          restore-keys: watch-
+      - name: Look
+        run: python3 tools/outside/watch.py --state .watch/state.json
+      - name: Remember
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .watch
+          key: watch-${{ github.run_id }}-${{ github.run_attempt }}
