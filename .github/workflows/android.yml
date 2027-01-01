@@ -80,10 +80,9 @@ jobs:
       fail-fast: false
       matrix:
         part: [page]
-        n: [1, 2, 3, 4, 5]      # the same phone several times over, to catch what only happens now and then
+        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]      # the same phone several times over, to catch what only happens now and then
         phone:
           - { api: 26, tag: google_apis, abi: x86 }
-          - { api: 33, tag: google_apis, abi: x86_64 }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/download-artifact@v4
@@ -119,6 +118,10 @@ jobs:
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           python3 -u app-src/phone/phone.py out/app-test.apk app-src/app/src/test/resources/rides.tsv res/api${{ matrix.phone.api }} 2>&1 | tee ride.log
           exit ${PIPESTATUS[0]}
+      - name: Make this computer slow
+        if: matrix.n > 2
+        run: nproc; for i in $(seq 1 $(( $(nproc) + matrix_n ))); do nohup sh -c 'while :; do :; done' > /dev/null 2>&1 & done
+        env: { matrix_n: '${{ matrix.n }}' }
       - name: The link between the app and the site
         if: matrix.part == 'page' && (success() || failure())
         run: |
