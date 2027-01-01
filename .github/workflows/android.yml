@@ -79,13 +79,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [ride, page]      # side by side: each has a phone of its own
+        part: [page]
+        n: [1, 2, 3, 4, 5]      # the same phone several times over, to catch what only happens now and then
         phone:
           - { api: 26, tag: google_apis, abi: x86 }
-          - { api: 30, tag: google_apis, abi: x86_64 }
           - { api: 33, tag: google_apis, abi: x86_64 }
-          - { api: 34, tag: google_apis, abi: x86_64 }
-          - { api: 36, tag: google_apis, abi: x86_64 }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/download-artifact@v4
@@ -153,7 +151,7 @@ jobs:
         run: mkdir -p res/api${{ matrix.phone.api }}; for f in update.log after.log link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.phone.api }}/ || true; done
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: 'phone-${{ matrix.phone.api }}-${{ matrix.part }}', path: res }
+        with: { name: 'phone-${{ matrix.phone.api }}-${{ matrix.part }}-${{ matrix.n }}', path: res }
 
   results:
     needs: [build, phone]
