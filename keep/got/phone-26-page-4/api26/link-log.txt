@@ -1,0 +1,203 @@
+--------- beginning of main
+--------- beginning of system
+01-01 11:32:25.273 D/AndroidRuntime( 1507): >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+01-01 11:32:29.698 I/AndroidRuntime( 1803): VM exiting with result code 0, cleanup skipped.
+01-01 11:32:29.751 W/ActivityManager( 1641): Unable to start service Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener } U=0: not found
+01-01 11:32:30.032 D/AndroidRuntime( 1824): >>>>>> START com.android.internal.os.WebViewZygoteInit uid 1053 <<<<<<
+01-01 11:32:30.315 W/ActivityManager( 1641): Slow operation: 88ms so far, now at attachApplicationLocked: after mServices.attachApplicationLocked
+01-01 11:32:27.325 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE pkg=com.google.android.gms } U=0: not found
+01-01 11:32:27.332 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@8cafc02
+01-01 11:32:27.475 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms } U=0: not found
+01-01 11:32:27.482 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@d7b713c
+01-01 11:32:27.533 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.clearcut.bootcount.service.START cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService } U=0: not found
+01-01 11:32:27.537 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@2d9f17d
+01-01 11:32:27.592 W/ActivityManager( 1641): Unable to mark boot complete for abi: x86 (android.os.ServiceSpecificException: Failed to unlink /data//dalvik-cache/x86/.booting (code 2))
+01-01 11:32:28.035 W/ActivityManager( 1641): Finishing task with all activities already finished
+01-01 11:32:28.035 W/ActivityManager( 1641): Duplicate finish request for ActivityRecord{58c92f u0 com.android.settings/.FallbackHome t3 f}
+01-01 11:32:28.142 W/ActivityManager( 1641): Finishing task with all activities already finished
+01-01 11:32:28.142 W/ActivityManager( 1641): Duplicate finish request for ActivityRecord{80ba4f4 u0 com.google.android.sdksetup/.DefaultActivity t4 f}
+01-01 11:32:29.665 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+01-01 11:32:29.670 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@6700400
+01-01 11:32:30.456 I/chromium( 2576): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+01-01 11:32:33.180 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gm.email.EXCHANGE_INTENT pkg=com.google.android.gm.exchange } U=0: not found
+01-01 11:32:33.690 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm/com.android.email.service.AttachmentService } U=0: not found
+01-01 11:32:33.725 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gm.email.EXCHANGE_INTENT pkg=com.google.android.gm.exchange } U=0: not found
+01-01 11:32:34.794 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.nearby.discovery:ACTION_INIT_MESSAGES_PATH cmp=com.google.android.gms/.nearby.discovery.service.DiscoveryService } U=0: not found
+01-01 11:32:36.667 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm.exchange/com.android.exchange.service.EasService } U=0: not found
+01-01 11:32:36.911 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm/com.android.email.service.AttachmentService } U=0: not found
+01-01 11:32:36.957 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm.exchange/com.android.exchange.service.EasService } U=0: not found
+01-01 11:32:37.025 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm.exchange/com.android.exchange.service.EasService } U=0: not found
+01-01 11:32:37.351 W/ActivityManager( 1641): Unable to start service Intent { act=com.android.vending.contentfilters.IContentFiltersService.BIND pkg=com.android.vending } U=0: not found
+01-01 11:32:37.393 W/ActivityManager( 1641): Background start not allowed: service Intent { cmp=com.google.android.videos/.service.pinning.TransferService (has extras) } to com.google.android.videos/.service.pinning.TransferService from pid=3704 uid=10071 pkg=com.google.android.videos
+01-01 11:32:37.494 W/ActivityManager( 1641): Background start not allowed: service Intent { cmp=com.google.android.videos/.service.pinning.TransferService (has extras) } to com.google.android.videos/.service.pinning.TransferService from pid=3704 uid=10071 pkg=com.google.android.videos
+01-01 11:32:37.588 W/ActivityManager( 1641): setHasOverlayUi called on unknown pid: 2040
+01-01 11:32:43.447 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.nearby.discovery:ACTION_INIT_MESSAGES_PATH cmp=com.google.android.gms/.nearby.discovery.service.DiscoveryService } U=0: not found
+01-01 11:33:01.293 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+01-01 11:33:01.293 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@cac9bcb
+01-01 11:33:02.312 W/ActivityManager( 1641): Slow operation: 78ms so far, now at attachApplicationLocked: after mServices.attachApplicationLocked
+01-01 11:33:02.450 W/ActivityManager( 1641): Slow operation: 55ms so far, now at getContentProviderImpl: after updateLruProcess
+01-01 11:33:02.450 W/ActivityManager( 1641): Slow operation: 68ms so far, now at getContentProviderImpl: before updateOomAdj
+01-01 11:33:02.450 W/ActivityManager( 1641): Slow operation: 68ms so far, now at getContentProviderImpl: after updateOomAdj
+01-01 11:33:02.450 W/ActivityManager( 1641): Slow operation: 68ms so far, now at getContentProviderImpl: done!
+01-01 11:33:04.082 W/ActivityManager( 1641): Unable to start service Intent { act=com.android.vending.contentfilters.IContentFiltersService.BIND pkg=com.android.vending } U=0: not found
+01-01 11:33:04.377 W/ActivityManager( 1641): Background start not allowed: service Intent { cmp=com.google.android.videos/.service.pinning.TransferService (has extras) } to com.google.android.videos/.service.pinning.TransferService from pid=4325 uid=10071 pkg=com.google.android.videos
+01-01 11:33:06.080 D/AndroidRuntime( 4369): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:33:06.685 D/AndroidRuntime( 4369): Calling main entry com.android.commands.input.Input
+01-01 11:33:06.744 D/AndroidRuntime( 4369): Shutting down VM
+01-01 11:33:06.762 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: incProviderCountLocked
+01-01 11:33:06.762 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: before updateLruProcess
+01-01 11:33:06.763 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: after updateLruProcess
+01-01 11:33:06.763 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: before updateOomAdj
+01-01 11:33:06.763 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: after updateOomAdj
+01-01 11:33:06.763 W/ActivityManager( 1641): Slow operation: 62ms so far, now at getContentProviderImpl: done!
+01-01 11:33:09.644 D/AndroidRuntime( 4403): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:33:09.986 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+01-01 11:33:09.996 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@1f2e5b9
+01-01 11:33:10.212 D/AndroidRuntime( 4403): Calling main entry com.android.commands.wm.Wm
+01-01 11:33:10.214 D/AndroidRuntime( 4403): Shutting down VM
+01-01 11:33:10.236 I/AndroidRuntime( 4403): NOTE: attach of thread 'Binder:4403_1' failed
+01-01 11:33:11.958 D/AndroidRuntime( 4422): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:33:12.365 D/AndroidRuntime( 4422): Calling main entry com.android.commands.input.Input
+01-01 11:33:12.398 D/AndroidRuntime( 4422): Shutting down VM
+01-01 11:33:15.804 D/AndroidRuntime( 4458): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:33:16.172 D/AndroidRuntime( 4458): Calling main entry com.android.commands.locksettings.LockSettingsCmd
+01-01 11:33:16.862 D/AndroidRuntime( 4458): Shutting down VM
+01-01 11:33:24.143 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.c2dm.intent.REGISTRATION pkg=com.google.android.apps.maps } U=0: not found
+01-01 11:33:27.685 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+01-01 11:33:27.685 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@5661ce1
+12-22 20:40:01.016 W/ActivityManager( 1641): Slow operation: 120ms so far, now at getContentProviderImpl: after updateOomAdj
+12-22 20:40:01.016 W/ActivityManager( 1641): Slow operation: 120ms so far, now at getContentProviderImpl: done!
+12-22 10:40:01.231 W/ActivityManager( 1641): Scheduling restart of crashed service com.google.android.googlequicksearchbox/com.google.android.apps.gsa.nowoverlayservice.DrawerOverlayService in 1000ms
+12-22 10:40:01.708 W/ActivityManager( 1641): setHasOverlayUi called on unknown pid: 2576
+12-22 10:40:02.671 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:02.671 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@efc1a3
+12-22 10:40:05.583 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:05.594 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@9ff2af2
+12-22 10:40:10.132 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:10.143 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@971f655
+12-22 10:40:13.754 I/chromium( 4695): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:20.896 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:20.909 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@3d765f2
+12-22 10:40:23.929 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:23.952 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@2146813
+12-22 10:40:25.841 D/AndroidRuntime( 4945): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:26.167 D/AndroidRuntime( 4945): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:26.320 I/AndroidRuntime( 4945): VM exiting with result code 0.
+12-22 10:40:27.419 D/AndroidRuntime( 4976): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:27.598 D/AndroidRuntime( 4976): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:27.600 I/AndroidRuntime( 4976): VM exiting with result code 0.
+12-22 10:40:27.694 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:27.695 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@2a989a
+12-22 10:40:28.199 D/AndroidRuntime( 5001): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:28.439 D/AndroidRuntime( 5001): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:28.441 I/AndroidRuntime( 5001): VM exiting with result code 0.
+12-22 10:40:29.129 D/AndroidRuntime( 5015): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:29.324 D/AndroidRuntime( 5015): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:29.325 I/AndroidRuntime( 5015): VM exiting with result code 0.
+12-22 10:40:30.218 D/AndroidRuntime( 5031): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:30.625 D/AndroidRuntime( 5031): Calling main entry com.android.commands.svc.Svc
+12-22 10:40:30.627 D/AndroidRuntime( 5031): Shutting down VM
+12-22 10:40:33.402 D/AndroidRuntime( 5101): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:33.613 D/AndroidRuntime( 5101): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:33.614 W/ActivityManager( 1641): Scheduling restart of crashed service com.google.android.googlequicksearchbox/com.google.android.apps.gsa.nowoverlayservice.DrawerOverlayService in 4000ms
+12-22 10:40:33.888 W/ActivityManager( 1641): setHasOverlayUi called on unknown pid: 4695
+12-22 10:40:33.889 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-22 10:40:33.911 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm.exchange/com.android.exchange.service.EasService } U=0: not found
+12-22 10:40:33.992 I/AndroidRuntime( 5101): VM exiting with result code 0.
+12-22 10:40:34.233 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm/com.android.email.service.AttachmentService } U=0: not found
+12-22 10:40:34.692 W/ActivityManager( 1641): Unable to start service Intent { cmp=com.google.android.gm.exchange/com.android.exchange.service.EasService } U=0: not found
+12-22 10:40:34.965 W/ActivityManager( 1641): Slow operation: 53ms so far, now at startProcess: returned from zygote!
+12-22 10:40:34.971 W/ActivityManager( 1641): Slow operation: 53ms so far, now at startProcess: done updating battery stats
+12-22 10:40:34.971 W/ActivityManager( 1641): Slow operation: 59ms so far, now at startProcess: building log message
+12-22 10:40:34.971 W/ActivityManager( 1641): Slow operation: 59ms so far, now at startProcess: starting to update pids map
+12-22 10:40:34.971 W/ActivityManager( 1641): Slow operation: 59ms so far, now at startProcess: done updating pids map
+12-22 10:40:34.971 W/ActivityManager( 1641): Slow operation: 60ms so far, now at startProcess: done starting proc!
+12-22 10:40:35.085 D/AndroidRuntime( 5148): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:35.316 D/AndroidRuntime( 5148): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:35.376 I/AndroidRuntime( 5148): VM exiting with result code 0.
+12-22 10:40:35.448 W/ActivityManager( 1641): Exception when unbinding service com.google.android.apps.messaging/com.google.android.rcs.service.service.JibeService
+12-22 10:40:35.448 W/ActivityManager( 1641): android.os.DeadObjectException
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at android.os.BinderProxy.transact(Binder.java:748)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1522)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:2640)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActiveServices.killServicesLocked(ActiveServices.java:3039)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActivityManagerService.cleanUpApplicationRecordLocked(ActivityManagerService.java:17925)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActivityManagerService.handleAppDiedLocked(ActivityManagerService.java:5241)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActivityManagerService.appDiedLocked(ActivityManagerService.java:5431)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(ActivityManagerService.java:1643)
+12-22 10:40:35.448 W/ActivityManager( 1641): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:828)
+12-22 10:40:36.273 D/AndroidRuntime( 5237): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:40:36.663 D/AndroidRuntime( 5237): Calling main entry com.android.commands.pm.Pm
+12-22 10:40:36.793 I/AndroidRuntime( 5237): VM exiting with result code 0.
+12-22 10:40:38.425 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.c2dm.intent.REGISTRATION pkg=com.google.android.apps.maps } U=0: not found
+12-22 10:40:39.534 I/chromium( 5367): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 235ms so far, now at startProcess: returned from zygote!
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 235ms so far, now at startProcess: done updating battery stats
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 235ms so far, now at startProcess: building log message
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 235ms so far, now at startProcess: starting to update pids map
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 236ms so far, now at startProcess: done updating pids map
+12-22 10:40:39.946 W/ActivityManager( 1641): Slow operation: 237ms so far, now at startProcess: done starting proc!
+12-22 10:40:40.127 W/ActivityManager( 1641): Slow operation: 82ms so far, now at attachApplicationLocked: after mServices.attachApplicationLocked
+12-22 10:40:40.775 W/ActivityManager( 1641): Slow operation: 75ms so far, now at getContentProviderImpl: after updateOomAdj
+12-22 10:40:40.775 W/ActivityManager( 1641): Slow operation: 75ms so far, now at getContentProviderImpl: done!
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 71ms so far, now at startProcess: returned from zygote!
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 71ms so far, now at startProcess: done updating battery stats
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 71ms so far, now at startProcess: building log message
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 71ms so far, now at startProcess: starting to update pids map
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 71ms so far, now at startProcess: done updating pids map
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 72ms so far, now at startProcess: done starting proc!
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 72ms so far, now at getContentProviderImpl: after start process
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 72ms so far, now at getContentProviderImpl: updating data structures
+12-22 10:40:41.403 W/ActivityManager( 1641): Slow operation: 72ms so far, now at getContentProviderImpl: done!
+12-22 10:40:43.089 W/ActivityManager( 1641): Slow operation: 67ms so far, now at getContentProviderImpl: after updateOomAdj
+12-22 10:40:43.089 W/ActivityManager( 1641): Slow operation: 67ms so far, now at getContentProviderImpl: done!
+12-22 10:40:43.920 I/chromium( 5526): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:44.588 I/chromium( 5442): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 136ms so far, now at startProcess: returned from zygote!
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 136ms so far, now at startProcess: done updating battery stats
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 136ms so far, now at startProcess: building log message
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 136ms so far, now at startProcess: starting to update pids map
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 137ms so far, now at startProcess: done updating pids map
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 137ms so far, now at startProcess: done starting proc!
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 137ms so far, now at getContentProviderImpl: after start process
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 137ms so far, now at getContentProviderImpl: updating data structures
+12-22 10:40:47.376 W/ActivityManager( 1641): Slow operation: 137ms so far, now at getContentProviderImpl: done!
+12-22 10:40:53.365 W/ActivityManager( 1641): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-22 10:40:53.408 W/ActivityManager( 1641): Unbind failed: could not find connection for android.os.BinderProxy@274be64
+12-22 10:41:00.939 D/AndroidRuntime( 5722): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:01.224 D/AndroidRuntime( 5722): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:03.629 D/AndroidRuntime( 5722): Shutting down VM
+12-22 10:41:04.427 D/AndroidRuntime( 5744): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:04.639 D/AndroidRuntime( 5744): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:06.220 D/AndroidRuntime( 5744): Shutting down VM
+12-22 10:41:07.050 D/AndroidRuntime( 5758): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:07.321 D/AndroidRuntime( 5758): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:08.682 D/AndroidRuntime( 5758): Shutting down VM
+12-22 10:41:09.514 W/ActivityManager( 1641): Slow operation: 207ms so far, now at getContentProviderImpl: after updateOomAdj
+12-22 10:41:09.514 W/ActivityManager( 1641): Slow operation: 207ms so far, now at getContentProviderImpl: done!
+12-22 10:41:14.800 W/ActivityManager( 1641): setHasOverlayUi called on unknown pid: 5311
+12-22 10:41:15.630 D/AndroidRuntime( 5804): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:15.944 D/AndroidRuntime( 5804): Calling main entry com.android.commands.pm.Pm
+12-22 10:41:15.965 W/ActivityManager( 1641): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.PrivilegedProcessService0 in 1000ms
+12-22 10:41:15.972 W/ActivityManager( 1641): Force removing ActivityRecord{10ce0c0 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t6}: app died, no saved state
+12-22 10:41:16.031 W/ActivityManager( 1641): setHasOverlayUi called on unknown pid: 5367
+12-22 10:41:16.547 I/AndroidRuntime( 5804): VM exiting with result code 0.
+12-22 10:41:17.721 D/AndroidRuntime( 5818): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:17.884 D/AndroidRuntime( 5818): Calling main entry com.android.commands.pm.Pm
+12-22 10:41:17.902 I/AndroidRuntime( 5818): VM exiting with result code 0.
+12-22 10:41:18.232 D/AndroidRuntime( 5844): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:18.334 D/AndroidRuntime( 5844): Calling main entry com.android.commands.pm.Pm
+12-22 10:41:18.348 I/AndroidRuntime( 5844): VM exiting with result code 0.
+12-22 10:41:20.293 I/chromium( 5905): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:41:22.910 I/chromium( 5969): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:41:23.417 I/chromium( 5942): [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-22 10:41:39.312 D/AndroidRuntime( 6066): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:39.531 D/AndroidRuntime( 6066): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:40.639 D/AndroidRuntime( 6066): Shutting down VM
+12-22 10:41:41.604 D/AndroidRuntime( 6084): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:41.759 D/AndroidRuntime( 6084): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:42.945 D/AndroidRuntime( 6084): Shutting down VM
+12-22 10:41:44.197 D/AndroidRuntime( 6099): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-22 10:41:44.524 D/AndroidRuntime( 6099): Calling main entry com.android.commands.uiautomator.Launcher
+12-22 10:41:45.814 D/AndroidRuntime( 6099): Shutting down VM

@@ -1,0 +1,47 @@
+Android 8.0.0 api 26
+PASS the site lists this app, with one key  | [{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': 'app.alahele.go', 'sha256_cert_fingerprints': ['F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B']}}]
+phone clock: Tue Dec 22 10:40:00 HST 2026
+Chrome 69.0.3497.100
+Performing Streamed Install
+Success
+PASS code 3 is installed  | 3
+PASS the page opens inside the app
+PASS it says which app this is: code 3
+PASS the card shows  | Android update available
+Version 1.3.0 · 1.6 MB
+
+Get the update
+Later
+
+PASS the key never reached the server
+page starts 220 px down
+PASS a finger on Get the update opens the download  | https://alahele.app/testers#get
+still in the app’s own window: False
+PASS it knows to say: do not uninstall  | You have the current kind, so don’t uninstall it.
+PASS the page shows the new version
+page starts 220 px down
+PASS a wrong password is turned away  | That password isn’t right. Check it and try again.
+PASS the right password unlocks it  | Unlocked. Tap Download, then open the file to install it.
+   screen: Chrome needs storage access to download files. | CONTINUE
+   screen: Allow Chrome to access photos, media, and files on your device? | DENY | ALLOW
+   screen: Alahele for Android | Alahele | 1. Unlock the download | You only need the tester password. There’s nothing to sign up for. | Android app download · Alahele | Version 1.3.0 · 1.6 MB · Android 7 and up | Download the app 
+PASS DOWNLOAD INSIDE THE APP’S OWN WINDOW WORKS  | -rw-rw----  1 root sdcard_rw 1562260 2026-12-22 10:42 Alahele.apk
+PASS and it is the whole file  | (1562260, 1562260)
+PASS a rider can open it from the screen or the notifications  | Open
+   screen: Chrome | For your security, your phone is not allowed to install unknown apps from this source. | CANCEL | SETTINGS
+   after the switch: REQUEST_INSTALL_PACKAGES: allow
+   screen: Alahele | CANCEL | INSTALL
+   screen: Alahele | Installing… | CANCEL
+PASS CODE 4 INSTALLS OVER CODE 3  | ('4', ['Chrome | For your security, your phone is not allowed to install unknown apps from this source. | CANCEL | SETTINGS', 'Alahele | CANCEL | INSTALL', 'Alahele | Installing… | CANCEL'])
+asked to allow this source: True
+PASS Android asked before installing  | ['Alahele for Android | Alahele | 1. Unlock the download | You only need the tester password. There’s nothing to sign up for. | Android app download · Alahele | Version 1.3.0 · 1.6 MB · Android 7 and up | Download the app ', 'Chrome | For your security, your phone is not allowed to install unknown a
+   screen: Alahele | App installed. | DONE | OPEN
+opened at https://alahele.app/?source=app
+PASS the new app opens the app’s page  | ('https://alahele.app/?source=app', ['/apple-touch-icon.png', '/offline-worker.js', '/app/test-4.bin', '/?source=app', '/live?x=', '/app/app.json'])
+PASS the page knows it is code 4  | 4
+PASS SETTINGS STAY  | {'alaheleHome': '{"lat":21.304,"lon":-157.842}', 'alaheleLiveNews': '1', 'alaheleFavs': '["131"]', 'alaheleText': '1'}
+PASS the card is gone
+PASS More says up to date  | Up to date
+PASS no crashes  | []
+
+api 26 update-: 22/22 passed

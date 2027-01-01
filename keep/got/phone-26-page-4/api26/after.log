@@ -1,0 +1,11 @@
+Android 8.0.0 api 26
+PASS the site lists this app, with one key  | [{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': 'app.alahele.go', 'sha256_cert_fingerprints': ['F1:8A:ED:24:81:F7:D4:39:F6:27:8F:B4:11:E6:4B:FB:88:73:89:E4:A0:0E:DE:EB:36:A2:EA:59:D2:50:69:3B']}}]
+phone clock: Tue Dec 22 10:40:00 HST 2026
+Chrome 69.0.3497.100
+   asked:
+   closed by the phone:
+      12-22 10:40:21.226  1641  1656 I am_kill : [0,10877,com.android.chrome,0,timeout publishing content providers]
+   tabs: none, RemoteDisconnected('Remote end closed connection without response')
+FAIL the page opens inside the app
+
+api 26 web-: 1/2 passed

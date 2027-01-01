@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "1797972240",
+ "to": "Kāhala Mall",
+ "legs": [
+  {
+   "l": "Route 1",
+   "r": 0,
+   "b": "S King St & Piʻikoi St",
+   "a": "Waiʻalae Ave & Hunakai St",
+   "s": [
+    [
+     21.299856,
+     -157.844223,
+     1797972720
+    ],
+    [
+     21.299045,
+     -157.841921,
+     1797972780
+    ],
+    [
+     21.298364,
+     -157.839979,
+     1797972840
+    ],
+    [
+     21.297695,
+     -157.838136,
+     1797972900
+    ],
+    [
+     21.297026,
+     -157.836241,
+     1797972960
+    ],
+    [
+     21.295746,
+     -157.832653,
+     1797973020
+    ],
+    [
+     21.294719,
+     -157.829805,
+     1797973140
+    ],
+    [
+     21.293972,
+     -157.827699,
+     1797973140
+    ],
+    [
+     21.293132,
+     -157.825366,
+     1797973200
+    ],
+    [
+     21.292098,
+     -157.822578,
+     1797973260
+    ],
+    [
+     21.291357,
+     -157.820999,
+     1797973320
+    ],
+    [
+     21.289723,
+     -157.81795,
+     1797973380
+    ],
+    [
+     21.288822,
+     -157.814098,
+     1797973500
+    ],
+    [
+     21.288898,
+     -157.81122,
+     1797973560
+    ],
+    [
+     21.287834,
+     -157.809132,
+     1797973620
+    ],
+    [
+     21.287055,
+     -157.807612,
+     1797973680
+    ],
+    [
+     21.285852,
+     -157.805256,
+     1797973740
+    ],
+    [
+     21.284408,
+     -157.802399,
+     1797973800
+    ],
+    [
+     21.283794,
+     -157.801246,
+     1797973860
+    ],
+    [
+     21.282374,
+     -157.798399,
+     1797973920
+    ],
+    [
+     21.281162,
+     -157.796065,
+     1797973980
+    ],
+    [
+     21.280221,
+     -157.794282,
+     1797973980
+    ],
+    [
+     21.278548,
+     -157.787643,
+     1797974100
+    ]
+   ],
+   "p": "ic_aCf}kb]DShKya@f@eBpAuFrAaFtGoWtB{HhI_\\`CsIr@}Cl@sB^gB~@uBjGmLJWP{@Xk@Rm@jA{Ev@eEv@iDp@{B_AgIUwC?wAR_BJ_@dIyRbQyb@bCwFlBcFdFeMtMwZr@mBf@u@v@mBJa@Bi@F_@LkEReDA_@Ma@^kGBm@"
+  }
+ ],
+ "w": {
+  "next_t": "Your stop is next",
+  "ahead_t": "Your stop is coming up",
+  "bus_b": "Get off at {stop}. Pull the cord or press the stop button.",
+  "rail_b": "Get off at {stop}. Get ready.",
+  "soon_t": "Almost at your stop",
+  "here_t": "Get off here",
+  "here_b": "This is {stop}.",
+  "clock_t": "Your stop may be next",
+  "clock_b": "No GPS right now. By the timetable, {stop} is next. Check where you are.",
+  "missed_t": "Did you miss your stop?",
+  "missed_b": "{stop} is behind you. Get off at the next stop and open Alahele.",
+  "wait": "{line} from {stop}",
+  "ride1": "1 stop to go",
+  "ride": "{n} stops to go",
+  "sub": "Get off at {stop}. Buzzes one stop before, even when locked.",
+  "blind": "No GPS right now. Counting by the timetable.",
+  "saver": "Battery Saver turns GPS off while your phone is locked. Counting by the timetable.",
+  "stop_btn": "Turn off",
+  "started": "Alahele will buzz before {stop}, even when your phone is locked.",
+  "quiet": "You’ll feel the buzz, but messages are off for Alahele. You can turn them on in Settings.",
+  "loc_t": "Alahele needs your location",
+  "loc_b": "To buzz before your stop while your phone is locked, Alahele has to know where you are. It’s used on this phone only.",
+  "exact_t": "Turn on precise location",
+  "exact_b": "With approximate location, Alahele can’t count your stops.",
+  "off_t": "Location is off on this phone",
+  "off_b": "Turn it on so Alahele can buzz before your stop.",
+  "settings": "Open Settings",
+  "later": "Not now",
+  "died_t": "Your stop buzz was turned off",
+  "died_b": "Your phone closed it. Tap here to turn it back on.",
+  "gave_t": "Your stop buzz has ended",
+  "gave_b": "It’s long past this trip’s time. Start the trip again if you still need it.",
+  "fail_t": "The locked-phone buzz couldn’t start",
+  "fail_b": "Keep Alahele open on the screen and it will still tell you.",
+  "ch_alert": "Get-off alerts",
+  "ch_trip": "Trip in progress"
+ }
+}
