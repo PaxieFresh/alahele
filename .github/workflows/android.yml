@@ -79,10 +79,19 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [page]
-        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]      # the same phone several times over, to catch what only happens now and then
+        part: [ride, page]      # side by side: each has a phone of its own
+        slow: [0]
         phone:
           - { api: 26, tag: google_apis, abi: x86 }
+          - { api: 30, tag: google_apis, abi: x86_64 }
+          - { api: 33, tag: google_apis, abi: x86_64 }
+          - { api: 34, tag: google_apis, abi: x86_64 }
+          - { api: 36, tag: google_apis, abi: x86_64 }
+        include:      # an old phone that's slow as well
+          - { part: page, slow: 1, phone: { api: 26, tag: google_apis, abi: x86 } }
+          - { part: page, slow: 2, phone: { api: 26, tag: google_apis, abi: x86 } }
+          - { part: page, slow: 3, phone: { api: 26, tag: google_apis, abi: x86 } }
+          - { part: page, slow: 4, phone: { api: 26, tag: google_apis, abi: x86 } }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/download-artifact@v4
@@ -118,10 +127,9 @@ jobs:
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           python3 -u app-src/phone/phone.py out/app-test.apk app-src/app/src/test/resources/rides.tsv res/api${{ matrix.phone.api }} 2>&1 | tee ride.log
           exit ${PIPESTATUS[0]}
-      - name: Make this computer slow
-        if: matrix.n > 2
-        run: nproc; for i in $(seq 1 $(( $(nproc) + matrix_n ))); do nohup sh -c 'while :; do :; done' > /dev/null 2>&1 & done
-        env: { matrix_n: '${{ matrix.n }}' }
+      - name: Make it slow
+        if: matrix.slow > 0
+        run: for i in $(seq 1 $(( $(nproc) + 2 * ${{ matrix.slow }} ))); do nohup sh -c 'while :; do :; done' > /dev/null 2>&1 & done
       - name: The link between the app and the site
         if: matrix.part == 'page' && (success() || failure())
         run: |
@@ -154,7 +162,7 @@ jobs:
         run: mkdir -p res/api${{ matrix.phone.api }}; for f in update.log after.log link.log ride.log web.log emu.log sdk.log; do cp $f res/api${{ matrix.phone.api }}/ || true; done
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: 'phone-${{ matrix.phone.api }}-${{ matrix.part }}-${{ matrix.n }}', path: res }
+        with: { name: 'phone-${{ matrix.phone.api }}-${{ matrix.part }}-${{ matrix.slow }}', path: res }
 
   results:
     needs: [build, phone]
