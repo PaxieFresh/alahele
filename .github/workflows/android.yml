@@ -79,18 +79,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [ride, page]      # side by side: each has a phone of its own
-        slow: [0]
-        phone:
-          - { api: 26, tag: google_apis, abi: x86 }
-          - { api: 30, tag: google_apis, abi: x86_64 }
-          - { api: 33, tag: google_apis, abi: x86_64 }
-          - { api: 34, tag: google_apis, abi: x86_64 }
-          - { api: 36, tag: google_apis, abi: x86_64 }
-        include:      # an old phone that's slow as well
-          - { part: page, slow: 1, phone: { api: 26, tag: google_apis, abi: x86 } }
-          - { part: page, slow: 2, phone: { api: 26, tag: google_apis, abi: x86 } }
-          - { part: page, slow: 3, phone: { api: 26, tag: google_apis, abi: x86 } }
+        include:      # only the two that missed last time
+          - { part: ride, slow: 0, phone: { api: 36, tag: google_apis, abi: x86_64 } }
           - { part: page, slow: 4, phone: { api: 26, tag: google_apis, abi: x86 } }
     steps:
       - uses: actions/checkout@v6
