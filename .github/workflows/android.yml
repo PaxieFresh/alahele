@@ -3,6 +3,7 @@ name: Android app
 on:
   push:
     branches: [android]
+    paths: ['android/alahele-android.tar.gz']      # only when there's something new to test
 
 permissions:
   contents: write
