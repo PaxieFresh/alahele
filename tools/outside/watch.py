@@ -36,7 +36,7 @@ NOW = os.environ.get('WATCH_NOW')                            # tests: a time in 
 AGENT = 'Alahele/1.0 (+https://alahele.app)'
 AGAIN = 12 * 3600
 HAWAII = datetime.timezone(datetime.timedelta(hours=-10))
-SKIP = ('.git', '.github', 'tools', '_headers', '.nojekyll', 'README.md', '_redirects', 'CNAME')
+SKIP = ('.git', '.github', '.watch', 'tools', '_headers', '.nojekyll', 'README.md', '_redirects', 'CNAME')
 
 
 def now():
